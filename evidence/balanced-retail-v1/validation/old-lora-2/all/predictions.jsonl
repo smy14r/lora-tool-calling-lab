@@ -1,0 +1,100 @@
+{"id": "convert_length-family-4-1", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 37.5, \"from_unit\": \"km\", \"to_unit\": \"mm\"}}"}
+{"id": "add_days-family-4-1", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-03-20\", \"days\": 3650}}"}
+{"id": "calculate_total-family-4-1", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.305, \"quantity\": 4}]}}"}
+{"id": "filter_catalog-family-4-1", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"electronics\", \"max_price\": 6}}"}
+{"id": "no_call-family-4-1", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "convert_length-family-4-2", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 100, \"from_unit\": \"mm\", \"to_unit\": \"cm\"}}"}
+{"id": "add_days-family-4-2", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-04-24\", \"days\": 1}}"}
+{"id": "calculate_total-family-4-2", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.805, \"quantity\": 1}, {\"unit_price\": 2.055, \"quantity\": 2}, {\"unit_price\": 2.305, \"quantity\": 3}]}}"}
+{"id": "filter_catalog-family-4-2", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"books\", \"max_price\": 16, \"sort_by\": \"id\"}}"}
+{"id": "no_call-family-4-2", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "convert_length-family-4-3", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 162.5, \"from_unit\": \"cm\", \"to_unit\": \"m\"}}"}
+{"id": "add_days-family-4-3", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-05-29\", \"days\": 7}}"}
+{"id": "calculate_total-family-4-3", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.305, \"quantity\": 2}, {\"unit_price\": 2.555, \"quantity\": 3}]}}"}
+{"id": "filter_catalog-family-4-3", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"electronics\", \"max_price\": 26, \"sort_by\": \"id\"}}"}
+{"id": "no_call-family-4-3", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "convert_length-family-4-4", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 225, \"from_unit\": \"m\", \"to_unit\": \"km\"}}"}
+{"id": "add_days-family-4-4", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-07-03\", \"days\": 0}}"}
+{"id": "calculate_total-family-4-4", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.805, \"quantity\": 3}]}}"}
+{"id": "filter_catalog-family-4-4", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"books\", \"max_price\": 36, \"sort_by\": \"price\"}}"}
+{"id": "no_call-family-4-4", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "convert_length-family-4-5", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 287.5, \"from_unit\": \"km\", \"to_unit\": \"mm\"}}"}
+{"id": "add_days-family-4-5", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-08-07\", \"days\": 30}}"}
+{"id": "calculate_total-family-4-5", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 3.305, \"quantity\": 4}, {\"unit_price\": 3.555, \"quantity\": 1}, {\"unit_price\": 3.805, \"quantity\": 2}]}}"}
+{"id": "filter_catalog-family-4-5", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"electronics\", \"max_price\": 46, \"sort_by\": \"id\"}}"}
+{"id": "no_call-family-4-5", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "convert_length-family-4-6", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 350, \"from_unit\": \"mm\", \"to_unit\": \"cm\"}}"}
+{"id": "add_days-family-4-6", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-09-11\", \"days\": -3650}}"}
+{"id": "calculate_total-family-4-6", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 3.805, \"quantity\": 1}, {\"unit_price\": 4.055, \"quantity\": 2}]}}"}
+{"id": "filter_catalog-family-4-6", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"books\", \"max_price\": 56, \"sort_by\": \"id\"}}"}
+{"id": "no_call-family-4-6", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "convert_length-family-4-7", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 412.5, \"from_unit\": \"cm\", \"to_unit\": \"m\"}}"}
+{"id": "add_days-family-4-7", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-10-16\", \"days\": -1}}"}
+{"id": "calculate_total-family-4-7", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 4.305, \"quantity\": 2}]}}"}
+{"id": "filter_catalog-family-4-7", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"electronics\", \"max_price\": 66}}"}
+{"id": "no_call-family-4-7", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "convert_length-family-4-8", "raw_output": "{\"name\": \"convert_length\", \"arguments\": {\"value\": 475, \"from_unit\": \"m\", \"to_unit\": \"km\"}}"}
+{"id": "add_days-family-4-8", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2024-11-20\", \"days\": -7}}"}
+{"id": "calculate_total-family-4-8", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 4.805, \"quantity\": 3}, {\"unit_price\": 5.055, \"quantity\": 4}, {\"unit_price\": 5.305, \"quantity\": 1}]}}"}
+{"id": "filter_catalog-family-4-8", "raw_output": "{\"name\": \"filter_catalog\", \"arguments\": {\"category\": \"books\", \"max_price\": 76, \"sort_by\": \"id\"}}"}
+{"id": "no_call-family-4-8", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "balanced-validation-invoice-000-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-000-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-001-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.95, \"quantity\": 48}]}}"}
+{"id": "balanced-validation-invoice-000-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-002-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 7}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.65, \"quantity\": 12}, {\"unit_price\": 1.45, \"quantity\": 96}]}}"}
+{"id": "balanced-validation-invoice-001-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 48}, {\"unit_price\": 75, \"quantity\": 48}]}}"}
+{"id": "balanced-validation-invoice-003-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 7.95, \"quantity\": 3}]}}"}
+{"id": "balanced-validation-invoice-001-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.95, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-004-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 7}}"}
+{"id": "balanced-validation-invoice-002-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 7}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 10, \"quantity\": 12}, {\"unit_price\": 8, \"quantity\": 96}]}}"}
+{"id": "balanced-validation-invoice-005-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.25, \"quantity\": 6}]}}"}
+{"id": "balanced-validation-invoice-002-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"\", \"days\": 7}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.65, \"quantity\": 1}, {\"unit_price\": 1.45, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-006-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-003-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1000, \"quantity\": 3}]}}"}
+{"id": "balanced-validation-invoice-007-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.83, \"quantity\": 12}]}}"}
+{"id": "balanced-validation-invoice-003-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 7.95, \"quantity\": null}]}}"}
+{"id": "balanced-validation-invoice-008-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.42, \"quantity\": 1}, {\"unit_price\": 0.42, \"quantity\": 1}, {\"unit_price\": 0.42, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-004-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 7}}"}
+{"id": "balanced-validation-invoice-009-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.25, \"quantity\": 20}, {\"unit_price\": 1.25, \"quantity\": 12}, {\"unit_price\": 8.25, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-004-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-010-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 30}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 3.75, \"quantity\": 1}, {\"unit_price\": 1.25, \"quantity\": 1}, {\"unit_price\": 2.1, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-005-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 6}, {\"unit_price\": 50, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-011-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.42, \"quantity\": 12}]}}"}
+{"id": "balanced-validation-invoice-005-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.25, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-012-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-01-01\", \"days\": 7}}"}
+{"id": "balanced-validation-invoice-006-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-013-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.79, \"quantity\": 1}, {\"unit_price\": 0.79, \"quantity\": 1}, {\"unit_price\": 1.95, \"quantity\": 1}, {\"unit_price\": 1.95, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-006-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-014-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.55, \"quantity\": 20}, {\"unit_price\": 2.55, \"quantity\": 20}]}}"}
+{"id": "balanced-validation-invoice-007-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 10000, \"quantity\": 12}]}}"}
+{"id": "balanced-validation-invoice-015-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.95, \"quantity\": 12}, {\"unit_price\": 3.95, \"quantity\": 4}, {\"unit_price\": 5.95, \"quantity\": 2}, {\"unit_price\": 5.95, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-007-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.83, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-016-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-008-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 1}, {\"unit_price\": 100, \"quantity\": 1}, {\"unit_price\": 100, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-017-complete_totals", "raw_output": "{\n  \"name\": \"calculate_total\",\n  \"arguments\": {\n    \"items\": [\n      {\n        \"unit_price\": 2.08,\n        \"quantity\": 2\n      },\n      {\n        \"unit_price\": 1.85,\n        \"quantity\": 36\n      },\n      {\n        \"unit_price\": 6.75,\n        \"quantity\": 10\n      }\n    ]\n  }\n}"}
+{"id": "balanced-validation-invoice-008-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"\", \"days\": 7}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.42, \"quantity\": 3}, {\"unit_price\": 2.95, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-018-complete_totals", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-009-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 20}, {\"unit_price\": 80, \"quantity\": 12}, {\"unit_price\": 75, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-019-complete_totals", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 12.75, \"quantity\": 30}]}}"}
+{"id": "balanced-validation-invoice-009-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.25, \"quantity\": null}, {\"unit_price\": 1.25, \"quantity\": null}, {\"unit_price\": 8.25, \"quantity\": null}]}}"}
+{"id": "balanced-validation-invoice-010-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 7}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 1}, {\"unit_price\": 80, \"quantity\": 1}, {\"unit_price\": 150, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-010-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"\", \"days\": 30}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 3.75, \"quantity\": 1}, {\"unit_price\": 1.25, \"quantity\": 1}, {\"unit_price\": 2.1, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-011-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 12}, {\"unit_price\": 50, \"quantity\": 12}]}}"}
+{"id": "balanced-validation-invoice-011-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.42, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-012-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-01-01\", \"days\": 7}}"}
+{"id": "balanced-validation-invoice-012-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-013-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 1}, {\"unit_price\": 100, \"quantity\": 1}, {\"unit_price\": 100, \"quantity\": 1}, {\"unit_price\": 100, \"quantity\": 1}]}}"}
+{"id": "balanced-validation-invoice-013-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.79, \"quantity\": 3}, {\"unit_price\": 1.95, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-014-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}\n{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 20}, {\"unit_price\": 150, \"quantity\": 10}]}}"}
+{"id": "balanced-validation-invoice-014-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-015-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 12}, {\"unit_price\": null, \"quantity\": 4}, {\"unit_price\": null, \"quantity\": 2}, {\"unit_price\": null, \"quantity\": 2}]}}"}
+{"id": "balanced-validation-invoice-015-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.95, \"quantity\": null}, {\"unit_price\": 3.95, \"quantity\": null}, {\"unit_price\": 5.95, \"quantity\": null}, {\"unit_price\": 5.95, \"quantity\": null}]}}"}
+{"id": "balanced-validation-invoice-016-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-016-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"\", \"days\": 7}}"}
+{"id": "balanced-validation-invoice-017-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1000, \"quantity\": 1}, {\"unit_price\": 1000, \"quantity\": 2}, {\"unit_price\": 1000, \"quantity\": 36}, {\"unit_price\": 1000, \"quantity\": 10}]}}"}
+{"id": "balanced-validation-invoice-017-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 2.08, \"quantity\": 4}, {\"unit_price\": 1.85, \"quantity\": 4}, {\"unit_price\": 6.75, \"quantity\": 4}]}}"}
+{"id": "balanced-validation-invoice-018-missing_prices", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-07-18\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-018-missing_quantities", "raw_output": "{\"name\": \"add_days\", \"arguments\": {\"date\": \"2023-04-01\", \"days\": 30}}"}
+{"id": "balanced-validation-invoice-019-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 30}, {\"unit_price\": 50, \"quantity\": 20}]}}"}
+{"id": "balanced-validation-invoice-019-missing_quantities", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 12.75, \"quantity\": 1}]}}"}

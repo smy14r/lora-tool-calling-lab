@@ -1,0 +1,37 @@
+{
+  "json_valid": {
+    "numerator": 100,
+    "denominator": 100,
+    "rate": 1.0
+  },
+  "schema_valid": {
+    "numerator": 93,
+    "denominator": 100,
+    "rate": 0.93
+  },
+  "tool_selection_correct": {
+    "numerator": 93,
+    "denominator": 100,
+    "rate": 0.93
+  },
+  "arguments_correct": {
+    "numerator": 70,
+    "denominator": 100,
+    "rate": 0.7
+  },
+  "invocation_succeeded": {
+    "numerator": 93,
+    "denominator": 100,
+    "rate": 0.93
+  },
+  "execution_success": {
+    "numerator": 72,
+    "denominator": 100,
+    "rate": 0.72
+  },
+  "no_call_correct": {
+    "numerator": 0,
+    "denominator": 0,
+    "rate": null
+  }
+}

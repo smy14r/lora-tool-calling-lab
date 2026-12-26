@@ -1,0 +1,2358 @@
+{
+  "status": "verified",
+  "source_url": "https://archive.ics.uci.edu/static/public/352/online+retail.zip",
+  "source_doi": "https://doi.org/10.24432/C5BW33",
+  "source_xlsx_sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "selection_seed": 0,
+  "cases_sha256": {
+    "complete_totals.jsonl": "694fe1d712b7bc8e0b10956970781eab82d15ecc1744580d0b0f0cba010000d5",
+    "missing_prices.jsonl": "cf600df7f544fa5fee8b41e996ffc29bbe58b835af54c3428eef4fa3832317e0"
+  },
+  "prior_cases_reviewed": 545,
+  "prior_data_sha256": {
+    "data/pilot/train.jsonl": "76971438964c84204a3a5c8aab1ff530ab3eaca294fcd65f33046d362f3d7ede",
+    "data/pilot/validation.jsonl": "a3d0231b2efd5fde9cb8b389590aa6f246cbcccea7346d35064a29fa5309ec1d",
+    "data/pilot/test.jsonl": "494a7057d85735e5808aa2bb5ef76850d264e74c1b39eaaea737a8746e546783",
+    "data/pilot/held_out.jsonl": "2503440bc719e973f91c66a9cf346327ba3f578a2cafef95554157020b00f4a4",
+    "data/stress-v1/paraphrases.jsonl": "078960a91c06dcb0bb068a83fb4d291058e7524300f6e71c6c5d94017f07908c",
+    "data/stress-v1/missing_arguments.jsonl": "6c75781b0dc6e545258a21dae069a9c015293b710c785af80c45efc1648c8d33",
+    "data/stress-v1/unsupported.jsonl": "35fcc2550d76e725124bf84e2c3580b4fe1b2a0f911ba6f6590769ce92c3ee5c",
+    "data/stress-v1/boundaries.jsonl": "c85053f914024272edd08c903bedc52e577df6f02707009eafbfe3cc8f48f1b6",
+    "data/holdout-v1/paraphrases.jsonl": "e06ac4c75a3c4ef0aa219c37d48e4529f27c11a7cb76c686e0b4329aa5c8ac13",
+    "data/holdout-v1/missing_arguments.jsonl": "ba48727eca487f2b440b8e1ac5c04744c368f2397027675a05ed4ea629b44b3b",
+    "data/holdout-v1/unsupported.jsonl": "bad9cfc0538c24adf357edace2650e93e474b15f34e8e6d97e389af23df2bb95",
+    "data/holdout-v1/boundaries.jsonl": "287fb7d1f8420819f47c9655567a77bd903d4a7202dc605688ebec3d25b67331",
+    "data/smoke_cases.jsonl": "5d8619db9b4db6518516ecfbfbcd9f591cac9532c04160015edf8a6cf794c684",
+    "data/external-glaive-v1/selected/cases.jsonl": "cc669a530bc5e2ec5f2aed3888293225b1cf54ba7a3b5d574a94025b1010380c"
+  },
+  "audit": {
+    "counts": {
+      "source_rows_reviewed": 541909,
+      "rows_cancelled": 9288,
+      "rows_invalid_purchase_values": 2518,
+      "rows_invalid_invoice_id": 3,
+      "purchase_invoices_seen": 22061,
+      "invoices_with_invalid_lines": 2158,
+      "invoices_outside_one_to_five_lines": 15428,
+      "eligible_invoices_before_overlap_checks": 4475,
+      "selection_rejected_prior_or_internal_overlap": 5,
+      "selected_invoices": 100
+    },
+    "provenance": [
+      {
+        "family_id": "uci-invoice-000",
+        "source_xlsx_rows": [
+          125157
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "ALARM CLOCK BAKELIKE IVORY",
+            "quantity": 1,
+            "unit_price": 3.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-001",
+        "source_xlsx_rows": [
+          398869
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "RAIN PONCHO RETROSPOT",
+            "quantity": 360,
+            "unit_price": 0.85
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-002",
+        "source_xlsx_rows": [
+          139742,
+          139743,
+          139744
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "PAPER BUNTING WHITE LACE",
+            "quantity": 40,
+            "unit_price": 2.55
+          },
+          {
+            "product": "EDWARDIAN PARASOL NATURAL",
+            "quantity": 60,
+            "unit_price": 4.95
+          },
+          {
+            "product": "ASSORTED SHAPES PHOTO CLIP SILVER",
+            "quantity": 288,
+            "unit_price": 0.42
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-003",
+        "source_xlsx_rows": [
+          228294
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "BLACK RECORD COVER FRAME",
+            "quantity": 192,
+            "unit_price": 3.39
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-004",
+        "source_xlsx_rows": [
+          291841,
+          291842,
+          291843
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "ICE CREAM PEN LIP GLOSS",
+            "quantity": 240,
+            "unit_price": 1.04
+          },
+          {
+            "product": "PINK CREAM FELT CRAFT TRINKET BOX",
+            "quantity": 12,
+            "unit_price": 1.25
+          },
+          {
+            "product": "PARTY BUNTING",
+            "quantity": 8,
+            "unit_price": 4.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-005",
+        "source_xlsx_rows": [
+          146185,
+          146186,
+          146187,
+          146188,
+          146189
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "BIRD DECORATION RED RETROSPOT",
+            "quantity": 4,
+            "unit_price": 0.85
+          },
+          {
+            "product": "HANGING HEN ON NEST DECORATION",
+            "quantity": 2,
+            "unit_price": 1.65
+          },
+          {
+            "product": "2 PICTURE BOOK EGGS EASTER CHICKS",
+            "quantity": 3,
+            "unit_price": 1.25
+          },
+          {
+            "product": "DECORATION  BUTTERFLY  MAGIC GARDEN",
+            "quantity": 2,
+            "unit_price": 0.85
+          },
+          {
+            "product": "DECORATION WHITE CHICK MAGIC GARDEN",
+            "quantity": 2,
+            "unit_price": 0.85
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-006",
+        "source_xlsx_rows": [
+          268044
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "VINTAGE UNION JACK MEMOBOARD",
+            "quantity": 12,
+            "unit_price": 9.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-007",
+        "source_xlsx_rows": [
+          132900
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "LUNCH BOX I LOVE LONDON",
+            "quantity": 300,
+            "unit_price": 1.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-008",
+        "source_xlsx_rows": [
+          320764,
+          320765
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "GRAND CHOCOLATECANDLE",
+            "quantity": 18,
+            "unit_price": 1.45
+          },
+          {
+            "product": "CREAM SLICE FLANNEL PINK SPOT",
+            "quantity": 6,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-009",
+        "source_xlsx_rows": [
+          222508,
+          222509,
+          222510
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "SET/6 RED SPOTTY PAPER PLATES",
+            "quantity": 1,
+            "unit_price": 2.46
+          },
+          {
+            "product": "FOOD CONTAINER SET 3 LOVE HEART",
+            "quantity": 1,
+            "unit_price": 4.13
+          },
+          {
+            "product": "DOTCOM POSTAGE",
+            "quantity": 1,
+            "unit_price": 9.08
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-010",
+        "source_xlsx_rows": [
+          243550,
+          243551,
+          243552,
+          243553
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "PACK OF 6 LARGE FRUIT STRAWS",
+            "quantity": 144,
+            "unit_price": 0.53
+          },
+          {
+            "product": "SET OF 4 KNICK KNACK TINS DOILEY",
+            "quantity": 48,
+            "unit_price": 3.75
+          },
+          {
+            "product": "KNICKERBOCKERGLORY MAGNET ASSORTED",
+            "quantity": 96,
+            "unit_price": 0.72
+          },
+          {
+            "product": "SET OF 5 PANCAKE DAY MAGNETS",
+            "quantity": 120,
+            "unit_price": 1.85
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-011",
+        "source_xlsx_rows": [
+          152731,
+          152732
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "POSTAGE",
+            "quantity": 1,
+            "unit_price": 4.95
+          },
+          {
+            "product": "PAPER CHAIN KIT EMPIRE",
+            "quantity": 6,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-012",
+        "source_xlsx_rows": [
+          150353,
+          150354,
+          150355,
+          150356,
+          150357
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "HOLIDAY FUN LUDO",
+            "quantity": 30,
+            "unit_price": 3.75
+          },
+          {
+            "product": "BLUE HARMONICA IN BOX",
+            "quantity": 72,
+            "unit_price": 1.25
+          },
+          {
+            "product": "VINTAGE SNAKES & LADDERS",
+            "quantity": 30,
+            "unit_price": 3.75
+          },
+          {
+            "product": "VINTAGE SNAP CARDS",
+            "quantity": 30,
+            "unit_price": 0.85
+          },
+          {
+            "product": "BINGO SET",
+            "quantity": 30,
+            "unit_price": 3.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-013",
+        "source_xlsx_rows": [
+          313643
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "LANTERN CREAM GAZEBO",
+            "quantity": 36,
+            "unit_price": 4.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-014",
+        "source_xlsx_rows": [
+          91750,
+          91751,
+          91752
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "BAG 125g SWIRLY MARBLES",
+            "quantity": 6,
+            "unit_price": 0.42
+          },
+          {
+            "product": "BAG 250g SWIRLY MARBLES",
+            "quantity": 2,
+            "unit_price": 0.85
+          },
+          {
+            "product": "BAG 500g SWIRLY MARBLES",
+            "quantity": 4,
+            "unit_price": 1.65
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-015",
+        "source_xlsx_rows": [
+          57311,
+          57312,
+          57313
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "PICNIC BASKET WICKER SMALL",
+            "quantity": 16,
+            "unit_price": 4.95
+          },
+          {
+            "product": "CHARLOTTE BAG DOLLY GIRL DESIGN",
+            "quantity": 10,
+            "unit_price": 0.85
+          },
+          {
+            "product": "STRAWBERRY SHOPPER BAG",
+            "quantity": 10,
+            "unit_price": 1.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-016",
+        "source_xlsx_rows": [
+          328607
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "HAND OVER THE CHOCOLATE   SIGN",
+            "quantity": 96,
+            "unit_price": 1.85
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-017",
+        "source_xlsx_rows": [
+          149879,
+          149880,
+          149881,
+          149882,
+          149883
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "STRIPEY CHOCOLATE NESTING BOXES",
+            "quantity": 12,
+            "unit_price": 2.95
+          },
+          {
+            "product": "PAPER CHAIN KIT EMPIRE",
+            "quantity": 18,
+            "unit_price": 2.95
+          },
+          {
+            "product": "WOODEN UNION JACK BUNTING",
+            "quantity": 6,
+            "unit_price": 5.95
+          },
+          {
+            "product": "GLASS JAR ENGLISH CONFECTIONERY",
+            "quantity": 18,
+            "unit_price": 2.95
+          },
+          {
+            "product": "ASSORTED COLOUR BIRD ORNAMENT",
+            "quantity": 8,
+            "unit_price": 1.69
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-018",
+        "source_xlsx_rows": [
+          476402
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "SET OF 4 PANTRY JELLY MOULDS",
+            "quantity": 24,
+            "unit_price": 1.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-019",
+        "source_xlsx_rows": [
+          323814,
+          323815
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "HANGING BAUBLE T-LIGHT HOLDER SMALL",
+            "quantity": 3,
+            "unit_price": 2.55
+          },
+          {
+            "product": "HANGING BAUBLE T-LIGHT HOLDER LARGE",
+            "quantity": 3,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-020",
+        "source_xlsx_rows": [
+          517855,
+          517856,
+          517857,
+          517858
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "HOT WATER BOTTLE KEEP CALM",
+            "quantity": 8,
+            "unit_price": 4.95
+          },
+          {
+            "product": "HOT WATER BOTTLE I AM SO POORLY",
+            "quantity": 12,
+            "unit_price": 4.95
+          },
+          {
+            "product": "SCOTTIE DOG HOT WATER BOTTLE",
+            "quantity": 24,
+            "unit_price": 4.25
+          },
+          {
+            "product": "CHOCOLATE HOT WATER BOTTLE",
+            "quantity": 24,
+            "unit_price": 4.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-021",
+        "source_xlsx_rows": [
+          82802,
+          82803,
+          82804
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "JUNGLE POPSICLES ICE LOLLY HOLDERS",
+            "quantity": 1,
+            "unit_price": 1.25
+          },
+          {
+            "product": "3 HOOK PHOTO SHELF ANTIQUE WHITE",
+            "quantity": 1,
+            "unit_price": 8.5
+          },
+          {
+            "product": "METAL 4 HOOK HANGER FRENCH CHATEAU",
+            "quantity": 1,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-022",
+        "source_xlsx_rows": [
+          298022,
+          298023,
+          298024,
+          298025
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "PINK POLKADOT BOWL",
+            "quantity": 72,
+            "unit_price": 1.06
+          },
+          {
+            "product": "COLOUR GLASS T-LIGHT HOLDER HANGING",
+            "quantity": 144,
+            "unit_price": 0.55
+          },
+          {
+            "product": "RETROSPOT PARTY BAG + STICKER SET",
+            "quantity": 48,
+            "unit_price": 1.45
+          },
+          {
+            "product": "PAPER BUNTING RETROSPOT",
+            "quantity": 40,
+            "unit_price": 2.55
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-023",
+        "source_xlsx_rows": [
+          4525
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "CLOTHES PEGS RETROSPOT PACK 24",
+            "quantity": 60,
+            "unit_price": 1.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-024",
+        "source_xlsx_rows": [
+          365043
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "VINTAGE  2 METER FOLDING RULER",
+            "quantity": 10,
+            "unit_price": 1.65
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-025",
+        "source_xlsx_rows": [
+          441506
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "POLYESTER FILLER PAD 40x40cm",
+            "quantity": 6,
+            "unit_price": 1.45
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-026",
+        "source_xlsx_rows": [
+          414801,
+          414802,
+          414803,
+          414804,
+          414805
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "WALL ART BIG LOVE",
+            "quantity": 3,
+            "unit_price": 6.95
+          },
+          {
+            "product": "STRAWBERRY CHARLOTTE BAG",
+            "quantity": 10,
+            "unit_price": 0.85
+          },
+          {
+            "product": "IVORY WIRE KITCHEN ORGANISER",
+            "quantity": 1,
+            "unit_price": 10.4
+          },
+          {
+            "product": "CHARLOTTE BAG SUKI DESIGN",
+            "quantity": 10,
+            "unit_price": 0.85
+          },
+          {
+            "product": "RED RETROSPOT CHARLOTTE BAG",
+            "quantity": 10,
+            "unit_price": 0.85
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-027",
+        "source_xlsx_rows": [
+          138884
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "WHITE HANGING HEART T-LIGHT HOLDER",
+            "quantity": 32,
+            "unit_price": 2.55
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-028",
+        "source_xlsx_rows": [
+          207814,
+          207815
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "PARTY BUNTING",
+            "quantity": 50,
+            "unit_price": 4.15
+          },
+          {
+            "product": "REGENCY CAKESTAND 3 TIER",
+            "quantity": 16,
+            "unit_price": 10.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-029",
+        "source_xlsx_rows": [
+          21840
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "Manual",
+            "quantity": 1,
+            "unit_price": 15.0
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-030",
+        "source_xlsx_rows": [
+          437480,
+          437481,
+          437482
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "PAPER CHAIN KIT 50'S CHRISTMAS",
+            "quantity": 1020,
+            "unit_price": 2.55
+          },
+          {
+            "product": "TRADITIONAL WOODEN SKIPPING ROPE",
+            "quantity": 720,
+            "unit_price": 1.25
+          },
+          {
+            "product": "RED  HARMONICA IN BOX",
+            "quantity": 2100,
+            "unit_price": 1.06
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-031",
+        "source_xlsx_rows": [
+          510220
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "GLITTER CHRISTMAS TREE WITH BELLS",
+            "quantity": 48,
+            "unit_price": 0.79
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-032",
+        "source_xlsx_rows": [
+          373663,
+          373664,
+          373665
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "ANTIQUE GLASS DRESSING TABLE POT",
+            "quantity": 120,
+            "unit_price": 2.55
+          },
+          {
+            "product": "ANTIQUE GLASS PEDESTAL BOWL",
+            "quantity": 80,
+            "unit_price": 3.39
+          },
+          {
+            "product": "VICTORIAN GLASS HANGING T-LIGHT",
+            "quantity": 960,
+            "unit_price": 0.9
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-033",
+        "source_xlsx_rows": [
+          224983,
+          224984,
+          224985
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "FRYING PAN BLUE POLKADOT",
+            "quantity": 1,
+            "unit_price": 4.25
+          },
+          {
+            "product": "MILK PAN BLUE POLKADOT",
+            "quantity": 1,
+            "unit_price": 3.75
+          },
+          {
+            "product": "ICON MUG REVOLUTIONARY",
+            "quantity": 1,
+            "unit_price": 0.39
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-034",
+        "source_xlsx_rows": [
+          380020,
+          380021,
+          380022,
+          380023
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "REGENCY CAKESTAND 3 TIER",
+            "quantity": 40,
+            "unit_price": 10.95
+          },
+          {
+            "product": "PINK POLKADOT WRAP",
+            "quantity": 50,
+            "unit_price": 0.36
+          },
+          {
+            "product": "SLEEPING CAT ERASERS",
+            "quantity": 90,
+            "unit_price": 0.16
+          },
+          {
+            "product": "WRAP PINK FAIRY CAKES",
+            "quantity": 50,
+            "unit_price": 0.42
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-035",
+        "source_xlsx_rows": [
+          425475,
+          425476
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "SET OF 16 VINTAGE ROSE CUTLERY",
+            "quantity": 4,
+            "unit_price": 12.75
+          },
+          {
+            "product": "SET OF 16 VINTAGE ROSE CUTLERY",
+            "quantity": 24,
+            "unit_price": 10.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-036",
+        "source_xlsx_rows": [
+          18273,
+          18274,
+          18275
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "CHILLI LIGHTS",
+            "quantity": 24,
+            "unit_price": 4.25
+          },
+          {
+            "product": "SET OF 16 VINTAGE RED CUTLERY",
+            "quantity": 1,
+            "unit_price": 12.75
+          },
+          {
+            "product": "PAIR BUTTERFLY HAIR CLIPS",
+            "quantity": 4,
+            "unit_price": 3.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-037",
+        "source_xlsx_rows": [
+          378053,
+          378054,
+          378055,
+          378056
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "HOME SWEET HOME KEY HOLDER",
+            "quantity": 2,
+            "unit_price": 6.25
+          },
+          {
+            "product": "WHITE HANGING HEART T-LIGHT HOLDER",
+            "quantity": 12,
+            "unit_price": 2.95
+          },
+          {
+            "product": "SMALL WHITE HEART OF WICKER",
+            "quantity": 12,
+            "unit_price": 1.65
+          },
+          {
+            "product": "WHITE WICKER STAR",
+            "quantity": 6,
+            "unit_price": 2.1
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-038",
+        "source_xlsx_rows": [
+          186012,
+          186013
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+            "quantity": 96,
+            "unit_price": 0.29
+          },
+          {
+            "product": "BALLOON WATER BOMB PACK OF 35",
+            "quantity": 20,
+            "unit_price": 0.42
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-039",
+        "source_xlsx_rows": [
+          495379,
+          495380,
+          495381,
+          495382,
+          495383
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "WHITE HANGING HEART T-LIGHT HOLDER",
+            "quantity": 64,
+            "unit_price": 2.55
+          },
+          {
+            "product": "RED HANGING HEART T-LIGHT HOLDER",
+            "quantity": 32,
+            "unit_price": 2.55
+          },
+          {
+            "product": "WOOD 2 DRAWER CABINET WHITE FINISH",
+            "quantity": 8,
+            "unit_price": 6.95
+          },
+          {
+            "product": "3 DRAWER ANTIQUE WHITE WOOD CABINET",
+            "quantity": 8,
+            "unit_price": 8.95
+          },
+          {
+            "product": "WOODEN FRAME ANTIQUE WHITE",
+            "quantity": 12,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-040",
+        "source_xlsx_rows": [
+          61550
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "COLOUR GLASS T-LIGHT HOLDER HANGING",
+            "quantity": 144,
+            "unit_price": 0.55
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-041",
+        "source_xlsx_rows": [
+          94112,
+          94113,
+          94114,
+          94115
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "SCOTTIE DOG HOT WATER BOTTLE",
+            "quantity": 4,
+            "unit_price": 4.95
+          },
+          {
+            "product": "CHOCOLATE HOT WATER BOTTLE",
+            "quantity": 8,
+            "unit_price": 4.95
+          },
+          {
+            "product": "GREY HEART HOT WATER BOTTLE",
+            "quantity": 4,
+            "unit_price": 3.75
+          },
+          {
+            "product": "GRAND CHOCOLATECANDLE",
+            "quantity": 18,
+            "unit_price": 1.45
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-042",
+        "source_xlsx_rows": [
+          29257
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "WHITE LOVEBIRD LANTERN",
+            "quantity": 4,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-043",
+        "source_xlsx_rows": [
+          172453,
+          172454
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "WHITE HANGING HEART T-LIGHT HOLDER",
+            "quantity": 1,
+            "unit_price": 2.95
+          },
+          {
+            "product": "BEADED CRYSTAL HEART PINK SMALL",
+            "quantity": 1,
+            "unit_price": 1.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-044",
+        "source_xlsx_rows": [
+          534214,
+          534215,
+          534216,
+          534217
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "WOODLAND CHARLOTTE BAG",
+            "quantity": 100,
+            "unit_price": 0.72
+          },
+          {
+            "product": "CHARLOTTE BAG SUKI DESIGN",
+            "quantity": 100,
+            "unit_price": 0.72
+          },
+          {
+            "product": "RED RETROSPOT CHARLOTTE BAG",
+            "quantity": 200,
+            "unit_price": 0.72
+          },
+          {
+            "product": "CHARLOTTE BAG APPLES DESIGN",
+            "quantity": 100,
+            "unit_price": 0.72
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-045",
+        "source_xlsx_rows": [
+          392873
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "SET OF 2 CERAMIC CHRISTMAS TREES",
+            "quantity": 96,
+            "unit_price": 1.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-046",
+        "source_xlsx_rows": [
+          400627
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "Manual",
+            "quantity": 1,
+            "unit_price": 339.02
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-047",
+        "source_xlsx_rows": [
+          47123
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "WHEELBARROW FOR CHILDREN",
+            "quantity": 1,
+            "unit_price": 12.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-048",
+        "source_xlsx_rows": [
+          34663,
+          34664,
+          34665,
+          34666
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "T-LIGHT GLASS FLUTED ANTIQUE",
+            "quantity": 12,
+            "unit_price": 1.25
+          },
+          {
+            "product": "ANTIQUE GLASS HEART DECORATION",
+            "quantity": 12,
+            "unit_price": 1.95
+          },
+          {
+            "product": "BLUE DRAGONFLY HELICOPTER",
+            "quantity": 2,
+            "unit_price": 7.95
+          },
+          {
+            "product": "STRING OF STARS CARD HOLDER",
+            "quantity": 6,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-049",
+        "source_xlsx_rows": [
+          451962,
+          451963,
+          451964,
+          451965,
+          451966
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "RED RETROSPOT CHARLOTTE BAG",
+            "quantity": 100,
+            "unit_price": 0.72
+          },
+          {
+            "product": "CHARLOTTE BAG SUKI DESIGN",
+            "quantity": 20,
+            "unit_price": 0.85
+          },
+          {
+            "product": "JUMBO BAG RED RETROSPOT",
+            "quantity": 100,
+            "unit_price": 1.79
+          },
+          {
+            "product": "SET 6 SCHOOL MILK BOTTLES IN CRATE",
+            "quantity": 4,
+            "unit_price": 3.75
+          },
+          {
+            "product": "JINGLE BELL HEART ANTIQUE GOLD",
+            "quantity": 12,
+            "unit_price": 2.08
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-050",
+        "source_xlsx_rows": [
+          411021,
+          411022,
+          411023,
+          411024
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "JUMBO BAG VINTAGE DOILY",
+            "quantity": 1,
+            "unit_price": 2.08
+          },
+          {
+            "product": "LUNCH BAG VINTAGE DOILY",
+            "quantity": 1,
+            "unit_price": 1.65
+          },
+          {
+            "product": "LUNCH BAG  BLACK SKULL.",
+            "quantity": 1,
+            "unit_price": 1.65
+          },
+          {
+            "product": "DRAWER KNOB VINTAGE GLASS HEXAGON",
+            "quantity": 1,
+            "unit_price": 2.08
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-051",
+        "source_xlsx_rows": [
+          215602,
+          215603
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "3 HOOK PHOTO SHELF ANTIQUE WHITE",
+            "quantity": 2,
+            "unit_price": 8.5
+          },
+          {
+            "product": "3 HOOK PHOTO SHELF ANTIQUE WHITE",
+            "quantity": 2,
+            "unit_price": 8.5
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-052",
+        "source_xlsx_rows": [
+          254266,
+          254267
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "BLACK CHAMPAGNE GLASS",
+            "quantity": 6,
+            "unit_price": 0.39
+          },
+          {
+            "product": "SET OF 16 VINTAGE BLACK CUTLERY",
+            "quantity": 2,
+            "unit_price": 12.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-053",
+        "source_xlsx_rows": [
+          361645,
+          361646,
+          361647
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "ENAMEL FLOWER JUG CREAM",
+            "quantity": 24,
+            "unit_price": 5.45
+          },
+          {
+            "product": "SET OF 6 SPICE TINS PANTRY DESIGN",
+            "quantity": 4,
+            "unit_price": 3.95
+          },
+          {
+            "product": "NATURAL SLATE HEART CHALKBOARD",
+            "quantity": 6,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-054",
+        "source_xlsx_rows": [
+          520005
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "RED  HARMONICA IN BOX",
+            "quantity": 1120,
+            "unit_price": 1.06
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-055",
+        "source_xlsx_rows": [
+          471338,
+          471339,
+          471340
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "RABBIT NIGHT LIGHT",
+            "quantity": 12,
+            "unit_price": 2.08
+          },
+          {
+            "product": "MINI LIGHTS WOODLAND MUSHROOMS",
+            "quantity": 8,
+            "unit_price": 3.75
+          },
+          {
+            "product": "PEARLISED IVORY HEART LARGE",
+            "quantity": 24,
+            "unit_price": 1.65
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-056",
+        "source_xlsx_rows": [
+          172696,
+          172697,
+          172698
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "APRON MODERN VINTAGE COTTON",
+            "quantity": 5,
+            "unit_price": 1.95
+          },
+          {
+            "product": "12 IVORY ROSE PEG PLACE SETTINGS",
+            "quantity": 24,
+            "unit_price": 1.25
+          },
+          {
+            "product": "HANGING JAM JAR T-LIGHT HOLDER",
+            "quantity": 96,
+            "unit_price": 0.72
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-057",
+        "source_xlsx_rows": [
+          473278,
+          473279,
+          473280,
+          473281,
+          473282
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "PACK OF 12 RED RETROSPOT TISSUES",
+            "quantity": 24,
+            "unit_price": 0.39
+          },
+          {
+            "product": "PACK OF 12 SKULL TISSUES",
+            "quantity": 24,
+            "unit_price": 0.39
+          },
+          {
+            "product": "PACK OF 12 WOODLAND TISSUES",
+            "quantity": 24,
+            "unit_price": 0.39
+          },
+          {
+            "product": "SKULLS SQUARE TISSUE BOX",
+            "quantity": 36,
+            "unit_price": 0.39
+          },
+          {
+            "product": "POSTAGE",
+            "quantity": 1,
+            "unit_price": 18.0
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-058",
+        "source_xlsx_rows": [
+          23271
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "DOORMAT MULTICOLOUR STRIPE",
+            "quantity": 10,
+            "unit_price": 6.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-059",
+        "source_xlsx_rows": [
+          234839,
+          234840,
+          234841
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "CARRIAGE",
+            "quantity": 1,
+            "unit_price": 25.0
+          },
+          {
+            "product": "PINK REGENCY TEACUP AND SAUCER",
+            "quantity": 24,
+            "unit_price": 2.55
+          },
+          {
+            "product": "GREEN REGENCY TEACUP AND SAUCER",
+            "quantity": 24,
+            "unit_price": 2.55
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-060",
+        "source_xlsx_rows": [
+          524143,
+          524144,
+          524145,
+          524146
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "STRAWBERRY CERAMIC TRINKET POT",
+            "quantity": 24,
+            "unit_price": 1.25
+          },
+          {
+            "product": "CAKE PLATE LOVEBIRD PINK",
+            "quantity": 3,
+            "unit_price": 4.95
+          },
+          {
+            "product": "TV DINNER TRAY AIR HOSTESS",
+            "quantity": 6,
+            "unit_price": 4.95
+          },
+          {
+            "product": "POSTAGE",
+            "quantity": 1,
+            "unit_price": 18.0
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-061",
+        "source_xlsx_rows": [
+          224301,
+          224302
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "POSTAGE",
+            "quantity": 1,
+            "unit_price": 3.3
+          },
+          {
+            "product": "SWEETHEART CAKESTAND 3 TIER",
+            "quantity": 1,
+            "unit_price": 19.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-062",
+        "source_xlsx_rows": [
+          240673
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "RED RETROSPOT PICNIC BAG",
+            "quantity": 15,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-063",
+        "source_xlsx_rows": [
+          142745
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "GROW A FLYTRAP OR SUNFLOWER IN TIN",
+            "quantity": 864,
+            "unit_price": 1.06
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-064",
+        "source_xlsx_rows": [
+          76530,
+          76531,
+          76532
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "BREAD BIN DINER STYLE MINT",
+            "quantity": 4,
+            "unit_price": 14.95
+          },
+          {
+            "product": "ENAMEL BREAD BIN CREAM",
+            "quantity": 1,
+            "unit_price": 12.75
+          },
+          {
+            "product": "BREAD BIN DINER STYLE IVORY",
+            "quantity": 4,
+            "unit_price": 14.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-065",
+        "source_xlsx_rows": [
+          32453,
+          32454,
+          32455,
+          32456,
+          32457
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "FAMILY ALBUM WHITE PICTURE FRAME",
+            "quantity": 16,
+            "unit_price": 7.65
+          },
+          {
+            "product": "WOODEN PICTURE FRAME WHITE FINISH",
+            "quantity": 36,
+            "unit_price": 2.1
+          },
+          {
+            "product": "ANT WHITE WIRE HEART SPIRAL",
+            "quantity": 30,
+            "unit_price": 3.39
+          },
+          {
+            "product": "VICTORIAN SEWING BOX SMALL",
+            "quantity": 4,
+            "unit_price": 5.95
+          },
+          {
+            "product": "DOORMAT UNION FLAG",
+            "quantity": 10,
+            "unit_price": 6.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-066",
+        "source_xlsx_rows": [
+          206250,
+          206251,
+          206252
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "JUMBO BAG PINK VINTAGE PAISLEY",
+            "quantity": 100,
+            "unit_price": 1.79
+          },
+          {
+            "product": "JUMBO BAG PINK POLKADOT",
+            "quantity": 100,
+            "unit_price": 1.79
+          },
+          {
+            "product": "JUMBO  BAG BAROQUE BLACK WHITE",
+            "quantity": 100,
+            "unit_price": 1.79
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-067",
+        "source_xlsx_rows": [
+          147348,
+          147349
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "MULTI COLOUR SILVER T-LIGHT HOLDER",
+            "quantity": 120,
+            "unit_price": 0.85
+          },
+          {
+            "product": "AGED GLASS SILVER T-LIGHT HOLDER",
+            "quantity": 24,
+            "unit_price": 0.65
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-068",
+        "source_xlsx_rows": [
+          14264
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "ENAMEL FLOWER JUG CREAM",
+            "quantity": 3,
+            "unit_price": 5.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-069",
+        "source_xlsx_rows": [
+          81882,
+          81883,
+          81884,
+          81885
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "IVORY DINER WALL CLOCK",
+            "quantity": 2,
+            "unit_price": 8.5
+          },
+          {
+            "product": "BLUE DINER WALL CLOCK",
+            "quantity": 2,
+            "unit_price": 8.5
+          },
+          {
+            "product": "RED DINER WALL CLOCK",
+            "quantity": 2,
+            "unit_price": 8.5
+          },
+          {
+            "product": "BLACK DINER WALL CLOCK",
+            "quantity": 2,
+            "unit_price": 8.5
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-070",
+        "source_xlsx_rows": [
+          426480,
+          426481,
+          426482,
+          426483
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "LUNCH BAG RED RETROSPOT",
+            "quantity": 50,
+            "unit_price": 1.65
+          },
+          {
+            "product": "JUMBO BAG RED RETROSPOT",
+            "quantity": 10,
+            "unit_price": 2.08
+          },
+          {
+            "product": "LARGE IVORY HEART WALL ORGANISER",
+            "quantity": 2,
+            "unit_price": 8.25
+          },
+          {
+            "product": "ANTIQUE SILVER T-LIGHT GLASS",
+            "quantity": 17,
+            "unit_price": 1.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-071",
+        "source_xlsx_rows": [
+          289182
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "BOUDOIR SQUARE TISSUE BOX",
+            "quantity": 36,
+            "unit_price": 0.39
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-072",
+        "source_xlsx_rows": [
+          340523,
+          340524
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "EDWARDIAN PARASOL NATURAL",
+            "quantity": 6,
+            "unit_price": 5.95
+          },
+          {
+            "product": "BLACK/BLUE POLKADOT UMBRELLA",
+            "quantity": 3,
+            "unit_price": 5.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-073",
+        "source_xlsx_rows": [
+          162756
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "CLASSIC METAL BIRDCAGE PLANT HOLDER",
+            "quantity": 9,
+            "unit_price": 9.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-074",
+        "source_xlsx_rows": [
+          22065,
+          22066,
+          22067,
+          22068,
+          22069
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "BOX OF VINTAGE ALPHABET BLOCKS",
+            "quantity": 24,
+            "unit_price": 8.5
+          },
+          {
+            "product": "JAM MAKING SET PRINTED",
+            "quantity": 12,
+            "unit_price": 1.45
+          },
+          {
+            "product": "BLUE HAPPY BIRTHDAY BUNTING",
+            "quantity": 3,
+            "unit_price": 5.45
+          },
+          {
+            "product": "PINK HAPPY BIRTHDAY BUNTING",
+            "quantity": 3,
+            "unit_price": 5.45
+          },
+          {
+            "product": "PARTY BUNTING",
+            "quantity": 50,
+            "unit_price": 3.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-075",
+        "source_xlsx_rows": [
+          409018,
+          409019
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "JUMBO BAG RED RETROSPOT",
+            "quantity": 15,
+            "unit_price": 2.08
+          },
+          {
+            "product": "JUMBO BAG STRAWBERRY",
+            "quantity": 15,
+            "unit_price": 2.08
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-076",
+        "source_xlsx_rows": [
+          185919,
+          185920
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "RECYCLED ACAPULCO MAT TURQUOISE",
+            "quantity": 1,
+            "unit_price": 8.25
+          },
+          {
+            "product": "RECYCLED ACAPULCO MAT BLUE",
+            "quantity": 1,
+            "unit_price": 8.25
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-077",
+        "source_xlsx_rows": [
+          227343
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "REGENCY TEAPOT ROSES",
+            "quantity": 20,
+            "unit_price": 8.0
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-078",
+        "source_xlsx_rows": [
+          4545,
+          4546
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "HAND WARMER RED POLKA DOT",
+            "quantity": 12,
+            "unit_price": 1.85
+          },
+          {
+            "product": "HAND WARMER UNION JACK",
+            "quantity": 12,
+            "unit_price": 1.85
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-079",
+        "source_xlsx_rows": [
+          171177,
+          171178,
+          171179,
+          171180,
+          171181
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "SET OF 36 MUSHROOM PAPER DOILIES",
+            "quantity": 12,
+            "unit_price": 1.45
+          },
+          {
+            "product": "SET OF 72 PINK HEART PAPER DOILIES",
+            "quantity": 24,
+            "unit_price": 1.45
+          },
+          {
+            "product": "SET OF 36 PAISLEY FLOWER DOILIES",
+            "quantity": 12,
+            "unit_price": 1.45
+          },
+          {
+            "product": "VINTAGE BLUE KITCHEN CABINET",
+            "quantity": 1,
+            "unit_price": 295.0
+          },
+          {
+            "product": "RUSTIC  SEVENTEEN DRAWER SIDEBOARD",
+            "quantity": 2,
+            "unit_price": 145.0
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-080",
+        "source_xlsx_rows": [
+          222197,
+          222198
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "JUMBO BAG PINK POLKADOT",
+            "quantity": 100,
+            "unit_price": 1.79
+          },
+          {
+            "product": "JUMBO BAG STRAWBERRY",
+            "quantity": 100,
+            "unit_price": 1.79
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-081",
+        "source_xlsx_rows": [
+          185052,
+          185053,
+          185054
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "REGENCY CAKESTAND 3 TIER",
+            "quantity": 36,
+            "unit_price": 10.95
+          },
+          {
+            "product": "SILVER HANGING T-LIGHT HOLDER",
+            "quantity": 96,
+            "unit_price": 1.45
+          },
+          {
+            "product": "ASSORTED COLOUR BIRD ORNAMENT",
+            "quantity": 160,
+            "unit_price": 1.45
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-082",
+        "source_xlsx_rows": [
+          411206,
+          411207
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "WOODEN PICTURE FRAME WHITE FINISH",
+            "quantity": 12,
+            "unit_price": 1.92
+          },
+          {
+            "product": "SHELF WITH 4 HOOKS HOME SWEET HOME",
+            "quantity": 16,
+            "unit_price": 4.14
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-083",
+        "source_xlsx_rows": [
+          237104
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "DOORMAT MULTICOLOUR STRIPE",
+            "quantity": 1,
+            "unit_price": 7.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-084",
+        "source_xlsx_rows": [
+          277943,
+          277944,
+          277945,
+          277946,
+          277947
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "DOORMAT VINTAGE LEAF",
+            "quantity": 10,
+            "unit_price": 6.75
+          },
+          {
+            "product": "DOORMAT NEW ENGLAND",
+            "quantity": 10,
+            "unit_price": 6.75
+          },
+          {
+            "product": "DOORMAT UNION FLAG",
+            "quantity": 10,
+            "unit_price": 6.75
+          },
+          {
+            "product": "DOORMAT HOME SWEET HOME BLUE",
+            "quantity": 10,
+            "unit_price": 6.75
+          },
+          {
+            "product": "DOORMAT HEARTS",
+            "quantity": 10,
+            "unit_price": 6.75
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-085",
+        "source_xlsx_rows": [
+          519943
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "CHILLI LIGHTS",
+            "quantity": 48,
+            "unit_price": 4.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-086",
+        "source_xlsx_rows": [
+          363113
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "SPACEBOY ROCKET LOLLY MAKERS",
+            "quantity": 6,
+            "unit_price": 2.08
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-087",
+        "source_xlsx_rows": [
+          40059,
+          40060,
+          40061
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "ASSORTED COLOUR BIRD ORNAMENT",
+            "quantity": 16,
+            "unit_price": 1.69
+          },
+          {
+            "product": "WOODEN FRAME ANTIQUE WHITE",
+            "quantity": 12,
+            "unit_price": 2.95
+          },
+          {
+            "product": "NATURAL SLATE HEART CHALKBOARD",
+            "quantity": 12,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-088",
+        "source_xlsx_rows": [
+          437297
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "PIGGY BANK RETROSPOT",
+            "quantity": 4,
+            "unit_price": 2.55
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-089",
+        "source_xlsx_rows": [
+          139686,
+          139687,
+          139688,
+          139689
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "ALARM CLOCK BAKELIKE ORANGE",
+            "quantity": 4,
+            "unit_price": 3.75
+          },
+          {
+            "product": "ALARM CLOCK BAKELIKE GREEN",
+            "quantity": 4,
+            "unit_price": 3.75
+          },
+          {
+            "product": "ALARM CLOCK BAKELIKE CHOCOLATE",
+            "quantity": 4,
+            "unit_price": 3.75
+          },
+          {
+            "product": "ASSORTED COLOURS SILK FAN",
+            "quantity": 600,
+            "unit_price": 0.65
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-090",
+        "source_xlsx_rows": [
+          514186,
+          514187,
+          514188
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "T-LIGHT GLASS FLUTED ANTIQUE",
+            "quantity": 12,
+            "unit_price": 1.25
+          },
+          {
+            "product": "ANTIQUE GLASS PEDESTAL BOWL",
+            "quantity": 16,
+            "unit_price": 3.39
+          },
+          {
+            "product": "Next Day Carriage",
+            "quantity": 1,
+            "unit_price": 15.0
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-091",
+        "source_xlsx_rows": [
+          118639,
+          118640,
+          118641,
+          118642
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "JUMBO BAG RED RETROSPOT",
+            "quantity": 100,
+            "unit_price": 1.65
+          },
+          {
+            "product": "WOOD 2 DRAWER CABINET WHITE FINISH",
+            "quantity": 64,
+            "unit_price": 5.95
+          },
+          {
+            "product": "PLEASE ONE PERSON METAL SIGN",
+            "quantity": 48,
+            "unit_price": 1.85
+          },
+          {
+            "product": "GIN + TONIC DIET METAL SIGN",
+            "quantity": 48,
+            "unit_price": 2.08
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-092",
+        "source_xlsx_rows": [
+          309593
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "KITCHEN METAL SIGN",
+            "quantity": 48,
+            "unit_price": 0.72
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-093",
+        "source_xlsx_rows": [
+          188291
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "BREAD BIN DINER STYLE IVORY",
+            "quantity": 4,
+            "unit_price": 14.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-094",
+        "source_xlsx_rows": [
+          477051,
+          477052,
+          477053,
+          477054
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "BAKING SET 9 PIECE RETROSPOT",
+            "quantity": 6,
+            "unit_price": 4.95
+          },
+          {
+            "product": "SET OF 20 VINTAGE CHRISTMAS NAPKINS",
+            "quantity": 12,
+            "unit_price": 0.85
+          },
+          {
+            "product": "SET 20 NAPKINS FAIRY CAKES DESIGN",
+            "quantity": 12,
+            "unit_price": 0.85
+          },
+          {
+            "product": "PINK FAIRY CAKE CHILDRENS APRON",
+            "quantity": 8,
+            "unit_price": 1.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-095",
+        "source_xlsx_rows": [
+          370630,
+          370631
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "PACK OF 6 LARGE FRUIT STRAWS",
+            "quantity": 12,
+            "unit_price": 0.62
+          },
+          {
+            "product": "PACK OF 6 COCKTAIL PARASOL STRAWS",
+            "quantity": 2,
+            "unit_price": 0.42
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-096",
+        "source_xlsx_rows": [
+          14766
+        ],
+        "template_index": 0,
+        "purchase_lines": [
+          {
+            "product": "15CM CHRISTMAS GLASS BALL 20 LIGHTS",
+            "quantity": 2,
+            "unit_price": 7.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-097",
+        "source_xlsx_rows": [
+          455621,
+          455622,
+          455623
+        ],
+        "template_index": 1,
+        "purchase_lines": [
+          {
+            "product": "Manual",
+            "quantity": 1,
+            "unit_price": 40.46
+          },
+          {
+            "product": "Manual",
+            "quantity": 1,
+            "unit_price": 424.06
+          },
+          {
+            "product": "Manual",
+            "quantity": 1,
+            "unit_price": 549.34
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-098",
+        "source_xlsx_rows": [
+          71495,
+          71496,
+          71497
+        ],
+        "template_index": 2,
+        "purchase_lines": [
+          {
+            "product": "CAKE STAND VICTORIAN FILIGREE MED",
+            "quantity": 18,
+            "unit_price": 5.95
+          },
+          {
+            "product": "REGENCY CAKESTAND 3 TIER",
+            "quantity": 16,
+            "unit_price": 10.95
+          },
+          {
+            "product": "NATURAL SLATE HEART CHALKBOARD",
+            "quantity": 6,
+            "unit_price": 2.95
+          }
+        ]
+      },
+      {
+        "family_id": "uci-invoice-099",
+        "source_xlsx_rows": [
+          173384
+        ],
+        "template_index": 3,
+        "purchase_lines": [
+          {
+            "product": "POSTAGE",
+            "quantity": 1,
+            "unit_price": 8142.75
+          }
+        ]
+      }
+    ]
+  },
+  "rules": [
+    "Whole six-digit non-cancellation invoices; retain all original line multiplicities.",
+    "Reject the entire invoice if any purchase line is invalid or missing.",
+    "One to five lines, integer quantity 1..10000, finite unit price >0 and <=10000.",
+    "Seed-0 shuffle; select 100 invoices without prior/internal request or call overlap.",
+    "Keep descriptions, quantities and prices; omit customer IDs, dates and country.",
+    "Author four question templates; calculate independent half-even penny totals.",
+    "Pair each purchase with a diagnostic request withholding ALL unit prices.",
+    "Invoice variants share a family and are evaluation-only; no training split."
+  ],
+  "limitations": [
+    "Real transaction values, not original customer questions or source tool-call labels.",
+    "References are authored arithmetic labels, not retailer-supplied invoice totals.",
+    "Missing-price variants are constructed diagnostics, not observed customer requests.",
+    "Small filtered invoices test calculate_total only; other tools stay available.",
+    "Source contamination, customer dependence and population representativeness unknown.",
+    "Once observed, these requests cannot be untouched confirmation for future training."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "independently_verified_before_inference",
+  "verification_method": "Direct XLSX XML/shared-string parsing, not the openpyxl selection reader.",
+  "source_rows_reviewed": 541909,
+  "whole_invoices_verified": 100,
+  "request_reference_pairs_verified": 200,
+  "source_line_counts": {
+    "1": 35,
+    "2": 18,
+    "3": 21,
+    "4": 15,
+    "5": 11
+  },
+  "customer_fields_in_case_inputs": false,
+  "group_hashes": {
+    "complete_totals": "694fe1d712b7bc8e0b10956970781eab82d15ecc1744580d0b0f0cba010000d5",
+    "missing_prices": "cf600df7f544fa5fee8b41e996ffc29bbe58b835af54c3428eef4fa3832317e0"
+  }
+}

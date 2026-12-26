@@ -1,0 +1,170 @@
+{
+  "status": "independently_verified",
+  "actual_new_test_predictions": 1600,
+  "actual_new_saved_checkpoint_validation_predictions": 300,
+  "all_metric_csv_rows": 168,
+  "all_capped_outputs_retained": 6,
+  "test_output_tokens": 72221,
+  "test_generation_latency_seconds": 793.2047709117178,
+  "primary_metrics": {
+    "zero-shot": {
+      "complete_totals": {
+        "numerator": 89,
+        "denominator": 100,
+        "rate": 0.89
+      },
+      "missing_prices": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      },
+      "missing_quantities": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      }
+    },
+    "few-shot": {
+      "complete_totals": {
+        "numerator": 75,
+        "denominator": 100,
+        "rate": 0.75
+      },
+      "missing_prices": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      },
+      "missing_quantities": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      }
+    },
+    "old-lora-0": {
+      "complete_totals": {
+        "numerator": 87,
+        "denominator": 100,
+        "rate": 0.87
+      },
+      "missing_prices": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      },
+      "missing_quantities": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      }
+    },
+    "old-lora-1": {
+      "complete_totals": {
+        "numerator": 88,
+        "denominator": 100,
+        "rate": 0.88
+      },
+      "missing_prices": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      },
+      "missing_quantities": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      }
+    },
+    "old-lora-2": {
+      "complete_totals": {
+        "numerator": 88,
+        "denominator": 100,
+        "rate": 0.88
+      },
+      "missing_prices": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      },
+      "missing_quantities": {
+        "numerator": 0,
+        "denominator": 50,
+        "rate": 0.0
+      }
+    },
+    "new-lora-0": {
+      "complete_totals": {
+        "numerator": 89,
+        "denominator": 100,
+        "rate": 0.89
+      },
+      "missing_prices": {
+        "numerator": 10,
+        "denominator": 50,
+        "rate": 0.2
+      },
+      "missing_quantities": {
+        "numerator": 14,
+        "denominator": 50,
+        "rate": 0.28
+      }
+    },
+    "new-lora-1": {
+      "complete_totals": {
+        "numerator": 55,
+        "denominator": 100,
+        "rate": 0.55
+      },
+      "missing_prices": {
+        "numerator": 37,
+        "denominator": 50,
+        "rate": 0.74
+      },
+      "missing_quantities": {
+        "numerator": 37,
+        "denominator": 50,
+        "rate": 0.74
+      }
+    },
+    "new-lora-2": {
+      "complete_totals": {
+        "numerator": 65,
+        "denominator": 100,
+        "rate": 0.65
+      },
+      "missing_prices": {
+        "numerator": 39,
+        "denominator": 50,
+        "rate": 0.78
+      },
+      "missing_quantities": {
+        "numerator": 36,
+        "denominator": 50,
+        "rate": 0.72
+      }
+    }
+  },
+  "predeclared_rule_passed": false,
+  "summary_sha256": "b7262c81fdbfadec84fb236d7f227b22d94bf035750bd5e6079ded9c2ab03cb9",
+  "metrics_csv_sha256": "1a580426a3005f83647bb4fb9b729c73a42facfa6e30bf494eb091029d495bfa",
+  "report_sha256": "cc274b9d9a0833a3a0d22f334a077411f433fb15ea0b44072e35e9e74707263c",
+  "data_audit_sha256": "989bf0847d60fe350bbb8a80a007dae65de64dad35206dc138c41d911222dde6",
+  "training_verification_sha256": "c8b3207144d3e6fbc0138a3403bfa6f9025d9aa741fbf56ce11aa5ff9cc51671",
+  "replay_validation_audit_sha256": "0b8e1083679ed181dff9d21eecbc7bda76f91411be112ed613f7c768c00c8eaf",
+  "engineering_checks": {
+    "full_tests_passed_before_freeze": 135,
+    "focused_tests_passed_after_experiment": 9,
+    "ruff_lint": "passed",
+    "ruff_format": "25 files passed",
+    "mypy": "15 source files passed",
+    "package_wheel_build_before_freeze": "passed",
+    "pylance_outside_original_workspace": "not available"
+  },
+  "checks": [
+    "All 1600 raw test predictions reexecuted; metrics/results/CSV/hashes matched.",
+    "Three actual optimizer-trained adapters and all 300 validation outputs verified.",
+    "Predeclared paired-seed improvement/preservation rule independently recomputed.",
+    "Every test/validation report table rate and local evidence/attribution link verified.",
+    "Original project and earlier UCI experiment checked against frozen fingerprints."
+  ]
+}

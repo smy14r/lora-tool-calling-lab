@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "source_url": "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2/resolve/e7f4b6456019f5d8bcb991ef0dd67d8ff23221ac/glaive-function-calling-v2.json",
+  "source_revision": "e7f4b6456019f5d8bcb991ef0dd67d8ff23221ac",
+  "source_sha256": "e9b5d671812b5ca2fbd7b625a37d5c99a19576c37252cdc806defe256aea6dad",
+  "license": "Apache-2.0",
+  "license_metadata_url": "https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2/raw/e7f4b6456019f5d8bcb991ef0dd67d8ff23221ac/README.md",
+  "cases_sha256": "cc669a530bc5e2ec5f2aed3888293225b1cf54ba7a3b5d574a94025b1010380c",
+  "prior_cases_reviewed": 544,
+  "prior_data_sha256": {
+    "data/pilot/train.jsonl": "76971438964c84204a3a5c8aab1ff530ab3eaca294fcd65f33046d362f3d7ede",
+    "data/pilot/validation.jsonl": "a3d0231b2efd5fde9cb8b389590aa6f246cbcccea7346d35064a29fa5309ec1d",
+    "data/pilot/test.jsonl": "494a7057d85735e5808aa2bb5ef76850d264e74c1b39eaaea737a8746e546783",
+    "data/pilot/held_out.jsonl": "2503440bc719e973f91c66a9cf346327ba3f578a2cafef95554157020b00f4a4",
+    "data/stress-v1/paraphrases.jsonl": "078960a91c06dcb0bb068a83fb4d291058e7524300f6e71c6c5d94017f07908c",
+    "data/stress-v1/missing_arguments.jsonl": "6c75781b0dc6e545258a21dae069a9c015293b710c785af80c45efc1648c8d33",
+    "data/stress-v1/unsupported.jsonl": "35fcc2550d76e725124bf84e2c3580b4fe1b2a0f911ba6f6590769ce92c3ee5c",
+    "data/stress-v1/boundaries.jsonl": "c85053f914024272edd08c903bedc52e577df6f02707009eafbfe3cc8f48f1b6",
+    "data/holdout-v1/paraphrases.jsonl": "e06ac4c75a3c4ef0aa219c37d48e4529f27c11a7cb76c686e0b4329aa5c8ac13",
+    "data/holdout-v1/missing_arguments.jsonl": "ba48727eca487f2b440b8e1ac5c04744c368f2397027675a05ed4ea629b44b3b",
+    "data/holdout-v1/unsupported.jsonl": "bad9cfc0538c24adf357edace2650e93e474b15f34e8e6d97e389af23df2bb95",
+    "data/holdout-v1/boundaries.jsonl": "287fb7d1f8420819f47c9655567a77bd903d4a7202dc605688ebec3d25b67331",
+    "data/smoke_cases.jsonl": "5d8619db9b4db6518516ecfbfbcd9f591cac9532c04160015edf8a6cf794c684"
+  },
+  "audit": {
+    "source_rows_reviewed": 112960,
+    "candidate_counts": {
+      "candidate_turns": 45,
+      "conversion_contract_not_admitted": 40,
+      "non_item_total_contract": 2,
+      "inconsistent_source_oracle": 1,
+      "not_self_contained": 1,
+      "accepted": 1
+    },
+    "provenance": [
+      {
+        "case_id": "glaive-101797-0",
+        "source_row_index": 101797,
+        "source_user_turn": 0,
+        "original_function": "calculate_total_cost",
+        "original_arguments": {
+          "items": [
+            {
+              "name": "apple",
+              "quantity": 3,
+              "price": 1
+            },
+            {
+              "name": "milk",
+              "quantity": 2,
+              "price": 2.5
+            },
+            {
+              "name": "bread",
+              "quantity": 5,
+              "price": 3
+            }
+          ]
+        },
+        "original_response": {
+          "total_cost": 23.0
+        },
+        "original_system": "SYSTEM: You are a helpful assistant with access to the following functions. Use them if required -\n{\n    \"name\": \"calculate_total_cost\",\n    \"description\": \"Calculate the total cost of multiple items\",\n    \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n            \"items\": {\n                \"type\": \"array\",\n                \"items\": {\n                    \"type\": \"object\",\n                    \"properties\": {\n                        \"name\": {\n                            \"type\": \"string\"\n                        },\n                        \"quantity\": {\n                            \"type\": \"integer\"\n                        },\n                        \"price\": {\n                            \"type\": \"number\"\n                        }\n                    },\n                    \"required\": [\n                        \"name\",\n                        \"quantity\",\n                        \"price\"\n                    ]\n                }\n            }\n        },\n        \"required\": [\n            \"items\"\n        ]\n    }\n}\n\n{\n    \"name\": \"search_recipes\",\n    \"description\": \"Search for recipes based on ingredients\",\n    \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n            \"ingredients\": {\n                \"type\": \"array\",\n                \"items\": {\n                    \"type\": \"string\"\n                },\n                \"description\": \"The ingredients to search for in recipes\"\n            }\n        },\n        \"required\": [\n            \"ingredients\"\n        ]\n    }\n}\n\n"
+      }
+    ]
+  },
+  "adaptations": [
+    "User request retained verbatim apart from surrounding whitespace.",
+    "Original item-total function renamed calculate_total; price renamed unit_price.",
+    "Item names removed; original availability replaced by four frozen tools.",
+    "Independent decimal total checked against original response and local executor."
+  ],
+  "limitations": [
+    "Compatibility-selected external synthetic requests, not native BFCL results.",
+    "Only item totals admitted; source conversions were outside the reviewed metric scope.",
+    "A tiny single-family check cannot complete adequate independent validation.",
+    "Template lineage, base-model contamination, and population independence unknown."
+  ]
+}

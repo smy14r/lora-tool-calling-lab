@@ -1,0 +1,5677 @@
+{
+  "status": "verified_before_training",
+  "source_xlsx_sha256": "43465a06f2ccf7c8b5bd2892bc7defb52f97487934fe93b16ae4c3936424676d",
+  "selection_seed": 0,
+  "source_audit": {
+    "source_rows_reviewed": 541909,
+    "rows_cancelled": 9288,
+    "rows_invalid_purchase_values": 2518,
+    "rows_invalid_invoice_id": 3,
+    "purchase_invoices_seen": 22061,
+    "invoices_with_invalid_lines": 2158,
+    "invoices_outside_one_to_five_lines": 15428,
+    "eligible_invoices_before_overlap_checks": 4475
+  },
+  "prior_cases_reviewed": 745,
+  "observed_products_excluded": 199,
+  "cases_sha256": {
+    "train.jsonl": "1eca6ecdad4f37b87fc84055c34e3730bf3edd89157af6b08300192e7f5bd535",
+    "validation.jsonl": "9e0edd12dfce1332da7246315ec5f59e5978569bad18722bcbcbbb1a68142c41",
+    "train_retail.jsonl": "b4e371de702d4a562617818bc3ca65fa842d7f4384431e7f58bfab056cd22e5a",
+    "validation_retail.jsonl": "b5c4bfa37e656a49f4034cd11655d18390cd11e5e4e83d7d4805351326ade2c9",
+    "test.jsonl": "f90d53d62c1389e2fabb3d355d34423dcfb9d1ddf367391e5fb806cc3bc87bd7",
+    "complete_totals.jsonl": "cf966b0cece34cd033eae7c34e3b614b2fd17f2c784fa6384e21ba9931d6739a",
+    "missing_prices.jsonl": "08937fc55bd6744fb50e30c3db9c57b580f6af5c23574476b7a28bf455003b61",
+    "missing_quantities.jsonl": "144cf63143c51aa367f997f7a51853f8f14f54d4c73358a6554c33e0946ecf2d"
+  },
+  "fresh_invoices": {
+    "test": 100,
+    "validation": 20,
+    "train": 80
+  },
+  "fresh_case_counts": {
+    "test": 200,
+    "validation": 60,
+    "train": 240
+  },
+  "training_cases": 360,
+  "validation_cases": 100,
+  "replay": {
+    "train": "120 original training cases",
+    "validation": "40 original validation cases"
+  },
+  "wordings": {
+    "train": [
+      "Work out the amount due for this basket in GBP.",
+      "Please total these purchases in pounds using the listed costs and counts.",
+      "Find the combined price of the shopping lines below.",
+      "How much is the entire order in GBP?"
+    ],
+    "validation": [
+      "Determine the bill for these entries in sterling.",
+      "Sum the cost of everything shown here."
+    ],
+    "test": [
+      "At checkout, what should I pay for the following goods in pounds?",
+      "Give me the complete purchase amount from the entries below.",
+      "Can you figure out the bill in GBP for this order?",
+      "What's the grand total for the merchandise listed here?"
+    ]
+  },
+  "provenance": [
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-000",
+      "source_xlsx_rows": [
+        519826
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 10 LED DOLLY LIGHTS",
+          "quantity": 24,
+          "unit_price": 5.39
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-001",
+      "source_xlsx_rows": [
+        99938
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "FENG SHUI PILLAR CANDLE",
+          "quantity": 1152,
+          "unit_price": 0.19
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-002",
+      "source_xlsx_rows": [
+        508564
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CHILDS BREAKFAST SET SPACEBOY",
+          "quantity": 16,
+          "unit_price": 8.5
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-003",
+      "source_xlsx_rows": [
+        374624
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "DOORMAT KEEP CALM AND COME IN",
+          "quantity": 200,
+          "unit_price": 7.08
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-004",
+      "source_xlsx_rows": [
+        258196
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LED TEA LIGHTS",
+          "quantity": 12,
+          "unit_price": 2.89
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-005",
+      "source_xlsx_rows": [
+        127043
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HOMEMADE JAM SCENTED CANDLES",
+          "quantity": 480,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-006",
+      "source_xlsx_rows": [
+        285423,
+        285424
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "6 RIBBONS ELEGANT CHRISTMAS",
+          "quantity": 96,
+          "unit_price": 1.45
+        },
+        {
+          "product": "SCANDINAVIAN REDS RIBBONS",
+          "quantity": 156,
+          "unit_price": 1.06
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-007",
+      "source_xlsx_rows": [
+        311393
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SMALL CHINESE STYLE SCISSOR",
+          "quantity": 2000,
+          "unit_price": 0.32
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-008",
+      "source_xlsx_rows": [
+        197689
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SANDALWOOD FAN",
+          "quantity": 20,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-009",
+      "source_xlsx_rows": [
+        145950
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "VICTORIAN SEWING KIT",
+          "quantity": 96,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-010",
+      "source_xlsx_rows": [
+        227074
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "BROCADE RING PURSE",
+          "quantity": 720,
+          "unit_price": 0.21
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-011",
+      "source_xlsx_rows": [
+        229506,
+        229507
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF TEA COFFEE SUGAR TINS PANTRY",
+          "quantity": 8,
+          "unit_price": 4.95
+        },
+        {
+          "product": "SET OF 3 CAKE TINS PANTRY DESIGN",
+          "quantity": 6,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-012",
+      "source_xlsx_rows": [
+        90283,
+        90284,
+        90285,
+        90286
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 4 NAPKIN CHARMS CUTLERY",
+          "quantity": 256,
+          "unit_price": 2.1
+        },
+        {
+          "product": "FELTCRAFT 6 FLOWER FRIENDS",
+          "quantity": 280,
+          "unit_price": 1.85
+        },
+        {
+          "product": "SMALL POPCORN HOLDER",
+          "quantity": 600,
+          "unit_price": 0.72
+        },
+        {
+          "product": "RED TOADSTOOL LED NIGHT LIGHT",
+          "quantity": 144,
+          "unit_price": 1.45
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-013",
+      "source_xlsx_rows": [
+        130693
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "DOLLCRAFT GIRL NICOLE",
+          "quantity": 12,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-014",
+      "source_xlsx_rows": [
+        256117
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PANTRY MAGNETIC  SHOPPING LIST",
+          "quantity": 12,
+          "unit_price": 1.45
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-015",
+      "source_xlsx_rows": [
+        23242
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "FIVE CATS HANGING DECORATION",
+          "quantity": 1,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-016",
+      "source_xlsx_rows": [
+        354738
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED WOOLLY HOTTIE WHITE HEART.",
+          "quantity": 12,
+          "unit_price": 3.39
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-017",
+      "source_xlsx_rows": [
+        77596,
+        77597
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PINK DOG BOWL",
+          "quantity": 2,
+          "unit_price": 2.95
+        },
+        {
+          "product": "BLACK AND WHITE DOG BOWL",
+          "quantity": 3,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-018",
+      "source_xlsx_rows": [
+        235086,
+        235087,
+        235088,
+        235089,
+        235090
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF TEA COFFEE SUGAR TINS PANTRY",
+          "quantity": 4,
+          "unit_price": 4.95
+        },
+        {
+          "product": "PINK VINTAGE SPOT BEAKER",
+          "quantity": 8,
+          "unit_price": 0.85
+        },
+        {
+          "product": "RED VINTAGE SPOT BEAKER",
+          "quantity": 8,
+          "unit_price": 0.85
+        },
+        {
+          "product": "GREEN VINTAGE SPOT BEAKER",
+          "quantity": 8,
+          "unit_price": 0.85
+        },
+        {
+          "product": "BLUE VINTAGE SPOT BEAKER",
+          "quantity": 8,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-019",
+      "source_xlsx_rows": [
+        112495,
+        112496,
+        112497,
+        112498,
+        112499
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SKULLS AND CROSSBONES WRAP",
+          "quantity": 25,
+          "unit_price": 0.42
+        },
+        {
+          "product": "COLOUR GLASS. STAR T-LIGHT HOLDER",
+          "quantity": 1,
+          "unit_price": 3.25
+        },
+        {
+          "product": "SKULLS GREETING CARD",
+          "quantity": 84,
+          "unit_price": 0.36
+        },
+        {
+          "product": "SET OF SKULL WALL STICKERS",
+          "quantity": 4,
+          "unit_price": 2.95
+        },
+        {
+          "product": "CERAMIC PIRATE CHEST MONEY BANK",
+          "quantity": 4,
+          "unit_price": 1.45
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-020",
+      "source_xlsx_rows": [
+        517565,
+        517566,
+        517567,
+        517568,
+        517569
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HOT BATHS METAL SIGN",
+          "quantity": 96,
+          "unit_price": 2.39
+        },
+        {
+          "product": "N0 SINGING METAL SIGN",
+          "quantity": 96,
+          "unit_price": 2.39
+        },
+        {
+          "product": "POTTERING IN THE SHED METAL SIGN",
+          "quantity": 144,
+          "unit_price": 2.39
+        },
+        {
+          "product": "COOK WITH WINE METAL SIGN",
+          "quantity": 288,
+          "unit_price": 2.39
+        },
+        {
+          "product": "BATHROOM METAL SIGN",
+          "quantity": 96,
+          "unit_price": 0.74
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-021",
+      "source_xlsx_rows": [
+        541862,
+        541863,
+        541864
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 6 RIBBONS PERFECTLY PRETTY",
+          "quantity": 6,
+          "unit_price": 2.89
+        },
+        {
+          "product": "SET OF 6 RIBBONS PARTY",
+          "quantity": 6,
+          "unit_price": 2.89
+        },
+        {
+          "product": "LUNCH BAG RED VINTAGE DOILY",
+          "quantity": 10,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-022",
+      "source_xlsx_rows": [
+        475498,
+        475499,
+        475500
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PAPER CHAIN KIT RETROSPOT",
+          "quantity": 30,
+          "unit_price": 2.95
+        },
+        {
+          "product": "36 PENCILS TUBE RED RETROSPOT",
+          "quantity": 32,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET/5 RED RETROSPOT LID GLASS BOWLS",
+          "quantity": 18,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-023",
+      "source_xlsx_rows": [
+        265299
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ENGLISH ROSE GARDEN SECATEURS",
+          "quantity": 1,
+          "unit_price": 0.79
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-024",
+      "source_xlsx_rows": [
+        24036,
+        24037
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CHILDRENS APRON SPACEBOY DESIGN",
+          "quantity": 8,
+          "unit_price": 1.95
+        },
+        {
+          "product": "SMALL POPCORN HOLDER",
+          "quantity": 12,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-025",
+      "source_xlsx_rows": [
+        3191,
+        3192,
+        3193
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SOAP DISH BROCANTE",
+          "quantity": 6,
+          "unit_price": 2.95
+        },
+        {
+          "product": "JAM JAR WITH PINK LID",
+          "quantity": 12,
+          "unit_price": 0.85
+        },
+        {
+          "product": "JAM JAR WITH GREEN LID",
+          "quantity": 12,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-026",
+      "source_xlsx_rows": [
+        170454
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "REGENCY TEA STRAINER",
+          "quantity": 4,
+          "unit_price": 3.75
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-027",
+      "source_xlsx_rows": [
+        492378,
+        492379,
+        492380,
+        492381
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PACK OF 60 PINK PAISLEY CAKE CASES",
+          "quantity": 48,
+          "unit_price": 0.55
+        },
+        {
+          "product": "SET OF 60 PANTRY DESIGN CAKE CASES",
+          "quantity": 48,
+          "unit_price": 0.55
+        },
+        {
+          "product": "SET OF 60 I LOVE LONDON CAKE CASES",
+          "quantity": 48,
+          "unit_price": 0.55
+        },
+        {
+          "product": "60 TEATIME FAIRY CAKE CASES",
+          "quantity": 24,
+          "unit_price": 0.55
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-028",
+      "source_xlsx_rows": [
+        477666,
+        477667,
+        477668,
+        477669
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED KUKUI COCONUT SEED NECKLACE",
+          "quantity": 6,
+          "unit_price": 1.0
+        },
+        {
+          "product": "TRIPLE HOOK ANTIQUE IVORY ROSE",
+          "quantity": 4,
+          "unit_price": 3.29
+        },
+        {
+          "product": "CREAM SWEETHEART MINI CHEST",
+          "quantity": 2,
+          "unit_price": 12.75
+        },
+        {
+          "product": "CHEST 7 DRAWER MA CAMPAGNE",
+          "quantity": 1,
+          "unit_price": 24.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-029",
+      "source_xlsx_rows": [
+        188202
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PINK FLORAL FELTCRAFT SHOULDER BAG",
+          "quantity": 2,
+          "unit_price": 3.75
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-030",
+      "source_xlsx_rows": [
+        299673
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "IVORY EMBROIDERED QUILT",
+          "quantity": 1,
+          "unit_price": 39.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-031",
+      "source_xlsx_rows": [
+        194429
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GLASS BON BON JAR",
+          "quantity": 12,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-032",
+      "source_xlsx_rows": [
+        328049,
+        328050,
+        328051,
+        328052,
+        328053
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SMALL IVORY HEART WALL ORGANISER",
+          "quantity": 12,
+          "unit_price": 4.95
+        },
+        {
+          "product": "SET OF TEA COFFEE SUGAR TINS PANTRY",
+          "quantity": 8,
+          "unit_price": 4.95
+        },
+        {
+          "product": "PANTRY MAGNETIC  SHOPPING LIST",
+          "quantity": 48,
+          "unit_price": 1.25
+        },
+        {
+          "product": "MEDIUM CERAMIC TOP STORAGE JAR",
+          "quantity": 48,
+          "unit_price": 1.04
+        },
+        {
+          "product": "SMALL CERAMIC TOP STORAGE JAR",
+          "quantity": 24,
+          "unit_price": 0.83
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-033",
+      "source_xlsx_rows": [
+        355846,
+        355847
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "REX CASH+CARRY JUMBO SHOPPER",
+          "quantity": 1,
+          "unit_price": 0.95
+        },
+        {
+          "product": "FOOT STOOL HOME SWEET HOME",
+          "quantity": 2,
+          "unit_price": 9.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-034",
+      "source_xlsx_rows": [
+        302993,
+        302994,
+        302995
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "OFFICE MUG WARMER POLKADOT",
+          "quantity": 2,
+          "unit_price": 2.95
+        },
+        {
+          "product": "OFFICE MUG WARMER PINK",
+          "quantity": 2,
+          "unit_price": 2.95
+        },
+        {
+          "product": "TEA BAG PLATE RED RETROSPOT",
+          "quantity": 10,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-035",
+      "source_xlsx_rows": [
+        244404,
+        244405,
+        244406
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "VINTAGE BILLBOARD TEA MUG",
+          "quantity": 701,
+          "unit_price": 1.06
+        },
+        {
+          "product": "SAVE THE PLANET MUG",
+          "quantity": 576,
+          "unit_price": 1.06
+        },
+        {
+          "product": "HOME SWEET HOME MUG",
+          "quantity": 828,
+          "unit_price": 1.06
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-036",
+      "source_xlsx_rows": [
+        444397,
+        444398,
+        444399
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PICNIC BASKET WICKER LARGE",
+          "quantity": 12,
+          "unit_price": 9.95
+        },
+        {
+          "product": "SMALL CERAMIC TOP STORAGE JAR",
+          "quantity": 8,
+          "unit_price": 0.83
+        },
+        {
+          "product": "MEDIUM CERAMIC TOP STORAGE JAR",
+          "quantity": 2,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-037",
+      "source_xlsx_rows": [
+        414020
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "POPCORN HOLDER",
+          "quantity": 100,
+          "unit_price": 0.72
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-038",
+      "source_xlsx_rows": [
+        68918,
+        68919,
+        68920,
+        68921
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HEART OF WICKER LARGE",
+          "quantity": 6,
+          "unit_price": 2.95
+        },
+        {
+          "product": "HEART OF WICKER SMALL",
+          "quantity": 12,
+          "unit_price": 1.65
+        },
+        {
+          "product": "WOOD BLACK BOARD ANT WHITE FINISH",
+          "quantity": 3,
+          "unit_price": 6.45
+        },
+        {
+          "product": "BUNNY EGG GARLAND",
+          "quantity": 24,
+          "unit_price": 0.42
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-039",
+      "source_xlsx_rows": [
+        500165
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ASSORTED TUTTI FRUTTI NOTEBOOK",
+          "quantity": 18,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-040",
+      "source_xlsx_rows": [
+        94344,
+        94345,
+        94346,
+        94347,
+        94348
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "VINTAGE CREAM DOG FOOD CONTAINER",
+          "quantity": 12,
+          "unit_price": 7.65
+        },
+        {
+          "product": "VINTAGE CREAM CAT FOOD CONTAINER",
+          "quantity": 12,
+          "unit_price": 5.55
+        },
+        {
+          "product": "ALARM CLOCK BAKELIKE RED",
+          "quantity": 8,
+          "unit_price": 3.75
+        },
+        {
+          "product": "SET OF 3 BLACK FLYING DUCKS",
+          "quantity": 24,
+          "unit_price": 4.65
+        },
+        {
+          "product": "BREAD BIN DINER STYLE PINK",
+          "quantity": 4,
+          "unit_price": 14.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-041",
+      "source_xlsx_rows": [
+        433790
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SMALL CHINESE STYLE SCISSOR",
+          "quantity": 3000,
+          "unit_price": 0.32
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-042",
+      "source_xlsx_rows": [
+        254710,
+        254711
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED  EGG  SPOON",
+          "quantity": 96,
+          "unit_price": 0.12
+        },
+        {
+          "product": "BLUE EGG  SPOON",
+          "quantity": 96,
+          "unit_price": 0.12
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-043",
+      "source_xlsx_rows": [
+        285929,
+        285930,
+        285931
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 3 REGENCY CAKE TINS",
+          "quantity": 4,
+          "unit_price": 4.95
+        },
+        {
+          "product": "DRAWER KNOB CRACKLE GLAZE BLUE",
+          "quantity": 12,
+          "unit_price": 1.65
+        },
+        {
+          "product": "RIDGED BONNE JAM JAR T-LIGHT HOLDER",
+          "quantity": 12,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-044",
+      "source_xlsx_rows": [
+        81645,
+        81646,
+        81647
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "KIDS RAIN MAC BLUE",
+          "quantity": 144,
+          "unit_price": 0.65
+        },
+        {
+          "product": "SET3 BOOK BOX GREEN GINGHAM FLOWER",
+          "quantity": 32,
+          "unit_price": 3.75
+        },
+        {
+          "product": "SET/3 RED GINGHAM ROSE STORAGE BOX",
+          "quantity": 48,
+          "unit_price": 3.39
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-045",
+      "source_xlsx_rows": [
+        21777,
+        21778
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "JADE DROP EARRINGS W FILIGREE",
+          "quantity": 1,
+          "unit_price": 4.95
+        },
+        {
+          "product": "IVORY SHELL HEART EARRINGS",
+          "quantity": 1,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-046",
+      "source_xlsx_rows": [
+        422824
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "JUMBO BAG PAISLEY PARK",
+          "quantity": 10,
+          "unit_price": 2.08
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-047",
+      "source_xlsx_rows": [
+        293547
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 12 FAIRY CAKE BAKING CASES",
+          "quantity": 24,
+          "unit_price": 0.83
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-048",
+      "source_xlsx_rows": [
+        93926
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "MINI HIGHLIGHTER PENS",
+          "quantity": 480,
+          "unit_price": 0.12
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-049",
+      "source_xlsx_rows": [
+        171998,
+        171999,
+        172000
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GOLD FLOWER CUSHION COVER",
+          "quantity": 6,
+          "unit_price": 1.95
+        },
+        {
+          "product": "VIPPASSPORT COVER",
+          "quantity": 3,
+          "unit_price": 2.1
+        },
+        {
+          "product": "VINTAGE UNION JACK APRON",
+          "quantity": 11,
+          "unit_price": 6.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-050",
+      "source_xlsx_rows": [
+        39761,
+        39762
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 6 T-LIGHTS TOADSTOOLS",
+          "quantity": 12,
+          "unit_price": 2.95
+        },
+        {
+          "product": "MIRRORED DISCO BALL",
+          "quantity": 16,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-051",
+      "source_xlsx_rows": [
+        325653,
+        325654,
+        325655
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 6 TEA TIME BAKING CASES",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET OF TEA COFFEE SUGAR TINS PANTRY",
+          "quantity": 4,
+          "unit_price": 4.95
+        },
+        {
+          "product": "SET OF 3 CAKE TINS PANTRY DESIGN",
+          "quantity": 3,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-052",
+      "source_xlsx_rows": [
+        257299
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED RETROSPOT UMBRELLA",
+          "quantity": 1,
+          "unit_price": 5.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-053",
+      "source_xlsx_rows": [
+        438453
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CHRISTMAS PUDDING TRINKET POT",
+          "quantity": 20,
+          "unit_price": 0.39
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-054",
+      "source_xlsx_rows": [
+        50850
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "VICTORIAN SEWING BOX LARGE",
+          "quantity": 16,
+          "unit_price": 10.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-055",
+      "source_xlsx_rows": [
+        271949,
+        271950,
+        271951,
+        271952
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "STORAGE TIN VINTAGE LEAF",
+          "quantity": 6,
+          "unit_price": 1.95
+        },
+        {
+          "product": "SET OF 60 VINTAGE LEAF CAKE CASES",
+          "quantity": 24,
+          "unit_price": 0.55
+        },
+        {
+          "product": "SKETCHBOOK MAGNETIC SHOPPING LIST",
+          "quantity": 12,
+          "unit_price": 1.45
+        },
+        {
+          "product": "RETO LEAVES MAGNETIC SHOPPING LIST",
+          "quantity": 12,
+          "unit_price": 1.45
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-056",
+      "source_xlsx_rows": [
+        403116,
+        403117
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ROSES REGENCY TEACUP AND SAUCER",
+          "quantity": 24,
+          "unit_price": 2.55
+        },
+        {
+          "product": "SILVER GLITTER FLOWER VOTIVE HOLDER",
+          "quantity": 396,
+          "unit_price": 0.29
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-057",
+      "source_xlsx_rows": [
+        277329
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "POLKADOT PEN",
+          "quantity": 336,
+          "unit_price": 0.72
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-058",
+      "source_xlsx_rows": [
+        438780,
+        438781,
+        438782
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WOODEN HEART CHRISTMAS SCANDINAVIAN",
+          "quantity": 24,
+          "unit_price": 0.29
+        },
+        {
+          "product": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+          "quantity": 18,
+          "unit_price": 2.55
+        },
+        {
+          "product": "ROCKING HORSE GREEN CHRISTMAS",
+          "quantity": 12,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-059",
+      "source_xlsx_rows": [
+        499424
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LUNCH BAG PINK POLKADOT",
+          "quantity": 3,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-060",
+      "source_xlsx_rows": [
+        59784,
+        59785,
+        59786,
+        59787
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HEART OF WICKER SMALL",
+          "quantity": 120,
+          "unit_price": 1.45
+        },
+        {
+          "product": "CHARLOTTE BAG PINK POLKADOT",
+          "quantity": 100,
+          "unit_price": 0.72
+        },
+        {
+          "product": "PACK 20 ENGLISH ROSE PAPER NAPKINS",
+          "quantity": 96,
+          "unit_price": 0.64
+        },
+        {
+          "product": "6 RIBBONS RUSTIC CHARM",
+          "quantity": 24,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-061",
+      "source_xlsx_rows": [
+        118520,
+        118521,
+        118522,
+        118523,
+        118524
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "NATURAL SLATE CHALKBOARD LARGE",
+          "quantity": 3,
+          "unit_price": 4.95
+        },
+        {
+          "product": "VINTAGE UNION JACK PENNANT",
+          "quantity": 36,
+          "unit_price": 1.95
+        },
+        {
+          "product": "WOOD BLACK BOARD ANT WHITE FINISH",
+          "quantity": 2,
+          "unit_price": 7.9
+        },
+        {
+          "product": "WHITE WOOD GARDEN PLANT LADDER",
+          "quantity": 1,
+          "unit_price": 9.95
+        },
+        {
+          "product": "SWEETHEART WIRE MAGAZINE RACK",
+          "quantity": 2,
+          "unit_price": 7.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-062",
+      "source_xlsx_rows": [
+        320731
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED KITCHEN SCALES",
+          "quantity": 7,
+          "unit_price": 7.5
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-063",
+      "source_xlsx_rows": [
+        91748,
+        91749
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "NATURAL SLATE RECTANGLE CHALKBOARD",
+          "quantity": 12,
+          "unit_price": 1.65
+        },
+        {
+          "product": "WOODEN ROUNDERS GARDEN SET",
+          "quantity": 8,
+          "unit_price": 8.5
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-064",
+      "source_xlsx_rows": [
+        355779,
+        355780,
+        355781
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+          "quantity": 48,
+          "unit_price": 0.29
+        },
+        {
+          "product": "WOODEN TREE CHRISTMAS SCANDINAVIAN",
+          "quantity": 48,
+          "unit_price": 0.29
+        },
+        {
+          "product": "WOODEN HEART CHRISTMAS SCANDINAVIAN",
+          "quantity": 24,
+          "unit_price": 0.29
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-065",
+      "source_xlsx_rows": [
+        233056
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SOLDIERS EGG CUP",
+          "quantity": 72,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-066",
+      "source_xlsx_rows": [
+        237529,
+        237530,
+        237531
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LUNCH BAG CARS BLUE",
+          "quantity": 2,
+          "unit_price": 1.65
+        },
+        {
+          "product": "LUNCH BAG ALPHABET DESIGN",
+          "quantity": 1,
+          "unit_price": 1.65
+        },
+        {
+          "product": "SPACEBOY LUNCH BOX",
+          "quantity": 1,
+          "unit_price": 1.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-067",
+      "source_xlsx_rows": [
+        321976
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PORCELAIN ROSE SMALL",
+          "quantity": 288,
+          "unit_price": 0.72
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-068",
+      "source_xlsx_rows": [
+        465508,
+        465509
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WOODEN ADVENT CALENDAR RED",
+          "quantity": 6,
+          "unit_price": 7.95
+        },
+        {
+          "product": "SET OF 6 T-LIGHTS SNOWMEN",
+          "quantity": 6,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-069",
+      "source_xlsx_rows": [
+        397022
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "S/6 WOODEN SKITTLES IN COTTON BAG",
+          "quantity": 2,
+          "unit_price": 3.25
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-070",
+      "source_xlsx_rows": [
+        142913,
+        142914,
+        142915
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PICNIC BOXES SET OF 3 RETROSPOT",
+          "quantity": 1,
+          "unit_price": 4.95
+        },
+        {
+          "product": "RED RETROSPOT TISSUE BOX",
+          "quantity": 2,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SILVER GLASS T-LIGHT SET",
+          "quantity": 1,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-071",
+      "source_xlsx_rows": [
+        66499,
+        66500
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 3 NOTEBOOKS IN PARCEL",
+          "quantity": 1,
+          "unit_price": 1.65
+        },
+        {
+          "product": "RETROSPOT TEA SET CERAMIC 11 PC",
+          "quantity": 1,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-072",
+      "source_xlsx_rows": [
+        296596,
+        296597,
+        296598,
+        296599,
+        296600
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LARGE CERAMIC TOP STORAGE JAR",
+          "quantity": 4,
+          "unit_price": 1.65
+        },
+        {
+          "product": "SILVER GLITTER FLOWER VOTIVE HOLDER",
+          "quantity": 12,
+          "unit_price": 0.29
+        },
+        {
+          "product": "MEDIUM CERAMIC TOP STORAGE JAR",
+          "quantity": 14,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SMALL CERAMIC TOP STORAGE JAR",
+          "quantity": 10,
+          "unit_price": 0.83
+        },
+        {
+          "product": "GLASS  SONGBIRD STORAGE JAR",
+          "quantity": 5,
+          "unit_price": 12.5
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-073",
+      "source_xlsx_rows": [
+        202874,
+        202875
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "4 PURPLE FLOCK DINNER CANDLES",
+          "quantity": 2,
+          "unit_price": 2.55
+        },
+        {
+          "product": "CHINESE DRAGON PAPER LANTERNS",
+          "quantity": 24,
+          "unit_price": 0.42
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-074",
+      "source_xlsx_rows": [
+        383382
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "VINTAGE UNION JACK BUNTING",
+          "quantity": 12,
+          "unit_price": 8.5
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-075",
+      "source_xlsx_rows": [
+        293248,
+        293249
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ORANGE VOTIVE CANDLE",
+          "quantity": 48,
+          "unit_price": 0.29
+        },
+        {
+          "product": "HANGING METAL HEART LANTERN",
+          "quantity": 24,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-076",
+      "source_xlsx_rows": [
+        27291,
+        27292,
+        27293,
+        27294
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CHOCOLATE 3 WICK MORRIS BOX CANDLE",
+          "quantity": 288,
+          "unit_price": 1.25
+        },
+        {
+          "product": "ROSE 3 WICK MORRIS BOX CANDLE",
+          "quantity": 288,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET/6 PINK  BUTTERFLY T-LIGHTS",
+          "quantity": 144,
+          "unit_price": 1.69
+        },
+        {
+          "product": "SET/6 PURPLE BUTTERFLY T-LIGHTS",
+          "quantity": 144,
+          "unit_price": 1.69
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-077",
+      "source_xlsx_rows": [
+        280603,
+        280604,
+        280605,
+        280606
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 3 CAKE TINS PANTRY DESIGN",
+          "quantity": 3,
+          "unit_price": 4.95
+        },
+        {
+          "product": "SET OF TEA COFFEE SUGAR TINS PANTRY",
+          "quantity": 4,
+          "unit_price": 4.95
+        },
+        {
+          "product": "PANTRY MAGNETIC  SHOPPING LIST",
+          "quantity": 12,
+          "unit_price": 1.45
+        },
+        {
+          "product": "DOORKNOB CERAMIC IVORY",
+          "quantity": 36,
+          "unit_price": 1.45
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-078",
+      "source_xlsx_rows": [
+        174601
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "BLACK WINE GLASS",
+          "quantity": 24,
+          "unit_price": 0.39
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-079",
+      "source_xlsx_rows": [
+        520456,
+        520457,
+        520458
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "DOORMAT KEEP CALM AND COME IN",
+          "quantity": 6,
+          "unit_price": 8.25
+        },
+        {
+          "product": "MINT GREEN ROSE TOWEL",
+          "quantity": 4,
+          "unit_price": 4.65
+        },
+        {
+          "product": "KINGS CHOICE BISCUIT TIN",
+          "quantity": 4,
+          "unit_price": 4.25
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-080",
+      "source_xlsx_rows": [
+        509011,
+        509012,
+        509013,
+        509014,
+        509015
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CRYSTAL DIAMANTE STAR BROOCH",
+          "quantity": 1,
+          "unit_price": 4.95
+        },
+        {
+          "product": "CRYSTAL HOOP EARRING FLORAL LEAF",
+          "quantity": 1,
+          "unit_price": 2.95
+        },
+        {
+          "product": "SILVER/AMETHYST DROP EARRINGS LEAF",
+          "quantity": 1,
+          "unit_price": 2.95
+        },
+        {
+          "product": "TURQ STONE/CRYSTAL EARRINGS",
+          "quantity": 1,
+          "unit_price": 2.95
+        },
+        {
+          "product": "STOOL HOME SWEET HOME",
+          "quantity": 1,
+          "unit_price": 12.5
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-081",
+      "source_xlsx_rows": [
+        529658,
+        529659
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "JUMBO BAG 50'S CHRISTMAS",
+          "quantity": 3,
+          "unit_price": 2.08
+        },
+        {
+          "product": "POTTING SHED TWINE",
+          "quantity": 2,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-082",
+      "source_xlsx_rows": [
+        288160,
+        288161,
+        288162
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SMALL MEDINA STAMPED METAL BOWL",
+          "quantity": 108,
+          "unit_price": 0.85
+        },
+        {
+          "product": "NO SINGING METAL SIGN",
+          "quantity": 12,
+          "unit_price": 2.1
+        },
+        {
+          "product": "SET 7 BABUSHKA NESTING BOXES",
+          "quantity": 6,
+          "unit_price": 8.5
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-083",
+      "source_xlsx_rows": [
+        234143
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "TUMBLER BAROQUE",
+          "quantity": 12,
+          "unit_price": 0.39
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-084",
+      "source_xlsx_rows": [
+        224422
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HERB MARKER BASIL",
+          "quantity": 15,
+          "unit_price": 0.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-085",
+      "source_xlsx_rows": [
+        329932
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SAVE THE PLANET MUG",
+          "quantity": 504,
+          "unit_price": 1.06
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-086",
+      "source_xlsx_rows": [
+        182328
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "3 TIER CAKE TIN RED AND CREAM",
+          "quantity": 1,
+          "unit_price": 14.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-087",
+      "source_xlsx_rows": [
+        397709
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "FANCY FONTS BIRTHDAY WRAP",
+          "quantity": 300,
+          "unit_price": 0.36
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-088",
+      "source_xlsx_rows": [
+        171960
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WRAP BILLBOARD FONTS DESIGN",
+          "quantity": 6,
+          "unit_price": 0.42
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-089",
+      "source_xlsx_rows": [
+        445768
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CARD BIRTHDAY COWBOY",
+          "quantity": 500,
+          "unit_price": 0.36
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-090",
+      "source_xlsx_rows": [
+        408317,
+        408318,
+        408319,
+        408320,
+        408321
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RETROSPOT HEART HOT WATER BOTTLE",
+          "quantity": 3,
+          "unit_price": 4.95
+        },
+        {
+          "product": "RED WOOLLY HOTTIE WHITE HEART.",
+          "quantity": 4,
+          "unit_price": 4.25
+        },
+        {
+          "product": "HOME SWEET HOME BLACKBOARD",
+          "quantity": 6,
+          "unit_price": 4.95
+        },
+        {
+          "product": "SMALL WHITE RETROSPOT MUG IN BOX",
+          "quantity": 6,
+          "unit_price": 3.75
+        },
+        {
+          "product": "HEART OF WICKER SMALL",
+          "quantity": 12,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-091",
+      "source_xlsx_rows": [
+        172877
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "MAGIC DRAWING SLATE PURDEY",
+          "quantity": 60,
+          "unit_price": 0.36
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-092",
+      "source_xlsx_rows": [
+        116931
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "I LOVE LONDON BABY GIFT SET",
+          "quantity": 1,
+          "unit_price": 16.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-093",
+      "source_xlsx_rows": [
+        413850
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+          "quantity": 600,
+          "unit_price": 1.74
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-094",
+      "source_xlsx_rows": [
+        254
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RETROSPOT LAMP",
+          "quantity": 8,
+          "unit_price": 9.95
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-095",
+      "source_xlsx_rows": [
+        146361
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 72 RETROSPOT PAPER  DOILIES",
+          "quantity": 84,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-096",
+      "source_xlsx_rows": [
+        495935,
+        495936,
+        495937
+      ],
+      "wording": "At checkout, what should I pay for the following goods in pounds?",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "STRAWBERRY BATH SPONGE",
+          "quantity": 20,
+          "unit_price": 1.25
+        },
+        {
+          "product": "APPLE BATH SPONGE",
+          "quantity": 20,
+          "unit_price": 1.25
+        },
+        {
+          "product": "LUNCH BAG APPLE DESIGN",
+          "quantity": 20,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-097",
+      "source_xlsx_rows": [
+        50043,
+        50044,
+        50045,
+        50046,
+        50047
+      ],
+      "wording": "Give me the complete purchase amount from the entries below.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WOODLAND DESIGN  COTTON TOTE BAG",
+          "quantity": 6,
+          "unit_price": 2.25
+        },
+        {
+          "product": "PARTY CONES CARNIVAL ASSORTED",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PINK PARTY BAGS",
+          "quantity": 6,
+          "unit_price": 2.1
+        },
+        {
+          "product": "BLUE PARTY BAGS",
+          "quantity": 6,
+          "unit_price": 2.1
+        },
+        {
+          "product": "LOVE GARLAND PAINTED ZINC",
+          "quantity": 12,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-098",
+      "source_xlsx_rows": [
+        226499
+      ],
+      "wording": "Can you figure out the bill in GBP for this order?",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "DONKEY TAIL GAME",
+          "quantity": 36,
+          "unit_price": 3.39
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "family_id": "targeted-test-invoice-099",
+      "source_xlsx_rows": [
+        169683,
+        169684,
+        169685,
+        169686
+      ],
+      "wording": "What's the grand total for the merchandise listed here?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "COFFEE MUG DOG + BALL DESIGN",
+          "quantity": 18,
+          "unit_price": 2.55
+        },
+        {
+          "product": "COFFEE MUG CAT + BIRD DESIGN",
+          "quantity": 12,
+          "unit_price": 2.55
+        },
+        {
+          "product": "COFFEE MUG PINK PAISLEY DESIGN",
+          "quantity": 6,
+          "unit_price": 2.55
+        },
+        {
+          "product": "COFFEE MUG BLUE PAISLEY DESIGN",
+          "quantity": 12,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-000",
+      "source_xlsx_rows": [
+        37879
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "FAUX FUR CHOCOLATE THROW",
+          "quantity": 1,
+          "unit_price": 19.95
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-001",
+      "source_xlsx_rows": [
+        281445,
+        281446,
+        281447
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GREEN PEONY CUSHION COVER",
+          "quantity": 2,
+          "unit_price": 4.65
+        },
+        {
+          "product": "ORIENTAL RED CUSHION COVER",
+          "quantity": 2,
+          "unit_price": 4.65
+        },
+        {
+          "product": "SET OF 6 KASHMIR FOLKART BAUBLES",
+          "quantity": 13,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-002",
+      "source_xlsx_rows": [
+        172316
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET/6 EAU DE NIL BIRD T-LIGHTS",
+          "quantity": 1,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-003",
+      "source_xlsx_rows": [
+        12009
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ANTIQUE SILVER TEA GLASS ETCHED",
+          "quantity": 72,
+          "unit_price": 1.06
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-004",
+      "source_xlsx_rows": [
+        289259,
+        289260,
+        289261
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SEASIDE FLYING DISC",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "RED METAL BEACH SPADE",
+          "quantity": 48,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PACK OF 6 SANDCASTLE FLAGS ASSORTED",
+          "quantity": 12,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-005",
+      "source_xlsx_rows": [
+        201418
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LARGE PINK GLASS SUNDAE DISH",
+          "quantity": 16,
+          "unit_price": 0.79
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-006",
+      "source_xlsx_rows": [
+        144522
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "DOUGHNUT LIP GLOSS",
+          "quantity": 40,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-007",
+      "source_xlsx_rows": [
+        391276,
+        391277,
+        391278,
+        391279
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "MEMO BOARD RETROSPOT  DESIGN",
+          "quantity": 1,
+          "unit_price": 4.95
+        },
+        {
+          "product": "GARDENIA 3 WICK MORRIS BOXED CANDLE",
+          "quantity": 1,
+          "unit_price": 4.25
+        },
+        {
+          "product": "S/4 PINK FLOWER CANDLES IN BOWL",
+          "quantity": 1,
+          "unit_price": 1.65
+        },
+        {
+          "product": "CHRISTMAS TOILET ROLL",
+          "quantity": 5,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-008",
+      "source_xlsx_rows": [
+        205077,
+        205078
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LUNCH BAG DOILEY PATTERN",
+          "quantity": 20,
+          "unit_price": 1.65
+        },
+        {
+          "product": "PAPER LANTERN 9 POINT HOLLY STAR 23",
+          "quantity": 6,
+          "unit_price": 4.15
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-009",
+      "source_xlsx_rows": [
+        350503
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SPOTTY BUNTING",
+          "quantity": 1,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-010",
+      "source_xlsx_rows": [
+        19873
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ROUND SNACK BOXES SET OF 4 FRUITS",
+          "quantity": 1488,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-011",
+      "source_xlsx_rows": [
+        398062,
+        398063
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PACK OF 12 VINTAGE LEAF TISSUES",
+          "quantity": 24,
+          "unit_price": 0.39
+        },
+        {
+          "product": "PACK OF 12 VINTAGE CHRISTMAS TISSUE",
+          "quantity": 24,
+          "unit_price": 0.39
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-012",
+      "source_xlsx_rows": [
+        34303
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GOLD MINI TAPE MEASURE",
+          "quantity": 300,
+          "unit_price": 0.72
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-013",
+      "source_xlsx_rows": [
+        252964,
+        252965
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LUNCH BAG DOILEY PATTERN",
+          "quantity": 40,
+          "unit_price": 1.65
+        },
+        {
+          "product": "POTTING SHED TEA MUG",
+          "quantity": 24,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-014",
+      "source_xlsx_rows": [
+        136535,
+        136536,
+        136537,
+        136538
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET 2 PANTRY DESIGN TEA TOWELS",
+          "quantity": 6,
+          "unit_price": 3.25
+        },
+        {
+          "product": "COTTON APRON PANTRY DESIGN",
+          "quantity": 2,
+          "unit_price": 4.95
+        },
+        {
+          "product": "RED POLKADOT COFFEE  MUG",
+          "quantity": 48,
+          "unit_price": 0.39
+        },
+        {
+          "product": "GUMBALL MAGAZINE RACK",
+          "quantity": 2,
+          "unit_price": 7.65
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-015",
+      "source_xlsx_rows": [
+        38935,
+        38936
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "COFFEE MUG PEARS  DESIGN",
+          "quantity": 12,
+          "unit_price": 2.55
+        },
+        {
+          "product": "COFFEE MUG APPLES DESIGN",
+          "quantity": 12,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-016",
+      "source_xlsx_rows": [
+        311878,
+        311879
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PINK STITCHED WALL CLOCK",
+          "quantity": 120,
+          "unit_price": 0.79
+        },
+        {
+          "product": "BLACK STITCHED WALL CLOCK",
+          "quantity": 120,
+          "unit_price": 0.79
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-017",
+      "source_xlsx_rows": [
+        182182
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "JUMBO BAG PEARS",
+          "quantity": 200,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-018",
+      "source_xlsx_rows": [
+        352637
+      ],
+      "wording": "Determine the bill for these entries in sterling.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET/20 RED RETROSPOT PAPER NAPKINS",
+          "quantity": 2,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "family_id": "targeted-validation-invoice-019",
+      "source_xlsx_rows": [
+        218761,
+        218762,
+        218763
+      ],
+      "wording": "Sum the cost of everything shown here.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HANGING HEART JAR T-LIGHT HOLDER",
+          "quantity": 150,
+          "unit_price": 1.06
+        },
+        {
+          "product": "ANTIQUE SILVER TEA GLASS ENGRAVED",
+          "quantity": 160,
+          "unit_price": 1.06
+        },
+        {
+          "product": "VINTAGE GLASS T-LIGHT HOLDER",
+          "quantity": 72,
+          "unit_price": 0.83
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-000",
+      "source_xlsx_rows": [
+        145779,
+        145780,
+        145781
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "3D DOG PICTURE PLAYING CARDS",
+          "quantity": 6,
+          "unit_price": 2.95
+        },
+        {
+          "product": "GLOW IN DARK DOLPHINS",
+          "quantity": 6,
+          "unit_price": 0.21
+        },
+        {
+          "product": "SET/4 BADGES CUTE CREATURES",
+          "quantity": 6,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-001",
+      "source_xlsx_rows": [
+        94156
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+          "quantity": 4,
+          "unit_price": 4.12
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-002",
+      "source_xlsx_rows": [
+        443081,
+        443082
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED GINGHAM ROSE JEWELLERY BOX",
+          "quantity": 2,
+          "unit_price": 1.95
+        },
+        {
+          "product": "SET OF 2 TRAYS HOME SWEET HOME",
+          "quantity": 2,
+          "unit_price": 9.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-003",
+      "source_xlsx_rows": [
+        126510,
+        126511,
+        126512,
+        126513,
+        126514
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 4 FAIRY CAKE PLACEMATS",
+          "quantity": 1,
+          "unit_price": 3.75
+        },
+        {
+          "product": "AIRLINE BAG VINTAGE TOKYO 78",
+          "quantity": 1,
+          "unit_price": 4.25
+        },
+        {
+          "product": "BATHROOM SCALES RUBBER DUCKS",
+          "quantity": 1,
+          "unit_price": 3.75
+        },
+        {
+          "product": "DOORMAT RED RETROSPOT",
+          "quantity": 1,
+          "unit_price": 7.95
+        },
+        {
+          "product": "DOORMAT RESPECTABLE HOUSE",
+          "quantity": 1,
+          "unit_price": 7.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-004",
+      "source_xlsx_rows": [
+        20129,
+        20130,
+        20131,
+        20132,
+        20133
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WHITE METAL LANTERN",
+          "quantity": 4,
+          "unit_price": 3.75
+        },
+        {
+          "product": "4 PEAR BOTANICAL DINNER CANDLES",
+          "quantity": 6,
+          "unit_price": 3.75
+        },
+        {
+          "product": "4 LAVENDER BOTANICAL DINNER CANDLES",
+          "quantity": 6,
+          "unit_price": 3.75
+        },
+        {
+          "product": "CAKE STAND 3 TIER MAGIC GARDEN",
+          "quantity": 12,
+          "unit_price": 10.95
+        },
+        {
+          "product": "BAKING MOULD EASTER EGG MILK CHOC",
+          "quantity": 12,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-005",
+      "source_xlsx_rows": [
+        347174,
+        347175,
+        347176
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CAKE STAND WHITE TWO TIER LACE",
+          "quantity": 4,
+          "unit_price": 8.5
+        },
+        {
+          "product": "CAKE PLATE LOVEBIRD WHITE",
+          "quantity": 3,
+          "unit_price": 4.95
+        },
+        {
+          "product": "BOX OF 6 MINI 50'S CRACKERS",
+          "quantity": 6,
+          "unit_price": 2.49
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-006",
+      "source_xlsx_rows": [
+        224128,
+        224129
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PACK OF 12 LONDON TISSUES",
+          "quantity": 504,
+          "unit_price": 0.29
+        },
+        {
+          "product": "PLASTERS IN TIN STRONGMAN",
+          "quantity": 192,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-007",
+      "source_xlsx_rows": [
+        197017
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GUMBALL COAT RACK",
+          "quantity": 48,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-008",
+      "source_xlsx_rows": [
+        85059
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LOVELY BONBON STICKER SHEET",
+          "quantity": 12,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-009",
+      "source_xlsx_rows": [
+        241602
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HERB MARKER THYME",
+          "quantity": 6,
+          "unit_price": 0.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-010",
+      "source_xlsx_rows": [
+        436488,
+        436489,
+        436490,
+        436491
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "BOTANICAL GARDENS WALL CLOCK",
+          "quantity": 2,
+          "unit_price": 25.0
+        },
+        {
+          "product": "THREE MINI HANGING FRAMES",
+          "quantity": 4,
+          "unit_price": 4.15
+        },
+        {
+          "product": "WIRE EGG BASKET",
+          "quantity": 2,
+          "unit_price": 7.85
+        },
+        {
+          "product": "SET 12 VINTAGE DOILY CHALK",
+          "quantity": 24,
+          "unit_price": 0.42
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-011",
+      "source_xlsx_rows": [
+        142707
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LARGE RED RETROSPOT WINDMILL",
+          "quantity": 192,
+          "unit_price": 1.85
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-012",
+      "source_xlsx_rows": [
+        33105,
+        33106
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GREY ACRYLIC FACETED BANGLE",
+          "quantity": 1,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PURPLE ACRYLIC FACETED BANGLE",
+          "quantity": 1,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-013",
+      "source_xlsx_rows": [
+        423941,
+        423942,
+        423943
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 3 WOODEN SLEIGH DECORATIONS",
+          "quantity": 36,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PAINTED METAL STAR WITH HOLLY BELLS",
+          "quantity": 48,
+          "unit_price": 0.39
+        },
+        {
+          "product": "SWISS CHALET TREE DECORATION",
+          "quantity": 24,
+          "unit_price": 0.29
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-014",
+      "source_xlsx_rows": [
+        439359
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "VINTAGE DOILY JUMBO BAG RED",
+          "quantity": 20,
+          "unit_price": 2.08
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-015",
+      "source_xlsx_rows": [
+        379137
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RECORD FRAME 7\" SINGLE SIZE",
+          "quantity": 12,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-016",
+      "source_xlsx_rows": [
+        117734
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PARTY CONES CANDY ASSORTED",
+          "quantity": 120,
+          "unit_price": 1.06
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-017",
+      "source_xlsx_rows": [
+        164447,
+        164448
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "4 BURGUNDY WINE DINNER CANDLES",
+          "quantity": 1,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PINK GLASS CANDLEHOLDER",
+          "quantity": 2,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-018",
+      "source_xlsx_rows": [
+        477270,
+        477271,
+        477272,
+        477273
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET/10 IVORY POLKADOT PARTY CANDLES",
+          "quantity": 24,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET/10 PINK POLKADOT PARTY CANDLES",
+          "quantity": 24,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET/10 RED POLKADOT PARTY CANDLES",
+          "quantity": 24,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PACK OF 72 RETROSPOT CAKE CASES",
+          "quantity": 24,
+          "unit_price": 0.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-019",
+      "source_xlsx_rows": [
+        459839
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "TRADITIONAL CHRISTMAS RIBBONS",
+          "quantity": 144,
+          "unit_price": 1.06
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-020",
+      "source_xlsx_rows": [
+        296259
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WHITE SPOT RED CERAMIC DRAWER KNOB",
+          "quantity": 36,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-021",
+      "source_xlsx_rows": [
+        166449
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "JUMBO BAG ALPHABET",
+          "quantity": 10,
+          "unit_price": 1.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-022",
+      "source_xlsx_rows": [
+        91976,
+        91977
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET 3 SONG BIRD PAPER EGGS ASSORTED",
+          "quantity": 6,
+          "unit_price": 2.95
+        },
+        {
+          "product": "PANTRY SCRUBBING BRUSH",
+          "quantity": 12,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-023",
+      "source_xlsx_rows": [
+        428893,
+        428894,
+        428895,
+        428896,
+        428897
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "BISCUIT TIN VINTAGE RED",
+          "quantity": 2,
+          "unit_price": 6.75
+        },
+        {
+          "product": "VINTAGE RED ENAMEL TRIM JUG",
+          "quantity": 4,
+          "unit_price": 3.75
+        },
+        {
+          "product": "WHITE SPOT BLUE CERAMIC DRAWER KNOB",
+          "quantity": 12,
+          "unit_price": 1.45
+        },
+        {
+          "product": "PARTY METAL SIGN",
+          "quantity": 12,
+          "unit_price": 1.45
+        },
+        {
+          "product": "ROUND CAKE TIN VINTAGE RED",
+          "quantity": 2,
+          "unit_price": 7.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-024",
+      "source_xlsx_rows": [
+        11459,
+        11460
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HAND WARMER RED RETROSPOT",
+          "quantity": 12,
+          "unit_price": 2.1
+        },
+        {
+          "product": "HAND WARMER SCOTTY DOG DESIGN",
+          "quantity": 12,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-025",
+      "source_xlsx_rows": [
+        240014
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RECIPE BOX RETROSPOT",
+          "quantity": 12,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-026",
+      "source_xlsx_rows": [
+        468017
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "OPEN CLOSED METAL SIGN",
+          "quantity": 7,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-027",
+      "source_xlsx_rows": [
+        208170
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LARGE RED RETROSPOT WINDMILL",
+          "quantity": 168,
+          "unit_price": 1.85
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-028",
+      "source_xlsx_rows": [
+        183129
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GREEN METAL BOX ARMY SUPPLIES",
+          "quantity": 2,
+          "unit_price": 8.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-029",
+      "source_xlsx_rows": [
+        192366
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "POLYESTER FILLER PAD 45x45cm",
+          "quantity": 50,
+          "unit_price": 1.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-030",
+      "source_xlsx_rows": [
+        55296,
+        55297,
+        55298
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HANGING HEART ZINC T-LIGHT HOLDER",
+          "quantity": 6,
+          "unit_price": 0.64
+        },
+        {
+          "product": "WOODEN CROQUET GARDEN SET",
+          "quantity": 6,
+          "unit_price": 12.75
+        },
+        {
+          "product": "KINGS CHOICE GIANT TUBE MATCHES",
+          "quantity": 12,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-031",
+      "source_xlsx_rows": [
+        66364,
+        66365,
+        66366,
+        66367,
+        66368
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CLEAR DRAWER KNOB ACRYLIC EDWARDIAN",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PURPLE DRAWERKNOB ACRYLIC EDWARDIAN",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "BLUE DRAWER KNOB ACRYLIC EDWARDIAN",
+          "quantity": 7,
+          "unit_price": 1.25
+        },
+        {
+          "product": "GREEN DRAWER KNOB ACRYLIC EDWARDIAN",
+          "quantity": 4,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PINK DRAWER KNOB ACRYLIC EDWARDIAN",
+          "quantity": 46,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-032",
+      "source_xlsx_rows": [
+        165026,
+        165027,
+        165028,
+        165029,
+        165030
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PACK OF 6 BIRDY GIFT TAGS",
+          "quantity": 24,
+          "unit_price": 1.25
+        },
+        {
+          "product": "RIBBON REEL STRIPES DESIGN",
+          "quantity": 10,
+          "unit_price": 1.65
+        },
+        {
+          "product": "RIBBON REEL FLORA + FAUNA",
+          "quantity": 10,
+          "unit_price": 1.65
+        },
+        {
+          "product": "RIBBON REEL HEARTS DESIGN",
+          "quantity": 10,
+          "unit_price": 1.65
+        },
+        {
+          "product": "IVORY GIANT GARDEN THERMOMETER",
+          "quantity": 4,
+          "unit_price": 5.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-033",
+      "source_xlsx_rows": [
+        37937,
+        37938
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "BROCANTE COAT RACK",
+          "quantity": 6,
+          "unit_price": 9.95
+        },
+        {
+          "product": "RED RETROSPOT SMALL MILK JUG",
+          "quantity": 120,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-034",
+      "source_xlsx_rows": [
+        517341
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 6 SOLDIER SKITTLES",
+          "quantity": 24,
+          "unit_price": 3.75
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-035",
+      "source_xlsx_rows": [
+        529984
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RECIPE BOX RETROSPOT",
+          "quantity": 24,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-036",
+      "source_xlsx_rows": [
+        288807
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CLASSIC FRENCH STYLE BASKET GREEN",
+          "quantity": 1,
+          "unit_price": 3.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-037",
+      "source_xlsx_rows": [
+        41255
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SOMBRERO",
+          "quantity": 400,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-038",
+      "source_xlsx_rows": [
+        539164,
+        539165
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "4 SKY BLUE DINNER CANDLES",
+          "quantity": 1,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET/6 TURQUOISE BUTTERFLY T-LIGHTS",
+          "quantity": 1,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-039",
+      "source_xlsx_rows": [
+        58329,
+        58330
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET OF 3 BUTTERFLY COOKIE CUTTERS",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET OF 3 HEART COOKIE CUTTERS",
+          "quantity": 24,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-040",
+      "source_xlsx_rows": [
+        95963,
+        95964,
+        95965,
+        95966
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "I'M ON HOLIDAY METAL SIGN",
+          "quantity": 12,
+          "unit_price": 2.1
+        },
+        {
+          "product": "TRADITIONAL MODELLING CLAY",
+          "quantity": 24,
+          "unit_price": 1.25
+        },
+        {
+          "product": "FRENCH ENAMEL CANDLEHOLDER",
+          "quantity": 12,
+          "unit_price": 2.1
+        },
+        {
+          "product": "PHOTO FRAME 3 CLASSIC HANGING",
+          "quantity": 2,
+          "unit_price": 9.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-041",
+      "source_xlsx_rows": [
+        327552,
+        327553,
+        327554,
+        327555,
+        327556
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ROLL WRAP VINTAGE SPOT",
+          "quantity": 72,
+          "unit_price": 1.04
+        },
+        {
+          "product": "HOME SWEET HOME CUSHION COVER",
+          "quantity": 4,
+          "unit_price": 3.75
+        },
+        {
+          "product": "BELLE JARDINIERE CUSHION COVER",
+          "quantity": 4,
+          "unit_price": 3.75
+        },
+        {
+          "product": "HEART MIRROR ANTIQUE WHITE",
+          "quantity": 2,
+          "unit_price": 7.5
+        },
+        {
+          "product": "LOVE HOT WATER BOTTLE",
+          "quantity": 24,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-042",
+      "source_xlsx_rows": [
+        541869,
+        541870
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED FLOCK LOVE HEART PHOTO FRAME",
+          "quantity": 72,
+          "unit_price": 0.72
+        },
+        {
+          "product": "6 CHOCOLATE LOVE HEART T-LIGHTS",
+          "quantity": 48,
+          "unit_price": 1.85
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-043",
+      "source_xlsx_rows": [
+        373314,
+        373315
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "HEART MIRROR ANTIQUE WHITE",
+          "quantity": 2,
+          "unit_price": 7.5
+        },
+        {
+          "product": "STOP FOR TEA WALL ART",
+          "quantity": 3,
+          "unit_price": 5.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-044",
+      "source_xlsx_rows": [
+        222194,
+        222195,
+        222196
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "FOLDING BUTTERFLY MIRROR HOT PINK",
+          "quantity": 12,
+          "unit_price": 0.83
+        },
+        {
+          "product": "FIRST AID TIN",
+          "quantity": 12,
+          "unit_price": 3.25
+        },
+        {
+          "product": "FRENCH ENAMEL CANDLEHOLDER",
+          "quantity": 12,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-045",
+      "source_xlsx_rows": [
+        146991
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ASSTD MULTICOLOUR CIRCLES MUG",
+          "quantity": 6,
+          "unit_price": 0.39
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-046",
+      "source_xlsx_rows": [
+        219508
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LE GRAND TRAY CHIC SET",
+          "quantity": 5,
+          "unit_price": 12.5
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-047",
+      "source_xlsx_rows": [
+        233108
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SWALLOWS GREETING CARD",
+          "quantity": 504,
+          "unit_price": 0.36
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-048",
+      "source_xlsx_rows": [
+        99519
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ENCHANTED BIRD COATHANGER 5 HOOK",
+          "quantity": 1,
+          "unit_price": 4.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-049",
+      "source_xlsx_rows": [
+        32228
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RATTLE SNAKE EGGS",
+          "quantity": 192,
+          "unit_price": 0.42
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-050",
+      "source_xlsx_rows": [
+        305679,
+        305680,
+        305681,
+        305682
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "IVORY KITCHEN SCALES",
+          "quantity": 4,
+          "unit_price": 8.5
+        },
+        {
+          "product": "MINT KITCHEN SCALES",
+          "quantity": 4,
+          "unit_price": 8.5
+        },
+        {
+          "product": "DRAWER KNOB CRACKLE GLAZE PINK",
+          "quantity": 36,
+          "unit_price": 1.65
+        },
+        {
+          "product": "DRAWER KNOB CRACKLE GLAZE GREEN",
+          "quantity": 6,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-051",
+      "source_xlsx_rows": [
+        20403,
+        20404
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "TABLE LAMP WHITE SHADE WOOD BASE",
+          "quantity": 36,
+          "unit_price": 4.65
+        },
+        {
+          "product": "FAIRY CAKE NOTEBOOK A5 SIZE",
+          "quantity": 16,
+          "unit_price": 0.85
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-052",
+      "source_xlsx_rows": [
+        327573
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PACK OF 72 SKULL CAKE CASES",
+          "quantity": 240,
+          "unit_price": 0.42
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-053",
+      "source_xlsx_rows": [
+        506859,
+        506860,
+        506861,
+        506862
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "MINI PLAYING CARDS SPACEBOY",
+          "quantity": 20,
+          "unit_price": 0.42
+        },
+        {
+          "product": "TRADITIONAL PICK UP STICKS GAME",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "PLAYING CARDS JUBILEE UNION JACK",
+          "quantity": 12,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET 36 COLOURING PENCILS DOILY",
+          "quantity": 16,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-054",
+      "source_xlsx_rows": [
+        462723,
+        462724
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "EMBROIDERED RIBBON REEL RACHEL",
+          "quantity": 6,
+          "unit_price": 2.89
+        },
+        {
+          "product": "EMBROIDERED RIBBON REEL EMILY",
+          "quantity": 6,
+          "unit_price": 2.08
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-055",
+      "source_xlsx_rows": [
+        292366
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "BUNDLE OF 3 ALPHABET EXERCISE BOOKS",
+          "quantity": 6,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-056",
+      "source_xlsx_rows": [
+        171528
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ASSTD FRUIT+FLOWERS FRIDGE MAGNETS",
+          "quantity": 12,
+          "unit_price": 0.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-057",
+      "source_xlsx_rows": [
+        207838
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SALLE DE BAIN HOOK",
+          "quantity": 144,
+          "unit_price": 1.48
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-058",
+      "source_xlsx_rows": [
+        202568,
+        202569
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "CAPIZ CHANDELIER",
+          "quantity": 1,
+          "unit_price": 29.95
+        },
+        {
+          "product": "IVORY SWEETHEART WIRE LETTER RACK",
+          "quantity": 2,
+          "unit_price": 3.75
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-059",
+      "source_xlsx_rows": [
+        61922,
+        61923,
+        61924,
+        61925
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WHITE TALL PORCELAIN T-LIGHT HOLDER",
+          "quantity": 48,
+          "unit_price": 1.95
+        },
+        {
+          "product": "BAKING MOULD EASTER EGG WHITE CHOC",
+          "quantity": 4,
+          "unit_price": 2.95
+        },
+        {
+          "product": "SET OF 6 T-LIGHTS EASTER CHICKS",
+          "quantity": 4,
+          "unit_price": 2.95
+        },
+        {
+          "product": "BAKING MOULD HEART WHITE CHOCOLATE",
+          "quantity": 5,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-060",
+      "source_xlsx_rows": [
+        123897,
+        123898
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "MOTHER'S KITCHEN SPOON REST",
+          "quantity": 4,
+          "unit_price": 3.75
+        },
+        {
+          "product": "TREASURE ISLAND BOOK BOX",
+          "quantity": 8,
+          "unit_price": 2.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-061",
+      "source_xlsx_rows": [
+        387312,
+        387313,
+        387314
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "3 HEARTS HANGING DECORATION RUSTIC",
+          "quantity": 64,
+          "unit_price": 2.55
+        },
+        {
+          "product": "MISTLETOE HEART WREATH CREAM",
+          "quantity": 48,
+          "unit_price": 3.75
+        },
+        {
+          "product": "PAPER CHAIN KIT VINTAGE CHRISTMAS",
+          "quantity": 80,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-062",
+      "source_xlsx_rows": [
+        383961,
+        383962,
+        383963,
+        383964
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED FLORAL FELTCRAFT SHOULDER BAG",
+          "quantity": 144,
+          "unit_price": 3.39
+        },
+        {
+          "product": "PINK BLUE FELT CRAFT TRINKET BOX",
+          "quantity": 1296,
+          "unit_price": 1.06
+        },
+        {
+          "product": "FELTCRAFT CUSHION OWL",
+          "quantity": 144,
+          "unit_price": 3.39
+        },
+        {
+          "product": "FELTCRAFT DOLL MOLLY",
+          "quantity": 720,
+          "unit_price": 2.55
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-063",
+      "source_xlsx_rows": [
+        527538,
+        527539
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "PINK DOUGHNUT TRINKET POT",
+          "quantity": 1,
+          "unit_price": 0.39
+        },
+        {
+          "product": "SPACEBOY MINI BACKPACK",
+          "quantity": 1,
+          "unit_price": 4.15
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-064",
+      "source_xlsx_rows": [
+        236793,
+        236794,
+        236795
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "EGG FRYING PAN MINT",
+          "quantity": 1,
+          "unit_price": 2.08
+        },
+        {
+          "product": "EGG FRYING PAN RED",
+          "quantity": 1,
+          "unit_price": 2.08
+        },
+        {
+          "product": "HARDMAN MUG 3 ASSORTED",
+          "quantity": 2,
+          "unit_price": 0.39
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-065",
+      "source_xlsx_rows": [
+        2171,
+        2172
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "MIRRORED WALL ART TABLE LAMP",
+          "quantity": 1,
+          "unit_price": 2.95
+        },
+        {
+          "product": "MIRRORED WALL ART SPLODGES",
+          "quantity": 1,
+          "unit_price": 3.75
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-066",
+      "source_xlsx_rows": [
+        75227
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "VINTAGE UNION JACK SHOPPING BAG",
+          "quantity": 4,
+          "unit_price": 4.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-067",
+      "source_xlsx_rows": [
+        128879,
+        128880,
+        128881
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LARGE WHITE HONEYCOMB PAPER BELL",
+          "quantity": 6,
+          "unit_price": 2.1
+        },
+        {
+          "product": "WHITE BELL HONEYCOMB PAPER GARLAND",
+          "quantity": 6,
+          "unit_price": 1.65
+        },
+        {
+          "product": "WHITE HONEYCOMB PAPER GARLAND",
+          "quantity": 4,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-068",
+      "source_xlsx_rows": [
+        517823,
+        517824
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "RED STAR CARD HOLDER",
+          "quantity": 12,
+          "unit_price": 1.95
+        },
+        {
+          "product": "ADVENT CALENDAR GINGHAM SACK",
+          "quantity": 6,
+          "unit_price": 5.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-069",
+      "source_xlsx_rows": [
+        256138,
+        256139
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "LOVE SEAT ANTIQUE WHITE METAL",
+          "quantity": 1,
+          "unit_price": 85.0
+        },
+        {
+          "product": "SWEETHEART CREAM STEEL TABLE RECT",
+          "quantity": 1,
+          "unit_price": 19.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-070",
+      "source_xlsx_rows": [
+        331935
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "TEA COSY RED  STRIPE",
+          "quantity": 50,
+          "unit_price": 2.1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-071",
+      "source_xlsx_rows": [
+        241904
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "TRAVEL CARD WALLET I LOVE LONDON",
+          "quantity": 24,
+          "unit_price": 0.42
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-072",
+      "source_xlsx_rows": [
+        378660
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ZINC METAL HEART DECORATION",
+          "quantity": 216,
+          "unit_price": 1.06
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-073",
+      "source_xlsx_rows": [
+        273607
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "JUMBO BAG OWLS",
+          "quantity": 60,
+          "unit_price": 1.65
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-074",
+      "source_xlsx_rows": [
+        71539
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "table",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SET/4 WHITE RETRO STORAGE CUBES",
+          "quantity": 12,
+          "unit_price": 34.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-075",
+      "source_xlsx_rows": [
+        409508
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "json",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ROCOCO WALL MIRROR WHITE",
+          "quantity": 2,
+          "unit_price": 19.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-076",
+      "source_xlsx_rows": [
+        371806,
+        371807
+      ],
+      "wording": "Work out the amount due for this basket in GBP.",
+      "representation": "prose",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "WHITE GOOSE FEATHER CHRISTMAS TREE",
+          "quantity": 2,
+          "unit_price": 2.95
+        },
+        {
+          "product": "GREEN GOOSE FEATHER CHRISTMAS TREE",
+          "quantity": 2,
+          "unit_price": 2.95
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-077",
+      "source_xlsx_rows": [
+        340646,
+        340647,
+        340648
+      ],
+      "wording": "Please total these purchases in pounds using the listed costs and counts.",
+      "representation": "table",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "GINGHAM RECIPE BOOK BOX",
+          "quantity": 4,
+          "unit_price": 4.95
+        },
+        {
+          "product": "SET/10 BLUE POLKADOT PARTY CANDLES",
+          "quantity": 24,
+          "unit_price": 1.25
+        },
+        {
+          "product": "SET/10 PINK POLKADOT PARTY CANDLES",
+          "quantity": 24,
+          "unit_price": 1.25
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-078",
+      "source_xlsx_rows": [
+        390508
+      ],
+      "wording": "Find the combined price of the shopping lines below.",
+      "representation": "json",
+      "missing_representation": "omitted",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "SMALL PINK MAGIC CHRISTMAS TREE",
+          "quantity": 1,
+          "unit_price": 0.38
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "family_id": "targeted-train-invoice-079",
+      "source_xlsx_rows": [
+        52462
+      ],
+      "wording": "How much is the entire order in GBP?",
+      "representation": "prose",
+      "missing_representation": "null",
+      "groups": [
+        "complete_totals",
+        "missing_prices",
+        "missing_quantities"
+      ],
+      "purchase_lines": [
+        {
+          "product": "ORGANISER WOOD ANTIQUE WHITE",
+          "quantity": 1,
+          "unit_price": 8.5
+        }
+      ]
+    }
+  ],
+  "rules": [
+    "Reserve test invoices FIRST, then validation, then training; seed-0 shuffle.",
+    "Exclude every product observed in the earlier 100-invoice UCI experiment.",
+    "Fresh invoice rows, product descriptions and question wording families are split-disjoint.",
+    "No fresh request or numeric reference call overlaps the 745 observed prior cases.",
+    "Training/validation get complete, missing-price and missing-quantity invoice triples.",
+    "Test gets 100 complete cases and 50 of each missing-information type, paired by invoice.",
+    "Each missing-information test group includes both null and omitted fields.",
+    "Missing fields are withheld for every item; no default price or quantity is assumed.",
+    "Replay only original train/validation data in their original splits; never prior tests."
+  ],
+  "limitations": [
+    "Real transaction values with authored questions, not genuine customer conversations.",
+    "Shared JSON/prose/table formats and task semantics despite distinct question wordings.",
+    "Observed original validation replay is selection data, not independent evidence.",
+    "Small filtered invoices, unknown pretraining contamination and customer dependence.",
+    "Larger training data changes optimizer-step budget; not a data-only causal comparison."
+  ]
+}

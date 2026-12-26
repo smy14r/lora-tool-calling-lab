@@ -1,0 +1,64 @@
+{
+  "scope": "Local publication validation, not a new research experiment",
+  "unit_tests": {
+    "status": "passed",
+    "passed": 152,
+    "skipped": 0
+  },
+  "lint": "passed",
+  "formatting": {
+    "status": "passed",
+    "python_files": 31
+  },
+  "strict_mypy": {
+    "status": "passed",
+    "source_files": 15
+  },
+  "wheel": {
+    "status": "built_and_console_commands_tested",
+    "sha256": "afdf18ac09c0560ba27610212b443c1cdfcaed1626b26f0c14779878c3e0e4b8",
+    "dependency_validation": "Used preinstalled local dependencies and a temporary wheel installation; not clean-room dependency resolution"
+  },
+  "archive_verification": "publication_verification.json",
+  "adapter_loader_smoke": {
+    "status": "passed",
+    "actual_model_inference": true,
+    "adapter": "balanced seed 0",
+    "device": "mps",
+    "training_split_predictions": 5,
+    "new_holdout_evidence": false,
+    "interpretation": "Three-file adapter successfully loaded; not a model-quality measurement"
+  },
+  "original_study_preservation": {
+    "status": "passed",
+    "snapshot_files_matched": 967
+  },
+  "publication_hygiene": {
+    "broken_local_markdown_links": 0,
+    "private_path_or_token_pattern_matches": 0,
+    "files_over_50_mib": 0,
+    "published_symlinks": 0,
+    "raw_customer_containing_downloads": "excluded",
+    "base_model_weights": "excluded",
+    "adapters_and_evidence": "not_git_ignored",
+    "privacy_scan_scope": "Path/token patterns and customer/contact/invoice JSON keys, not a formal privacy certification"
+  },
+  "git_actions": {
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  },
+  "not_performed": [
+    "Full adapter retraining",
+    "Full model benchmark replay",
+    "New independent holdout experiment",
+    "Live download using the new retail helper",
+    "Clean-room dependency resolution",
+    "GitHub Actions execution"
+  ],
+  "observed_nonfatal_warnings": [
+    "Existing torch_dtype deprecation",
+    "PEFT warning about future removal of legacy Transformers support",
+    "Base-model sampling flags ignored during greedy decoding"
+  ]
+}

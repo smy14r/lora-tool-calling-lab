@@ -1,0 +1,23 @@
+{
+  "training_cases": 360,
+  "max_training_sequence_tokens": 949,
+  "training_supervised_tokens": 10721,
+  "budgets": {
+    "zero-shot/validation": {
+      "cases": 100,
+      "max_prompt_tokens": 824
+    },
+    "few-shot/validation": {
+      "cases": 100,
+      "max_prompt_tokens": 4075
+    },
+    "zero-shot/test": {
+      "cases": 200,
+      "max_prompt_tokens": 842
+    },
+    "few-shot/test": {
+      "cases": 200,
+      "max_prompt_tokens": 4093
+    }
+  }
+}

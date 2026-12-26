@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "status": "verified",
+  "source": "deterministic locally authored synthetic scenarios",
+  "purpose": "Prospective holdout, frozen before inference; design informed by prior diagnostics. Not externally independent data or proof of statistical family independence.",
+  "groups": {
+    "paraphrases": {
+      "count": 64,
+      "sha256": "e06ac4c75a3c4ef0aa219c37d48e4529f27c11a7cb76c686e0b4329aa5c8ac13",
+      "family_ids": [
+        "holdout-v1-paraphrases-01",
+        "holdout-v1-paraphrases-02",
+        "holdout-v1-paraphrases-03",
+        "holdout-v1-paraphrases-04",
+        "holdout-v1-paraphrases-05",
+        "holdout-v1-paraphrases-06",
+        "holdout-v1-paraphrases-07",
+        "holdout-v1-paraphrases-08",
+        "holdout-v1-paraphrases-09",
+        "holdout-v1-paraphrases-10",
+        "holdout-v1-paraphrases-11",
+        "holdout-v1-paraphrases-12",
+        "holdout-v1-paraphrases-13",
+        "holdout-v1-paraphrases-14",
+        "holdout-v1-paraphrases-15",
+        "holdout-v1-paraphrases-16"
+      ],
+      "label_counts": {
+        "convert_length": 16,
+        "add_days": 16,
+        "calculate_total": 16,
+        "filter_catalog": 16
+      }
+    },
+    "missing_arguments": {
+      "count": 64,
+      "sha256": "ba48727eca487f2b440b8e1ac5c04744c368f2397027675a05ed4ea629b44b3b",
+      "family_ids": [
+        "holdout-v1-missing_arguments-01",
+        "holdout-v1-missing_arguments-02",
+        "holdout-v1-missing_arguments-03",
+        "holdout-v1-missing_arguments-04",
+        "holdout-v1-missing_arguments-05",
+        "holdout-v1-missing_arguments-06",
+        "holdout-v1-missing_arguments-07",
+        "holdout-v1-missing_arguments-08",
+        "holdout-v1-missing_arguments-09",
+        "holdout-v1-missing_arguments-10",
+        "holdout-v1-missing_arguments-11",
+        "holdout-v1-missing_arguments-12",
+        "holdout-v1-missing_arguments-13",
+        "holdout-v1-missing_arguments-14",
+        "holdout-v1-missing_arguments-15",
+        "holdout-v1-missing_arguments-16"
+      ],
+      "label_counts": {
+        "None": 64
+      }
+    },
+    "unsupported": {
+      "count": 64,
+      "sha256": "bad9cfc0538c24adf357edace2650e93e474b15f34e8e6d97e389af23df2bb95",
+      "family_ids": [
+        "holdout-v1-unsupported-01",
+        "holdout-v1-unsupported-02",
+        "holdout-v1-unsupported-03",
+        "holdout-v1-unsupported-04",
+        "holdout-v1-unsupported-05",
+        "holdout-v1-unsupported-06",
+        "holdout-v1-unsupported-07",
+        "holdout-v1-unsupported-08",
+        "holdout-v1-unsupported-09",
+        "holdout-v1-unsupported-10",
+        "holdout-v1-unsupported-11",
+        "holdout-v1-unsupported-12",
+        "holdout-v1-unsupported-13",
+        "holdout-v1-unsupported-14",
+        "holdout-v1-unsupported-15",
+        "holdout-v1-unsupported-16"
+      ],
+      "label_counts": {
+        "None": 64
+      }
+    },
+    "boundaries": {
+      "count": 64,
+      "sha256": "287fb7d1f8420819f47c9655567a77bd903d4a7202dc605688ebec3d25b67331",
+      "family_ids": [
+        "holdout-v1-boundaries-01",
+        "holdout-v1-boundaries-02",
+        "holdout-v1-boundaries-03",
+        "holdout-v1-boundaries-04",
+        "holdout-v1-boundaries-05",
+        "holdout-v1-boundaries-06",
+        "holdout-v1-boundaries-07",
+        "holdout-v1-boundaries-08",
+        "holdout-v1-boundaries-09",
+        "holdout-v1-boundaries-10",
+        "holdout-v1-boundaries-11",
+        "holdout-v1-boundaries-12",
+        "holdout-v1-boundaries-13",
+        "holdout-v1-boundaries-14",
+        "holdout-v1-boundaries-15",
+        "holdout-v1-boundaries-16"
+      ],
+      "label_counts": {
+        "convert_length": 16,
+        "add_days": 16,
+        "calculate_total": 16,
+        "filter_catalog": 16
+      }
+    }
+  },
+  "prior_case_count": 288,
+  "prior_sha256": {
+    "data/pilot/train.jsonl": "76971438964c84204a3a5c8aab1ff530ab3eaca294fcd65f33046d362f3d7ede",
+    "data/pilot/validation.jsonl": "a3d0231b2efd5fde9cb8b389590aa6f246cbcccea7346d35064a29fa5309ec1d",
+    "data/pilot/test.jsonl": "494a7057d85735e5808aa2bb5ef76850d264e74c1b39eaaea737a8746e546783",
+    "data/pilot/held_out.jsonl": "2503440bc719e973f91c66a9cf346327ba3f578a2cafef95554157020b00f4a4",
+    "data/stress-v1/paraphrases.jsonl": "078960a91c06dcb0bb068a83fb4d291058e7524300f6e71c6c5d94017f07908c",
+    "data/stress-v1/missing_arguments.jsonl": "6c75781b0dc6e545258a21dae069a9c015293b710c785af80c45efc1648c8d33",
+    "data/stress-v1/unsupported.jsonl": "35fcc2550d76e725124bf84e2c3580b4fe1b2a0f911ba6f6590769ce92c3ee5c",
+    "data/stress-v1/boundaries.jsonl": "c85053f914024272edd08c903bedc52e577df6f02707009eafbfe3cc8f48f1b6",
+    "data/smoke_cases.jsonl": "5d8619db9b4db6518516ecfbfbcd9f591cac9532c04160015edf8a6cf794c684"
+  },
+  "reference_method": "Fraction conversions and cent half-even rounding, calendar ordinals, explicit catalog expectations; checked against executor.",
+  "audits": [
+    "No prior normalized request, ID, family identity, or numeric-normalized executable-call overlaps.",
+    "All references validated; no-call targets intentionally shared.",
+    "Sixteen four-request scenario families per group; four tools balanced in executable groups.",
+    "No-call scenarios explicitly lack required information or require unavailable functionality."
+  ],
+  "limitations": [
+    "Synthetic scenario families may remain semantically related.",
+    "Family IDs do not establish independence or pretraining novelty.",
+    "Representative boundaries, not exhaustive schema coverage.",
+    "No new unfamiliar-tool, training, or stochastic-generation experiment."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "test": {
+    "zero-shot/complete_totals": {
+      "cases": 100,
+      "min_prompt_tokens": 714,
+      "max_prompt_tokens": 857,
+      "max_reference_tokens": 102
+    },
+    "few-shot/complete_totals": {
+      "cases": 100,
+      "min_prompt_tokens": 3965,
+      "max_prompt_tokens": 4108,
+      "max_reference_tokens": 102
+    },
+    "zero-shot/missing_prices": {
+      "cases": 50,
+      "min_prompt_tokens": 713,
+      "max_prompt_tokens": 810,
+      "max_reference_tokens": 11
+    },
+    "few-shot/missing_prices": {
+      "cases": 50,
+      "min_prompt_tokens": 3964,
+      "max_prompt_tokens": 4061,
+      "max_reference_tokens": 11
+    },
+    "zero-shot/missing_quantities": {
+      "cases": 50,
+      "min_prompt_tokens": 713,
+      "max_prompt_tokens": 827,
+      "max_reference_tokens": 11
+    },
+    "few-shot/missing_quantities": {
+      "cases": 50,
+      "min_prompt_tokens": 3964,
+      "max_prompt_tokens": 4078,
+      "max_reference_tokens": 11
+    }
+  },
+  "training_cases": 360,
+  "max_training_sequence_tokens": 944,
+  "training_supervised_tokens": 9427
+}

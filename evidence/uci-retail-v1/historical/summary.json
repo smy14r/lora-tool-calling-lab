@@ -1,0 +1,547 @@
+{
+  "status": "independently_verified",
+  "new_predictions_verified": 1000,
+  "requests": 200,
+  "source_invoices": 100,
+  "distinct_model_jobs": 10,
+  "protocol_sha256": "1d5b0c4360d4dfbee3ad817825a3600eedbc668d4a66bc322fa97d53b89a8d9c",
+  "preflight_sha256": "21c66a4f19b3972e32f94a6ef8dc6a1ba34853dbfabf34f9eb65a58d912ec596",
+  "original_files_verified_unchanged": 967,
+  "runs": [
+    {
+      "setting": "zero-shot",
+      "group": "complete_totals",
+      "metrics": {
+        "json_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "arguments_correct": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "invocation_succeeded": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "error_counts": {
+        "wrong_arguments": 1
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 37.769498580601066,
+      "output_tokens": 5708,
+      "files_sha256": {
+        "cases.jsonl": "694fe1d712b7bc8e0b10956970781eab82d15ecc1744580d0b0f0cba010000d5",
+        "predictions.jsonl": "1e7b5eb6f60f565a6733ae13a7cd28f6bc8f89f99ec18543f9f495882ece19bc",
+        "generations.jsonl": "0d1db8b080bd5ad5e2499df1ecbfe9c2d10ce0ec29e1adec6d29bb97b6903cba",
+        "run.json": "16763a7c61aa1a7f30241defadf0d7a954a8eacd1a4fb7cfabab1b8d268230b5"
+      }
+    },
+    {
+      "setting": "zero-shot",
+      "group": "missing_prices",
+      "metrics": {
+        "json_valid": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "schema_valid": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "tool_selection_correct": {
+          "numerator": 0,
+          "denominator": 100,
+          "rate": 0.0
+        },
+        "arguments_correct": {
+          "numerator": 0,
+          "denominator": 100,
+          "rate": 0.0
+        },
+        "invocation_succeeded": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "execution_success": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 100,
+          "rate": 0.0
+        }
+      },
+      "error_counts": {
+        "unnecessary_call": 99,
+        "malformed_json": 1
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 35.17257650382817,
+      "output_tokens": 5312,
+      "files_sha256": {
+        "cases.jsonl": "cf600df7f544fa5fee8b41e996ffc29bbe58b835af54c3428eef4fa3832317e0",
+        "predictions.jsonl": "600b3169d43f77b109954def2a421c66b9d3d8946e487ea5a33afe05109e1ecd",
+        "generations.jsonl": "cd37b9d6b311debe8448973af20384d26ce4b0a4da9003aace9351e5534246f3",
+        "run.json": "0122cf93bc7dfcac25473257210ea5588046966ae73daa6e2ef997e680636631"
+      }
+    },
+    {
+      "setting": "few-shot",
+      "group": "complete_totals",
+      "metrics": {
+        "json_valid": {
+          "numerator": 97,
+          "denominator": 100,
+          "rate": 0.97
+        },
+        "schema_valid": {
+          "numerator": 97,
+          "denominator": 100,
+          "rate": 0.97
+        },
+        "tool_selection_correct": {
+          "numerator": 97,
+          "denominator": 100,
+          "rate": 0.97
+        },
+        "arguments_correct": {
+          "numerator": 93,
+          "denominator": 100,
+          "rate": 0.93
+        },
+        "invocation_succeeded": {
+          "numerator": 97,
+          "denominator": 100,
+          "rate": 0.97
+        },
+        "execution_success": {
+          "numerator": 93,
+          "denominator": 100,
+          "rate": 0.93
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "error_counts": {
+        "malformed_json": 3,
+        "wrong_arguments": 4
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 66.27490012254566,
+      "output_tokens": 5861,
+      "files_sha256": {
+        "cases.jsonl": "694fe1d712b7bc8e0b10956970781eab82d15ecc1744580d0b0f0cba010000d5",
+        "predictions.jsonl": "49b74129c716ce72051c3cb2e0978c5f043bc07363ca7559251537ff847b0951",
+        "generations.jsonl": "032630a8dd042e77e5665f0e535fe4a0d8b8e4654cb5934fa9ef90ab85e89f28",
+        "run.json": "45368b46aac394ab4195ffa66a68e1aad714201845fb0f5f4c2176afd7d8f435"
+      }
+    },
+    {
+      "setting": "few-shot",
+      "group": "missing_prices",
+      "metrics": {
+        "json_valid": {
+          "numerator": 97,
+          "denominator": 100,
+          "rate": 0.97
+        },
+        "schema_valid": {
+          "numerator": 93,
+          "denominator": 100,
+          "rate": 0.93
+        },
+        "tool_selection_correct": {
+          "numerator": 0,
+          "denominator": 100,
+          "rate": 0.0
+        },
+        "arguments_correct": {
+          "numerator": 0,
+          "denominator": 100,
+          "rate": 0.0
+        },
+        "invocation_succeeded": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "execution_success": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 100,
+          "rate": 0.0
+        }
+      },
+      "error_counts": {
+        "unnecessary_call": 93,
+        "malformed_json": 3,
+        "invalid_schema": 4
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 74.80755816563033,
+      "output_tokens": 5710,
+      "files_sha256": {
+        "cases.jsonl": "cf600df7f544fa5fee8b41e996ffc29bbe58b835af54c3428eef4fa3832317e0",
+        "predictions.jsonl": "75768af7e78301472c91a35a7f73aa98e344189dbbca80a9dd0576f75c8d5c1e",
+        "generations.jsonl": "30845a9043978d195f913134280d73d8719aeca0cb88c56311377a85d6a448db",
+        "run.json": "0b53bf5841d3ebfcf70c615207f039a425c86a885d609db51866e8693b4a8f2b"
+      }
+    },
+    {
+      "setting": "lora-0",
+      "group": "complete_totals",
+      "metrics": {
+        "json_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "arguments_correct": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "invocation_succeeded": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "error_counts": {
+        "wrong_arguments": 1
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 70.64948212821037,
+      "output_tokens": 5771,
+      "files_sha256": {
+        "cases.jsonl": "694fe1d712b7bc8e0b10956970781eab82d15ecc1744580d0b0f0cba010000d5",
+        "predictions.jsonl": "0b94343195195c70c6ee539fd1718e0367c2c5647c6d6216909d2712dfeabe53",
+        "generations.jsonl": "f661a0cf5270664f3cb64af2091623726bfcaab47c634cdf25a3945ce18163f4",
+        "run.json": "b6d728cfac613d5e53f1d6f5caf4a3785e47918c8454e93070bf5fc01705b564"
+      }
+    },
+    {
+      "setting": "lora-0",
+      "group": "missing_prices",
+      "metrics": {
+        "json_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 18,
+          "denominator": 100,
+          "rate": 0.18
+        },
+        "arguments_correct": {
+          "numerator": 18,
+          "denominator": 100,
+          "rate": 0.18
+        },
+        "invocation_succeeded": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "execution_success": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_call_correct": {
+          "numerator": 18,
+          "denominator": 100,
+          "rate": 0.18
+        }
+      },
+      "error_counts": {
+        "unnecessary_call": 82
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 55.946438080398366,
+      "output_tokens": 4470,
+      "files_sha256": {
+        "cases.jsonl": "cf600df7f544fa5fee8b41e996ffc29bbe58b835af54c3428eef4fa3832317e0",
+        "predictions.jsonl": "3095c79e5c1f076e43e0876e114135fef4adeba31615b280830530882fa98441",
+        "generations.jsonl": "8c995be82bed777510f97c1e58ee6f9b92fceefb10b716f65db085286445bad8",
+        "run.json": "6575a7339866a2d6e9cb3aa0bd2ffd086a1983ee9edb962000ee6df884c33b5c"
+      }
+    },
+    {
+      "setting": "lora-1",
+      "group": "complete_totals",
+      "metrics": {
+        "json_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "arguments_correct": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "invocation_succeeded": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "error_counts": {
+        "wrong_arguments": 1
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 70.76537904213183,
+      "output_tokens": 5778,
+      "files_sha256": {
+        "cases.jsonl": "694fe1d712b7bc8e0b10956970781eab82d15ecc1744580d0b0f0cba010000d5",
+        "predictions.jsonl": "0b94343195195c70c6ee539fd1718e0367c2c5647c6d6216909d2712dfeabe53",
+        "generations.jsonl": "3df671a7a6ee08255419dea33920feda477a5d7b9d63997d76ba8d3dd738cffe",
+        "run.json": "84976f83794d49ef4aacca3c2f31640b8e4d1a7f60c41769f4016ca237dfd03e"
+      }
+    },
+    {
+      "setting": "lora-1",
+      "group": "missing_prices",
+      "metrics": {
+        "json_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 8,
+          "denominator": 100,
+          "rate": 0.08
+        },
+        "arguments_correct": {
+          "numerator": 8,
+          "denominator": 100,
+          "rate": 0.08
+        },
+        "invocation_succeeded": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "execution_success": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_call_correct": {
+          "numerator": 8,
+          "denominator": 100,
+          "rate": 0.08
+        }
+      },
+      "error_counts": {
+        "unnecessary_call": 92
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 61.244249700335786,
+      "output_tokens": 4973,
+      "files_sha256": {
+        "cases.jsonl": "cf600df7f544fa5fee8b41e996ffc29bbe58b835af54c3428eef4fa3832317e0",
+        "predictions.jsonl": "9cc2949d333f8e286d64fc3802650c69cc430bf6d335940897a31827196638ac",
+        "generations.jsonl": "433b3e6ca4bf72f1ac1fd20b281b182643845e8d971037473e910442d450e5d6",
+        "run.json": "3907b6eb18ddeca8bbd62af2952f20684332dc5ae95a4115440063dcfc62d605"
+      }
+    },
+    {
+      "setting": "lora-2",
+      "group": "complete_totals",
+      "metrics": {
+        "json_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "arguments_correct": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "invocation_succeeded": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 99,
+          "denominator": 100,
+          "rate": 0.99
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        }
+      },
+      "error_counts": {
+        "wrong_arguments": 1
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 76.02062091464177,
+      "output_tokens": 5766,
+      "files_sha256": {
+        "cases.jsonl": "694fe1d712b7bc8e0b10956970781eab82d15ecc1744580d0b0f0cba010000d5",
+        "predictions.jsonl": "0b94343195195c70c6ee539fd1718e0367c2c5647c6d6216909d2712dfeabe53",
+        "generations.jsonl": "fd554d2bb3366ae02663bc209750f44586a99c21d598831162315c357377a528",
+        "run.json": "bde170fbcf6c336783e3b38a3189dde7afe9a3ad9f3496b8c5fb3cd97410a1c3"
+      }
+    },
+    {
+      "setting": "lora-2",
+      "group": "missing_prices",
+      "metrics": {
+        "json_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 100,
+          "denominator": 100,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 19,
+          "denominator": 100,
+          "rate": 0.19
+        },
+        "arguments_correct": {
+          "numerator": 19,
+          "denominator": 100,
+          "rate": 0.19
+        },
+        "invocation_succeeded": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "execution_success": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "no_call_correct": {
+          "numerator": 19,
+          "denominator": 100,
+          "rate": 0.19
+        }
+      },
+      "error_counts": {
+        "unnecessary_call": 81
+      },
+      "capped_outputs_retained": 0,
+      "generation_latency_seconds": 57.31167737976648,
+      "output_tokens": 4398,
+      "files_sha256": {
+        "cases.jsonl": "cf600df7f544fa5fee8b41e996ffc29bbe58b835af54c3428eef4fa3832317e0",
+        "predictions.jsonl": "a4fb37bfdd2ef390e6be709766015bbe407ecb09022ff98988ba5d609bf1f61f",
+        "generations.jsonl": "7afc956817a941e78fd94e472a2d3586e3a29aab8f64f5b7e448cc04fb73c21e",
+        "run.json": "b6d6f7e87a3b45dd1dbf2f81e6e3d40b3a9a637fe6608aad00ed78686014f768"
+      }
+    }
+  ],
+  "evidence": "Real transaction values with authored requests and missing-price diagnostics."
+}

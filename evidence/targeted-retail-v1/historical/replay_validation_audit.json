@@ -1,0 +1,351 @@
+{
+  "status": "independently_verified",
+  "limitation": "Observed validation diagnostics, not independent test evidence. Old saved outputs reused and not counted as new predictions.",
+  "seeds": [
+    {
+      "seed": 0,
+      "old_saved_validation_predictions_sha256": "2510c54a537afa534c26161b58a966800e9a6493516d3a24a5146d8e6070917b",
+      "old_observed_validation_metrics": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "arguments_correct": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "invocation_succeeded": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "no_call_correct": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      },
+      "new_adapter_on_same_observed_validation": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 35,
+          "denominator": 40,
+          "rate": 0.875
+        },
+        "tool_selection_correct": {
+          "numerator": 32,
+          "denominator": 40,
+          "rate": 0.8
+        },
+        "arguments_correct": {
+          "numerator": 32,
+          "denominator": 40,
+          "rate": 0.8
+        },
+        "invocation_succeeded": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "no_call_correct": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        }
+      },
+      "new_adapter_fresh_retail_validation": {
+        "json_valid": {
+          "numerator": 60,
+          "denominator": 60,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 60,
+          "denominator": 60,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 36,
+          "denominator": 60,
+          "rate": 0.6
+        },
+        "arguments_correct": {
+          "numerator": 35,
+          "denominator": 60,
+          "rate": 0.5833333333333334
+        },
+        "invocation_succeeded": {
+          "numerator": 12,
+          "denominator": 20,
+          "rate": 0.6
+        },
+        "execution_success": {
+          "numerator": 11,
+          "denominator": 20,
+          "rate": 0.55
+        },
+        "no_call_correct": {
+          "numerator": 24,
+          "denominator": 40,
+          "rate": 0.6
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "old_saved_validation_predictions_sha256": "2d033044b1a4bb55af10e220a13e06f1493cdd3858a3f75e63aaab706cdb370f",
+      "old_observed_validation_metrics": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "tool_selection_correct": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "arguments_correct": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "invocation_succeeded": {
+          "numerator": 31,
+          "denominator": 32,
+          "rate": 0.96875
+        },
+        "execution_success": {
+          "numerator": 31,
+          "denominator": 32,
+          "rate": 0.96875
+        },
+        "no_call_correct": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      },
+      "new_adapter_on_same_observed_validation": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "tool_selection_correct": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "arguments_correct": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "invocation_succeeded": {
+          "numerator": 31,
+          "denominator": 32,
+          "rate": 0.96875
+        },
+        "execution_success": {
+          "numerator": 31,
+          "denominator": 32,
+          "rate": 0.96875
+        },
+        "no_call_correct": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      },
+      "new_adapter_fresh_retail_validation": {
+        "json_valid": {
+          "numerator": 60,
+          "denominator": 60,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 60,
+          "denominator": 60,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 38,
+          "denominator": 60,
+          "rate": 0.6333333333333333
+        },
+        "arguments_correct": {
+          "numerator": 38,
+          "denominator": 60,
+          "rate": 0.6333333333333333
+        },
+        "invocation_succeeded": {
+          "numerator": 3,
+          "denominator": 20,
+          "rate": 0.15
+        },
+        "execution_success": {
+          "numerator": 3,
+          "denominator": 20,
+          "rate": 0.15
+        },
+        "no_call_correct": {
+          "numerator": 35,
+          "denominator": 40,
+          "rate": 0.875
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "old_saved_validation_predictions_sha256": "2510c54a537afa534c26161b58a966800e9a6493516d3a24a5146d8e6070917b",
+      "old_observed_validation_metrics": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "arguments_correct": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "invocation_succeeded": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "no_call_correct": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      },
+      "new_adapter_on_same_observed_validation": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "arguments_correct": {
+          "numerator": 39,
+          "denominator": 40,
+          "rate": 0.975
+        },
+        "invocation_succeeded": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "execution_success": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "no_call_correct": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      },
+      "new_adapter_fresh_retail_validation": {
+        "json_valid": {
+          "numerator": 60,
+          "denominator": 60,
+          "rate": 1.0
+        },
+        "schema_valid": {
+          "numerator": 60,
+          "denominator": 60,
+          "rate": 1.0
+        },
+        "tool_selection_correct": {
+          "numerator": 41,
+          "denominator": 60,
+          "rate": 0.6833333333333333
+        },
+        "arguments_correct": {
+          "numerator": 41,
+          "denominator": 60,
+          "rate": 0.6833333333333333
+        },
+        "invocation_succeeded": {
+          "numerator": 5,
+          "denominator": 20,
+          "rate": 0.25
+        },
+        "execution_success": {
+          "numerator": 5,
+          "denominator": 20,
+          "rate": 0.25
+        },
+        "no_call_correct": {
+          "numerator": 36,
+          "denominator": 40,
+          "rate": 0.9
+        }
+      }
+    }
+  ]
+}

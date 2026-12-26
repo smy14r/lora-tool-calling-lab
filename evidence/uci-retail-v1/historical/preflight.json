@@ -1,0 +1,72 @@
+{
+  "zero-shot/complete_totals": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 717,
+    "max_prompt_tokens": 867,
+    "max_reference_tokens_including_eos": 101
+  },
+  "few-shot/complete_totals": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 3968,
+    "max_prompt_tokens": 4118,
+    "max_reference_tokens_including_eos": 101
+  },
+  "lora-0/complete_totals": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 717,
+    "max_prompt_tokens": 867,
+    "max_reference_tokens_including_eos": 101
+  },
+  "lora-1/complete_totals": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 717,
+    "max_prompt_tokens": 867,
+    "max_reference_tokens_including_eos": 101
+  },
+  "lora-2/complete_totals": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 717,
+    "max_prompt_tokens": 867,
+    "max_reference_tokens_including_eos": 101
+  },
+  "zero-shot/missing_prices": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 714,
+    "max_prompt_tokens": 822,
+    "max_reference_tokens_including_eos": 11
+  },
+  "few-shot/missing_prices": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 3965,
+    "max_prompt_tokens": 4073,
+    "max_reference_tokens_including_eos": 11
+  },
+  "lora-0/missing_prices": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 714,
+    "max_prompt_tokens": 822,
+    "max_reference_tokens_including_eos": 11
+  },
+  "lora-1/missing_prices": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 714,
+    "max_prompt_tokens": 822,
+    "max_reference_tokens_including_eos": 11
+  },
+  "lora-2/missing_prices": {
+    "cases": 100,
+    "families": 100,
+    "min_prompt_tokens": 714,
+    "max_prompt_tokens": 822,
+    "max_reference_tokens_including_eos": 11
+  }
+}

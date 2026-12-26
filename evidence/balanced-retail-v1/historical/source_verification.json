@@ -1,0 +1,49 @@
+{
+  "status": "independently_verified_before_training",
+  "method": "Direct XLSX XML and Decimal references; explicit request/call overlap audit.",
+  "source_rows_reviewed": 541909,
+  "whole_invoices": {
+    "test": 100,
+    "validation": 20,
+    "train": 120
+  },
+  "products_per_split": {
+    "test": 166,
+    "validation": 40,
+    "train": 209
+  },
+  "prior_cases_reviewed": 1245,
+  "observed_products_excluded": 586,
+  "fresh_complete_references_verified": 240,
+  "retail_training_counts": {
+    "complete_totals": 120,
+    "missing_prices": 60,
+    "missing_quantities": 60
+  },
+  "missing_forms": {
+    "test/missing_prices": {
+      "omitted": 25,
+      "null": 25
+    },
+    "test/missing_quantities": {
+      "omitted": 25,
+      "null": 25
+    },
+    "validation/missing_quantities": {
+      "omitted": 10,
+      "null": 10
+    },
+    "validation/missing_prices": {
+      "omitted": 10,
+      "null": 10
+    },
+    "train/missing_prices": {
+      "omitted": 30,
+      "null": 30
+    },
+    "train/missing_quantities": {
+      "omitted": 30,
+      "null": 30
+    }
+  }
+}

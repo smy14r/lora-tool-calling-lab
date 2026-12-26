@@ -1,0 +1,26 @@
+{
+  "status": "independently_verified_before_training",
+  "method": "Direct source XLSX XML plus Decimal oracle, independent of selection/Fraction.",
+  "source_rows_reviewed": 541909,
+  "whole_invoices": {
+    "test": 100,
+    "validation": 20,
+    "train": 80
+  },
+  "products_per_split": {
+    "test": 193,
+    "validation": 36,
+    "train": 158
+  },
+  "fresh_complete_references_verified": 200,
+  "test_missing_representations": {
+    "missing_prices": {
+      "omitted": 25,
+      "null": 25
+    },
+    "missing_quantities": {
+      "omitted": 25,
+      "null": 25
+    }
+  }
+}

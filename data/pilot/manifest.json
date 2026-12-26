@@ -1,0 +1,89 @@
+{
+  "generator_version": 1,
+  "source": "locally_generated_synthetic",
+  "assignment": "first three wording families per label train; fourth validation; fifth test",
+  "reference_method": "rational conversion, calendar ordinals, integer-money half-even, explicit catalog/table expectations; checked against executor",
+  "splits": {
+    "train": {
+      "count": 120,
+      "sha256": "76971438964c84204a3a5c8aab1ff530ab3eaca294fcd65f33046d362f3d7ede",
+      "family_ids": [
+        "add_days-family-1",
+        "add_days-family-2",
+        "add_days-family-3",
+        "calculate_total-family-1",
+        "calculate_total-family-2",
+        "calculate_total-family-3",
+        "convert_length-family-1",
+        "convert_length-family-2",
+        "convert_length-family-3",
+        "filter_catalog-family-1",
+        "filter_catalog-family-2",
+        "filter_catalog-family-3",
+        "no_call-family-1",
+        "no_call-family-2",
+        "no_call-family-3"
+      ],
+      "label_counts": {
+        "convert_length": 24,
+        "add_days": 24,
+        "calculate_total": 24,
+        "filter_catalog": 24,
+        "no_call": 24
+      }
+    },
+    "validation": {
+      "count": 40,
+      "sha256": "a3d0231b2efd5fde9cb8b389590aa6f246cbcccea7346d35064a29fa5309ec1d",
+      "family_ids": [
+        "add_days-family-4",
+        "calculate_total-family-4",
+        "convert_length-family-4",
+        "filter_catalog-family-4",
+        "no_call-family-4"
+      ],
+      "label_counts": {
+        "convert_length": 8,
+        "add_days": 8,
+        "calculate_total": 8,
+        "filter_catalog": 8,
+        "no_call": 8
+      }
+    },
+    "test": {
+      "count": 40,
+      "sha256": "494a7057d85735e5808aa2bb5ef76850d264e74c1b39eaaea737a8746e546783",
+      "family_ids": [
+        "add_days-family-5",
+        "calculate_total-family-5",
+        "convert_length-family-5",
+        "filter_catalog-family-5",
+        "no_call-family-5"
+      ],
+      "label_counts": {
+        "convert_length": 8,
+        "add_days": 8,
+        "calculate_total": 8,
+        "filter_catalog": 8,
+        "no_call": 8
+      }
+    },
+    "held_out": {
+      "count": 12,
+      "sha256": "2503440bc719e973f91c66a9cf346327ba3f578a2cafef95554157020b00f4a4",
+      "family_ids": [
+        "lookup-held-out"
+      ],
+      "label_counts": {
+        "lookup_record": 12
+      }
+    }
+  },
+  "limitations": [
+    "Small template-based pilot, not a final benchmark or proof of semantic novelty.",
+    "Different wording families can share linguistic structure and task semantics.",
+    "No-call labels require manual review of request intent.",
+    "Held-out lookup has only two existing records and one request family.",
+    "Local split checks cannot rule out base-model pretraining contamination."
+  ]
+}

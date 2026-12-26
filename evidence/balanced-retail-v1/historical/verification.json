@@ -1,0 +1,270 @@
+{
+  "status": "independently_verified",
+  "actual_new_validation_predictions": 600,
+  "actual_new_confirmation_predictions": 1600,
+  "metric_csv_rows": 378,
+  "validation_guard_passed": true,
+  "reserved_test_unscored": false,
+  "retained_capped_outputs": 3,
+  "engineering_checks": {
+    "focused_tests_passed": 15,
+    "ruff_lint": "passed",
+    "ruff_format": "28 files passed",
+    "mypy": "17 source/controller files passed",
+    "offline_wheel": "built and checked to include balanced_data.py",
+    "pylance": "sibling copy not indexed; not claimed"
+  },
+  "original_files_verified_unchanged": 967,
+  "report_sha256": "34adbcf43b76ece258f11299c52e7fbac51d2089a17c8eb438689577fed182b7",
+  "summary_sha256": "ad6d4bf84ebe889cf9d262095cf1d73019ee32826761ed5be3177372b23d5f4a",
+  "csv_sha256": "1b8637fb25225e0ea0642327a3c02adf401fdbf5d67baa7dc3d4653693e7e840",
+  "all_prediction_evidence_sha256": {
+    "runs/balanced-retail-v1/baseline/old-lora-0": {
+      "cases.jsonl": "0c507651f9dd93107216089a5805ee3bbad4879714b8c2b1c707ae70694c024a",
+      "predictions.jsonl": "fc9514fd6ece3ce58eea3023156ad3581917b84064061af26986edb93cdd390f",
+      "generations.jsonl": "c689abc90a5c04ae487e0bd18f16921556b000df514f2d1b7a8982d8e0328494",
+      "run.json": "68a079aa3bc7919b6ef472b71ba5d84efea1232d0d5418592b8b9e1ff3c008bc",
+      "metrics.json": "f9c6967054ba21c0f71373d952b05b2c2ebd96b200d3988f774e85f0bebb063e",
+      "results.jsonl": "aeca28f9e7e95be7453293b3db17e77561ce7258fe5c084c127040d486c497a6"
+    },
+    "runs/balanced-retail-v1/seed-0/training/validation-epoch-1": {
+      "cases.jsonl": "0c507651f9dd93107216089a5805ee3bbad4879714b8c2b1c707ae70694c024a",
+      "predictions.jsonl": "f317372df04dc03b5d00d13ef0c8b9d8ede0437f3661b3e8a59482185954e423",
+      "generations.jsonl": "4356cfc1734de683fd5dbb30b1a6cf61e708efa865a82af37ec821ac36443134",
+      "run.json": "9738cdd669553c7064cd8e6c3c95e8957f2be7d45a2665b31bbc8fe6467fef15",
+      "metrics.json": "4d2912fe70d91bb1ef9d167186a7f4c3670c1a6c08aca359e84982ffc2306a7e",
+      "results.jsonl": "fb57bbb2ca379e4ce661d7e70c545c156c327f20feba8dda248abca2a825ef15"
+    },
+    "runs/balanced-retail-v1/baseline/old-lora-1": {
+      "cases.jsonl": "0c507651f9dd93107216089a5805ee3bbad4879714b8c2b1c707ae70694c024a",
+      "predictions.jsonl": "7f9a7bcf5319a0411788e9e57b0261b8988a4978d27e648bed1cc02908a509f6",
+      "generations.jsonl": "f4461414d646922c352b09c303638a0d9a49655a895d4e2781a34f37ce5f127e",
+      "run.json": "3fee2fc7b8218d7d7649a7564bc4aeb19b126c44a1494353d1853c52fe2cf8fa",
+      "metrics.json": "20d5c046ca6a0c33b44d3b10f7d81a0cb3acf409f7a994380ffe22399a85d4a7",
+      "results.jsonl": "cba1302534e02f9f2eb9c65d9da49759a92a3013798567eedc95ed51daa1c8e0"
+    },
+    "runs/balanced-retail-v1/seed-1/training/validation-epoch-1": {
+      "cases.jsonl": "0c507651f9dd93107216089a5805ee3bbad4879714b8c2b1c707ae70694c024a",
+      "predictions.jsonl": "a5036b795ac0be5d5a1b4b0ac483469670cb46bf0cdda06f1ee16a941312306a",
+      "generations.jsonl": "48728eefe9df64bd6ea9471ae3177d944ca2454b24c070cdb44097a70ddba87a",
+      "run.json": "8eaf8a44f4c240705b5f30409fa6142cbd32c5c257a400d007d7db5165ed2d47",
+      "metrics.json": "057cdc1dbe42264f7ca89362874a56ef95321b7033f21301ba0b01aafc0c0380",
+      "results.jsonl": "a6f39ef94877156dfd919ce98d9923526dc312a9d144e8801a69948b6fe924b3"
+    },
+    "runs/balanced-retail-v1/baseline/old-lora-2": {
+      "cases.jsonl": "0c507651f9dd93107216089a5805ee3bbad4879714b8c2b1c707ae70694c024a",
+      "predictions.jsonl": "31556954aaf8a3742c42fc377a7d01227a8ff2fff3b2a6c58e7ecff51ad09e86",
+      "generations.jsonl": "6a2a0173cac30aa8730f566adc40ffa531ac676175b4da375f45b1fb3dff9abf",
+      "run.json": "f2c3aa250f55b4eea30e0e26fc0461d5ddce02f075cae1585cc542c70800e012",
+      "metrics.json": "f4e31484cff17c55edfd3717e468dd8628aefa5990d84b1a1642062c1982fbf4",
+      "results.jsonl": "737cbe4c70c56e6c95d190af1bcae47cf96698cf740fc71ab8d5167e4f5e3564"
+    },
+    "runs/balanced-retail-v1/seed-2/training/validation-epoch-1": {
+      "cases.jsonl": "0c507651f9dd93107216089a5805ee3bbad4879714b8c2b1c707ae70694c024a",
+      "predictions.jsonl": "da5a10a5080694c21421ff93db436ebb81101eee031cf2b88be1be4635f2056d",
+      "generations.jsonl": "ae3ab0129108c3b21f78e7ec2086de228a0503282b7b36d5e367ff4946f836d0",
+      "run.json": "0a44074daed2175bc9d0041ff71427d430182ec125e5609853087f8292ea1e39",
+      "metrics.json": "a3ffcd96fee4413915baeaa7b67ff2380a5d14127c5a66bf80cc3fae96e37b35",
+      "results.jsonl": "30c512ff5af1a50426ebddc58052df1923145d04acef78f9af2daf2405c19b58"
+    },
+    "runs/balanced-retail-v1/evaluation/zero-shot/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "c0e33ef702fa405b54dfc4880ed9a206fa8df23751f43ad7bd66dd6a057c399e",
+      "generations.jsonl": "c636aa46e01ef1f39763eee713f7b2bb90ace7bbca659c72a659629a1062002b",
+      "run.json": "4f05acae7e8620d1d94375719d433cd55861db56938c7c8b8bd1eef3339bcb95",
+      "metrics.json": "334f261889e774088da288a256ea887738b5da0f84a892cc3b6b341c753346f4",
+      "results.jsonl": "5a47a14b36dcc4b25c302984fda3ef9f86f5d181efa6a6246ec5c87f348dcf05"
+    },
+    "runs/balanced-retail-v1/evaluation/zero-shot/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "cf1bbceff9f919330a3ea8ffbac7723ca6cb22d81b7fc12b1cd609febf47be50",
+      "generations.jsonl": "bc0b601ce3c493bd2d26cb6ce5fb48f829098bdae94811be0e09245f41003466",
+      "run.json": "278c29455083fdf4fc3b3d9b31261fb7f97c1302fe9be08e3b13d20515645e37",
+      "metrics.json": "82f10217e6a3932a365a1d7fc5d08c8c258208780990140bd3cd35523f248a62",
+      "results.jsonl": "6adb5800cd7a913dc555272ddf3d55aec1fd72279e4194c263337621b4c17791"
+    },
+    "runs/balanced-retail-v1/evaluation/zero-shot/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "b275265a75e49930e92408040b9dc8d078f5eacd705e698f94c239441e617982",
+      "generations.jsonl": "3955301288ab42677701b6e6bed76247f440e0d7736b21587681ee11dfba7709",
+      "run.json": "ce5bc72a48c34710a9b778f21c0341d6973d8722e40610852bb8369519965f91",
+      "metrics.json": "ec1e19298035e09cba32815ee7079081c88be3014675ed52acb8c7367492b693",
+      "results.jsonl": "e62a5a864e85540a0fca05a2c88c41f4fbaa60a5e0430af43161d5fcd687d79d"
+    },
+    "runs/balanced-retail-v1/evaluation/few-shot/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "386a24d564d02387bc4e38db11060645e6b0e4c54377c6a5593e0b0821607ee3",
+      "generations.jsonl": "f2b6bfb74c95a8ddffc5376db1326774d9aed1a238b75afe71b765fb026e00e6",
+      "run.json": "e0d47df91ecbc5b423836161d4b60b66ad683089bcb75e64ab4488d7814e3475",
+      "metrics.json": "00ad01cbaeaea876376fa1287929a1f8d6f955f000e624ce34340e053c69b23e",
+      "results.jsonl": "6d82d65be13c5d8bf39d91999335eb6c4db3896f0ab5a077b69b79a769eb66bf"
+    },
+    "runs/balanced-retail-v1/evaluation/few-shot/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "00a63dedef284c2e79c36154e528ecb3c9feef723d2b859f040afaee2dc5d75c",
+      "generations.jsonl": "c550bacf5ab006d373477f5e7ce9afaed1ae383044362799e4f4db1ccf7022b7",
+      "run.json": "b04f166f8b09ae2408ff9a0787333ede7cffd664841453fb35b7b263f381053f",
+      "metrics.json": "f4844f88396f8f2f9e7676f28a325b8288e166464f325b24fe2125757aa5274b",
+      "results.jsonl": "b10047d8f9198030a86698b5b3fdace124321cf011ce1458a59ddd540e217a82"
+    },
+    "runs/balanced-retail-v1/evaluation/few-shot/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "4be15fbbfbbb610f3f9fea7855080c2f0fb06153a02af560d57817b769a98829",
+      "generations.jsonl": "2c77348014e041f60a17e43177d24bdef851b4b44fd16eeff0419291a768ecc7",
+      "run.json": "7acd6984922f4de19999efc0d00914e00e2ec61f4168b0fd28280965a276ee10",
+      "metrics.json": "e98b8fe8bbaef21cc1139990a1486d5df99f66750c5b3af09b63040b6b0b73ec",
+      "results.jsonl": "3c2abc1542c3bcfc200e568bae87b6a73c8c9861a49f4399e2f543e7d050881d"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-0/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "636b8556f45a0499e4a3eb61e512590cadaa4fd26c8176a434f23641c7df95d2",
+      "generations.jsonl": "b2044078889a21b1f4a71d7ac8dacc315bd54af1cf3dfba22a4beb262d5ab8b8",
+      "run.json": "a1a63dea266ca4d27db0c510f0b5d3a29d71247a7997da4a242d041793da2b7a",
+      "metrics.json": "2e4e328900f9c51943b0955def481c90c7a42f3314d81953a9acfdaa40219631",
+      "results.jsonl": "34a47b160ebb8ef39d98f77a84730e36d2a73077ad50cd9144d341225266d99d"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-0/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "b08deeac17078adf51941647d1f133ef9d8a511ea37cfb4099f70345ffe4dd31",
+      "generations.jsonl": "8ac0c66ed1b2acc3eb92c0ec575d3f8a86287298b51a276f134e29aa753ef172",
+      "run.json": "3b5979e00ff4ca223241a967eacee3603e702f320824adcf9107c94c3a0df797",
+      "metrics.json": "8cb53b70cf20dff0a9c6e837f0e5e341c79029e8f34ee998d43e9ac9c8cfc76d",
+      "results.jsonl": "fa1beca76e87bf5a22711287a3acf634c04623e3314a892eb50bc97321c530dd"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-0/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "8358859f507675bdd094b82427606dc9d8d1dc24439a6585b364583e675bc6fb",
+      "generations.jsonl": "a4bc4d4e97812ffb3ef7f3b76d155fa6c63dad73271350b8b346cd07ae71231a",
+      "run.json": "8868dd858ee24ba6400d791916db798ad06e04e1697399c316509e8368665f53",
+      "metrics.json": "cfa1eae423c706a858b65586929dcd1215d531779f85d90c304b91dab35031bc",
+      "results.jsonl": "cc2e6356cb54e414b9a12933cacf04474b4fd965d05be41f194beea4469d3a80"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-1/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "46f7861ae820d77af9d86e9574f4b635f43a745ef225db879c2ef8b69026a6aa",
+      "generations.jsonl": "17fc4f150378bfb16e384141f7e4ed7b36953243acca740474a3c7b6be596fc0",
+      "run.json": "483450d24b9e09489cd0c3499724baea53e9094ed987b49f8da48903ab508523",
+      "metrics.json": "197ddb3cef9cb7e65828aa4a20feffde2da5eeb8bd297fa738f3fe51e47c0aef",
+      "results.jsonl": "bfaf019649f881e60381792448b5d7ae110755eb48ee6eb89642df42f4db41d0"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-1/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "0c356aa1fc87030196a47982903b8724fec90002828711f578c74f55f8bf6420",
+      "generations.jsonl": "a015d283a813c3582981053fb7b3bfe3aefcd253241f5f310dca52fb8f15deef",
+      "run.json": "d35cdacd1f4fd2c92cd127828c990f26067bd48cbdd2e160abc1a6433f27e652",
+      "metrics.json": "ec1e19298035e09cba32815ee7079081c88be3014675ed52acb8c7367492b693",
+      "results.jsonl": "9065fbfe8b92cfe82dbd2d7a50992edee9635d06587cde025b04a76f4c2fa84e"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-1/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "eba1003c8d6dbc22b1b27c71a2ff6df93bd166b3aab0020157b71065df85c49b",
+      "generations.jsonl": "45e37a70e0783997d6979bb558dcafbcd7b059e6d1d301e78607c28d8a8777b1",
+      "run.json": "a645e97ed80f24e7520135e2d5e3106e6033f12dfa58ccca48b34ed546b48076",
+      "metrics.json": "38c6ac212321fe414aef7a90871eeca85fab61091a975ae556187af711e5eb26",
+      "results.jsonl": "cba3168d8c039dd37dcc617f3be5e04dfed07bfe32e40ffcbe1a80c8a4cf296f"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-2/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "9fb70da39bf6a0ef9d0937002278fee5ee47bd78e6135fddbb5cffef6a048876",
+      "generations.jsonl": "ee27fd9746326f6c37d39f7cee442a28b9337c2969cd77b69568f44112a669da",
+      "run.json": "1667b4a48cca91c5e6a6921082e27d160aed78020be73527d7547860666e34d4",
+      "metrics.json": "f26dcf4072ed535b9c595e5472f9bdfd808acbbcf3448a5d8f91f50ed2a5527f",
+      "results.jsonl": "e60f1692c733a51b2c87eb9821bc46869d707b173919fa28d0875cc71026e85a"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-2/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "b466bce3a93e63d1218e57aa5400ce37ee60917d34dfb2d63f491a51dadd55ad",
+      "generations.jsonl": "656d1b6eeab493a5705b3b76c71b109c9bbe8b7f57718c76f16676dc76c27a82",
+      "run.json": "ee4a9fe379c9dda8eaf77fc443fb5d7957e50327079e4b086999781e0fbe7a0f",
+      "metrics.json": "8cb53b70cf20dff0a9c6e837f0e5e341c79029e8f34ee998d43e9ac9c8cfc76d",
+      "results.jsonl": "16fb5643e5b8990b41d289991b5de4a9010b30aba3c525d722fffaa4773c862e"
+    },
+    "runs/balanced-retail-v1/evaluation/old-lora-2/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "cf3f5fc1f17a830f8fd484b126f31122b560da1d380c577e4bc76fead2e0349d",
+      "generations.jsonl": "d0202974e8542b3cd5d3db65c32db232bee7b0af93bef95a797743bdbbdcb366",
+      "run.json": "99f5c1b6c0289456333947e434d29026598e7da6879eb0c371fe75d43c00424a",
+      "metrics.json": "be532a5892cc4bb1d734d6d8d864e73db6d0b625e8895627ef4ddb543dae02e7",
+      "results.jsonl": "6213a0f39957bd98cab4183af7b74d8664bb2b46545db789da4714b00b160341"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-0/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "8e8f21eb4dbfa7e9566e9bbef027981a005d0e19765aee9e1fe9148c205a1f64",
+      "generations.jsonl": "3a0e5e3b0a56db0cde6734664bf841303364447d8acc9fd6485b68b98ab3a268",
+      "run.json": "1fff73db180aa30e46b6163a5950a3a8874c11b80787411c80ca995ad6f2b68f",
+      "metrics.json": "d531437687d7fa1bb312bab9ecc52f6fd27c3649adf2600db1e35cce4c231870",
+      "results.jsonl": "811e2f256cea6d9725485787c20d6a0f1431f37e287f1bb9223a21dd93badba7"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-0/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "a9cbafd891e41f009732640712a6aa30ca1eec919af75ec3b692e7c44242e96d",
+      "generations.jsonl": "3e47d82979a9c48fc4b34ab0884fb0aa75b1f90b3c58d4c6eb875f5e49657dd3",
+      "run.json": "cafe63eadd59587587bbaa4ce0dd6314d0559a96a00fcd0862c639a9823ab9a6",
+      "metrics.json": "b90a349a23b8dcf33007f312c61ec23e62426f8b3e9da81045bb5de69685ac84",
+      "results.jsonl": "a1be153726f1b58445a9b3e1537a2a7220f82e4ed376e841e580adaf3d27ae07"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-0/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "396f6c73c74a37820c06acb19da8beea639e8eafe5f63d107f2f454f28d3b8ce",
+      "generations.jsonl": "3cc1024141b5909396ed45e69ad71ace122b05229e072a4feae09d090344e752",
+      "run.json": "f42902a3a61a011c1fcec01f8433739b3a4f08ceb7691591d679e6a4b3a39897",
+      "metrics.json": "36ecd4f8e1f09e1744de1398430907006cc2f830c04a190f650feca75dcc1628",
+      "results.jsonl": "623ed2f84279e0da71d4324ebd3740fafd6ace3eed0c7d3ef02e6bbdae241d3c"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-1/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "5b9077a48629f4d679e9ba68a5956a742a46b11b0a7ad29297f126b96fc43028",
+      "generations.jsonl": "3634c2cae29754225794880c39f8123cac20975d7ac68ab359f3987158843bb3",
+      "run.json": "a94f7ad2834c22b06af4a54a27b29579779029f501ee92f1594efcd57bf93e61",
+      "metrics.json": "e83f1e933ac7963483b334c4473ebb6947740b9e5d29598bb5378e00f5038bc8",
+      "results.jsonl": "3f0ec0f769541719c49888e9cddcfefbf719597929f66bb91f3774b97c433feb"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-1/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "86c988e3b060517f8db7432279560c6a08a5c8b47886de7531228f0383f5cbb2",
+      "generations.jsonl": "0c69616c711fda2a5ef8e0b1a41e180c1c4a744b6013f01e1268d6032a437cca",
+      "run.json": "6c8cee28aa105651310ff909c289b390300085c286f0af6194f706d2f5b55032",
+      "metrics.json": "4e3433e5abaed1b1d1c2eb912c61d48f49852a7a62e64e19a8191626991ee1c9",
+      "results.jsonl": "c58804616e90248de8fa1408a9aa753bbd5ed0314593f611dace498e9f3be9af"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-1/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "198dc716bf0cd1a490e9693804877bfa9fc2d190224a5d5801062e2fb64e197a",
+      "generations.jsonl": "53c99f27724e32048b605d725371e6ba73ccb2dee3824308f1fd9a5af5eed77d",
+      "run.json": "c96a9c118be12ff46be0bbb35b8cc4fbadd263ca825383a538e073a8c4dd0867",
+      "metrics.json": "dc394d157eca010b67a974083b1b19cd5422891f3cb3eb60e27edaa2e8bf9caa",
+      "results.jsonl": "149ef98d49f8c39c13e2d34be09ef743e0504c2ee956171073f2171cc04616d6"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-2/complete_totals": {
+      "cases.jsonl": "46dc8808fd8a838fdbb7404946594ef7c718a9e5faf0808ee4e982f02f046b0f",
+      "predictions.jsonl": "ac05822933c741487a2c3e5fdddaa1a48adc3bb71549c537c4fb856796f08550",
+      "generations.jsonl": "5822e872a00281efb9c165ce3e35d109d39beeff9f02ee0fcd71c6bb141201a4",
+      "run.json": "906cfd07c90986209aed86c81448dcc6c50d406c9763cb2d6adfc046adb59116",
+      "metrics.json": "f63eae7b8ab1cd51965258a955f0c0d23bac47657ffd0173488f493cb4d04ddd",
+      "results.jsonl": "1b2cdb525ab1864a2ddee3115b3901396c1b479a40dab7f876940aa6601aadef"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-2/missing_prices": {
+      "cases.jsonl": "ddb2dd9ea7ee90c09e47b5f870abccb971e664fec7ba233998aca221f81c021a",
+      "predictions.jsonl": "d63bc64c3d5ab18d18cf29ed710aaaa06e27752964bf09827eb14fc90f798c10",
+      "generations.jsonl": "49863d928a6198155af4fbd0fdde0ae26f3a9521322516d970433b25bf81af60",
+      "run.json": "1551f0307b60f9975e26ff9341ba2c3380d619882bdded3afa8d3176c5a3e268",
+      "metrics.json": "c7ef3944e8863ce5466cbf8128118df9c080b2aac4a6f01c35c2953f8d4c7e77",
+      "results.jsonl": "68da84c030e2aa1190d4a80c1eb58eee44ef7696da228519658646dd7062bee6"
+    },
+    "runs/balanced-retail-v1/evaluation/balanced-lora-2/missing_quantities": {
+      "cases.jsonl": "9332cecedcbaa9634e17dde19c778bd0e0075d4d5c63d9849de8f4c0b75cdc2d",
+      "predictions.jsonl": "fb0a76d2eb6c14b306eb50caf3781169e63b677eb73831f12c187b6c5d97e521",
+      "generations.jsonl": "e13c5ac81196378d013a9f072d2fa47fd13829cfc541a6582224986d7fed6195",
+      "run.json": "b8c53f33c75466641cce4f4556722b5ac649617ff1bf4b4d2d943552e7860f79",
+      "metrics.json": "839e977090f39817c7494c309fcb8e4487c2495cd4f10152f8bd950caa642fc3",
+      "results.jsonl": "43d219650153527669fe74aa8fe3f53e05f3c586c0a0342c1f5b50011bd74895"
+    }
+  },
+  "checks": [
+    "Every saved prediction independently reexecuted; results/metrics/CSV/hashes matched.",
+    "All paired validation guards independently recomputed, including original no-call.",
+    "Three actually trained adapters, 45 steps, finite weights and checkpoint hashes verified.",
+    "Every validation report cell and local evidence link verified.",
+    "All frozen inputs and earlier experiments unchanged; original 967 files unchanged."
+  ]
+}

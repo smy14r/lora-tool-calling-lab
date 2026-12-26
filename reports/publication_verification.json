@@ -1,0 +1,12 @@
+{
+  "files_verified": 529,
+  "runs_verified": 67,
+  "predictions_reexecuted": 5100,
+  "capped_outputs_retained": 9,
+  "csv_cells_verified": 616,
+  "predictions_by_study": {
+    "uci-retail-v1": 1000,
+    "targeted-retail-v1": 1900,
+    "balanced-retail-v1": 2200
+  }
+}

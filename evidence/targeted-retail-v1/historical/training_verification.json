@@ -1,0 +1,201 @@
+{
+  "status": "independently_verified",
+  "trained_adapters": 3,
+  "validation_predictions_verified": 300,
+  "training_runs": [
+    {
+      "seed": 0,
+      "adapter_sha256": "4363489d70feb8ed8ce612e941cab0d5e14cde0aed1f3105e057ff079d45b448",
+      "trainable_weights": 540672,
+      "finite_weights": true,
+      "nonzero_lora_B": true,
+      "optimizer_steps": 45,
+      "supervised_tokens": 9427,
+      "loss": 0.04575524885231174,
+      "validation": {
+        "metrics": {
+          "json_valid": {
+            "numerator": 100,
+            "denominator": 100,
+            "rate": 1.0
+          },
+          "schema_valid": {
+            "numerator": 95,
+            "denominator": 100,
+            "rate": 0.95
+          },
+          "tool_selection_correct": {
+            "numerator": 68,
+            "denominator": 100,
+            "rate": 0.68
+          },
+          "arguments_correct": {
+            "numerator": 67,
+            "denominator": 100,
+            "rate": 0.67
+          },
+          "invocation_succeeded": {
+            "numerator": 44,
+            "denominator": 52,
+            "rate": 0.8461538461538461
+          },
+          "execution_success": {
+            "numerator": 43,
+            "denominator": 52,
+            "rate": 0.8269230769230769
+          },
+          "no_call_correct": {
+            "numerator": 24,
+            "denominator": 48,
+            "rate": 0.5
+          }
+        },
+        "predictions": 100,
+        "capped_outputs_retained": 0,
+        "generation_latency_seconds": 24.726768826600164,
+        "output_tokens": 2800,
+        "error_counts": {
+          "unknown_tool": 3,
+          "invalid_schema": 2,
+          "unnecessary_call": 19,
+          "missing_call": 8,
+          "wrong_arguments": 1
+        },
+        "files_sha256": {
+          "cases.jsonl": "cb6638ab60298e7e15404baa30b782bef6448f07d2f3d92fa6266bf121e35cbb",
+          "predictions.jsonl": "157f065ccc5744507f2ba2b4457b150b9a674cd30b551a5f41e2b220abe071ea",
+          "generations.jsonl": "d12f0609800d84def442e88cb2c48bfc4beed8c24f8dbf664c55fb9b4a69cd32",
+          "run.json": "f813afd61438d9071d3d3166dc035bc22135b4b97301a0ddb700c79dbdf0b0b5"
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "adapter_sha256": "55cd638e94bddb62087c71cfb2bda99aa3ead7ccaecd950991c710af380fe839",
+      "trainable_weights": 540672,
+      "finite_weights": true,
+      "nonzero_lora_B": true,
+      "optimizer_steps": 45,
+      "supervised_tokens": 9427,
+      "loss": 0.04481136086615638,
+      "validation": {
+        "metrics": {
+          "json_valid": {
+            "numerator": 100,
+            "denominator": 100,
+            "rate": 1.0
+          },
+          "schema_valid": {
+            "numerator": 99,
+            "denominator": 100,
+            "rate": 0.99
+          },
+          "tool_selection_correct": {
+            "numerator": 77,
+            "denominator": 100,
+            "rate": 0.77
+          },
+          "arguments_correct": {
+            "numerator": 77,
+            "denominator": 100,
+            "rate": 0.77
+          },
+          "invocation_succeeded": {
+            "numerator": 34,
+            "denominator": 52,
+            "rate": 0.6538461538461539
+          },
+          "execution_success": {
+            "numerator": 34,
+            "denominator": 52,
+            "rate": 0.6538461538461539
+          },
+          "no_call_correct": {
+            "numerator": 43,
+            "denominator": 48,
+            "rate": 0.8958333333333334
+          }
+        },
+        "predictions": 100,
+        "capped_outputs_retained": 0,
+        "generation_latency_seconds": 32.186354250181466,
+        "output_tokens": 2088,
+        "error_counts": {
+          "invalid_schema": 1,
+          "missing_call": 17,
+          "unnecessary_call": 5
+        },
+        "files_sha256": {
+          "cases.jsonl": "cb6638ab60298e7e15404baa30b782bef6448f07d2f3d92fa6266bf121e35cbb",
+          "predictions.jsonl": "52b38e6f8c88179f442b9e572d9943dc74a38a9ce28849cb5220e76e611102cb",
+          "generations.jsonl": "73938470bebd1417b634cd626cd8c7c6787e10e576426fe686cd571c4bf3a9df",
+          "run.json": "6cc0b8974591b8ac1a638dbcfc4420644257b4e5d97986d32b6d250b85142908"
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "adapter_sha256": "5756268b09563639b4933c8427f1783d7274287969b6badd9ccf076ccd73e41b",
+      "trainable_weights": 540672,
+      "finite_weights": true,
+      "nonzero_lora_B": true,
+      "optimizer_steps": 45,
+      "supervised_tokens": 9427,
+      "loss": 0.04486833913979369,
+      "validation": {
+        "metrics": {
+          "json_valid": {
+            "numerator": 100,
+            "denominator": 100,
+            "rate": 1.0
+          },
+          "schema_valid": {
+            "numerator": 100,
+            "denominator": 100,
+            "rate": 1.0
+          },
+          "tool_selection_correct": {
+            "numerator": 81,
+            "denominator": 100,
+            "rate": 0.81
+          },
+          "arguments_correct": {
+            "numerator": 80,
+            "denominator": 100,
+            "rate": 0.8
+          },
+          "invocation_succeeded": {
+            "numerator": 37,
+            "denominator": 52,
+            "rate": 0.7115384615384616
+          },
+          "execution_success": {
+            "numerator": 37,
+            "denominator": 52,
+            "rate": 0.7115384615384616
+          },
+          "no_call_correct": {
+            "numerator": 44,
+            "denominator": 48,
+            "rate": 0.9166666666666666
+          }
+        },
+        "predictions": 100,
+        "capped_outputs_retained": 0,
+        "generation_latency_seconds": 30.181572582107037,
+        "output_tokens": 2109,
+        "error_counts": {
+          "wrong_arguments": 1,
+          "missing_call": 15,
+          "unnecessary_call": 4
+        },
+        "files_sha256": {
+          "cases.jsonl": "cb6638ab60298e7e15404baa30b782bef6448f07d2f3d92fa6266bf121e35cbb",
+          "predictions.jsonl": "2a3c242817c1ff6bd03c6adc89986513328e935adcfe462f0e596d46c8dad1d9",
+          "generations.jsonl": "0552560b2892b87152452768100a922dee10f3d3f7610749a155a8d1bc2ee158",
+          "run.json": "f629c98d7dda980e389e2c4a9f72ea905c1c13cbfe38b061b039ead6a2a683fa"
+        }
+      }
+    }
+  ]
+}

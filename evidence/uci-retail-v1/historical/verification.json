@@ -1,0 +1,68 @@
+{
+  "status": "independently_verified",
+  "new_predictions": 1000,
+  "metric_csv_rows": 70,
+  "primary_metrics": {
+    "zero-shot/complete_totals": {
+      "numerator": 99,
+      "denominator": 100,
+      "rate": 0.99
+    },
+    "zero-shot/missing_prices": {
+      "numerator": 0,
+      "denominator": 100,
+      "rate": 0.0
+    },
+    "few-shot/complete_totals": {
+      "numerator": 93,
+      "denominator": 100,
+      "rate": 0.93
+    },
+    "few-shot/missing_prices": {
+      "numerator": 0,
+      "denominator": 100,
+      "rate": 0.0
+    },
+    "lora-0/complete_totals": {
+      "numerator": 99,
+      "denominator": 100,
+      "rate": 0.99
+    },
+    "lora-0/missing_prices": {
+      "numerator": 18,
+      "denominator": 100,
+      "rate": 0.18
+    },
+    "lora-1/complete_totals": {
+      "numerator": 99,
+      "denominator": 100,
+      "rate": 0.99
+    },
+    "lora-1/missing_prices": {
+      "numerator": 8,
+      "denominator": 100,
+      "rate": 0.08
+    },
+    "lora-2/complete_totals": {
+      "numerator": 99,
+      "denominator": 100,
+      "rate": 0.99
+    },
+    "lora-2/missing_prices": {
+      "numerator": 19,
+      "denominator": 100,
+      "rate": 0.19
+    }
+  },
+  "all_capped_outputs_retained": 0,
+  "selected_generation_latency_seconds": 605.9623806180898,
+  "selected_output_tokens": 53747,
+  "checks": [
+    "Every saved prediction reexecuted through the strict evaluator.",
+    "Every metric and detailed result matches saved JSON and CSV.",
+    "EOS and output-cap flags independently checked against saved token IDs.",
+    "Raw output hashes, expected denominators and report table rates verified."
+  ],
+  "summary_sha256": "707812bcbc293e578047f553b93c8ccc9d72be8cbd4dfb2ebe2e8456cedf14bb",
+  "report_sha256": "65cc79d0e073a7c0a0f7e584929388ad4945d8e2c48e9d0389a05ed769ab3816"
+}

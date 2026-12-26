@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-tool-calling-lab"
+version = "0.1.0"
+description = "Controlled small-model tool-calling training and evaluation"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/QWEN_LICENSE"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.18,<5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "ruff>=0.9,<1", "mypy>=1.14,<2"]
+real-data = ["openpyxl>=3.1,<4", "types-openpyxl>=3.1,<4"]
+inference = ["torch>=2.6,<3", "transformers>=4.45,<5"]
+training = ["torch>=2.6,<3", "transformers>=4.45,<5", "peft>=0.14,<1", "accelerate>=1.2,<2"]
+
+[project.scripts]
+tool-calling = "reliable_tool_calling_lora.cli:main"
+verify-archive = "reliable_tool_calling_lora.archive:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["src"]
+untyped_calls_exclude = [
+    "transformers.models.auto.tokenization_auto.AutoTokenizer",
+    "torch._tensor.Tensor",
+    "peft",
+]
+
+[[tool.mypy.overrides]]
+module = ["jsonschema"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["torch", "torch.*", "transformers", "transformers.*", "peft", "peft.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["numpy", "numpy.*"]
+# Installed NumPy stubs use newer syntax than the project's Python 3.10 target.
+follow_imports = "skip"
+follow_imports_for_stubs = true
+

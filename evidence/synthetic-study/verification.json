@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "selected_predictions_reevaluated": 3985,
+  "distinct_selected_run_directories": 90,
+  "csv_metric_rows_verified": 672,
+  "new_external_predictions_verified": 5,
+  "external_cases": 1,
+  "adequate_independent_validation": "blocked: insufficient compatible data",
+  "checks": [
+    "All source summaries, generated chart/CSV, external artifacts and frozen inputs match recorded hashes.",
+    "Every CSV numerator/denominator/rate matches the verified unique-run metric ledger.",
+    "Pilot, prospective holdout and sampled report table cells match verified source summaries.",
+    "SVG structure and accessible title/description valid; local report and attribution links resolve."
+  ],
+  "document_sha256": {
+    "REPORT.md": "c6e19b0393cb5e8b0d2d03c51580886339530f509048f14fd5ddd89ae04d276b",
+    "README.md": "aae69950b4f21c7add2fb17e19826bc4c746493635da5ee671477f011754ca16",
+    "2026-12-26-tool-calling-plan.md": "febbbea1ea806c2b98156170297cbf0f8850b898ab4ebd189eb55fc355057dc8",
+    "data/external-glaive-v1/ATTRIBUTION.md": "caa94cf06057736ef502b725ae3b35879df7bc876aae1f9a72032e5cdb2ba500"
+  },
+  "report_results_sha256": "2bd8ed25b1bd191e9ea31145982ed8e2c3c1be3e8d7e590fb5914074fbc4f88a"
+}

@@ -1,0 +1,50 @@
+{"id": "targeted-test-invoice-000-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 10.0, \"quantity\": 24}]}}"}
+{"id": "targeted-test-invoice-001-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1152, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-006-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 18.75, \"quantity\": 96}, {\"unit_price\": 18.75, \"quantity\": 156}]}}"}
+{"id": "targeted-test-invoice-007-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1000, \"quantity\": 2000}]}}"}
+{"id": "targeted-test-invoice-008-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 20}]}}"}
+{"id": "targeted-test-invoice-009-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 96}]}}"}
+{"id": "targeted-test-invoice-014-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 12}]}}"}
+{"id": "targeted-test-invoice-015-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": null, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-016-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 12.5, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-017-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 2}, {\"unit_price\": 100, \"quantity\": 3}]}}"}
+{"id": "targeted-test-invoice-022-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 30}, {\"unit_price\": 100, \"quantity\": 32}, {\"unit_price\": 100, \"quantity\": 18}]}}"}
+{"id": "targeted-test-invoice-023-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-024-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 8}, {\"unit_price\": 15, \"quantity\": 12}]}}"}
+{"id": "targeted-test-invoice-025-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-030-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-031-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.0, \"quantity\": 12}]}}"}
+{"id": "targeted-test-invoice-032-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 12}, {\"unit_price\": 100, \"quantity\": 8}, {\"unit_price\": 100, \"quantity\": 48}, {\"unit_price\": 100, \"quantity\": 48}, {\"unit_price\": 100, \"quantity\": 48}]}}"}
+{"id": "targeted-test-invoice-033-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 10000, \"quantity\": 1}, {\"unit_price\": 10000, \"quantity\": 2}]}}"}
+{"id": "targeted-test-invoice-038-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 6}, {\"unit_price\": 80, \"quantity\": 12}, {\"unit_price\": 75, \"quantity\": 3}, {\"unit_price\": 120, \"quantity\": 24}]}}"}
+{"id": "targeted-test-invoice-039-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 18}]}}"}
+{"id": "targeted-test-invoice-040-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-041-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 3000}]}}"}
+{"id": "targeted-test-invoice-046-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 10000, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-047-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 24}]}}"}
+{"id": "targeted-test-invoice-048-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.75, \"quantity\": 480}]}}"}
+{"id": "targeted-test-invoice-049-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 6}, {\"unit_price\": 100, \"quantity\": 3}, {\"unit_price\": 100, \"quantity\": 11}]}}"}
+{"id": "targeted-test-invoice-054-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 16}]}}"}
+{"id": "targeted-test-invoice-055-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-056-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 18.75, \"quantity\": 24}, {\"unit_price\": 18.75, \"quantity\": 396}]}}}"}
+{"id": "targeted-test-invoice-057-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 0.000001, \"quantity\": 336}]}}"}
+{"id": "targeted-test-invoice-062-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-063-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-064-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-065-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.0, \"quantity\": 72}]}}"}
+{"id": "targeted-test-invoice-070-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-071-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-072-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 4}, {\"unit_price\": 150, \"quantity\": 12}, {\"unit_price\": 80, \"quantity\": 14}, {\"unit_price\": 70, \"quantity\": 10}, {\"unit_price\": 120, \"quantity\": 5}]}}"}
+{"id": "targeted-test-invoice-073-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-078-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 24}]}}"}
+{"id": "targeted-test-invoice-079-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}
+{"id": "targeted-test-invoice-080-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-081-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 3}, {\"unit_price\": 50, \"quantity\": 2}]}}"}
+{"id": "targeted-test-invoice-086-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1, \"quantity\": 1}]}}"}
+{"id": "targeted-test-invoice-087-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 300}]}}"}
+{"id": "targeted-test-invoice-088-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 18.75, \"quantity\": 6}]}}"}
+{"id": "targeted-test-invoice-089-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 500}]}}"}
+{"id": "targeted-test-invoice-094-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 8}]}}"}
+{"id": "targeted-test-invoice-095-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 100, \"quantity\": 84}]}}"}
+{"id": "targeted-test-invoice-096-missing_prices", "raw_output": "{\"name\": \"calculate_total\", \"arguments\": {\"items\": [{\"unit_price\": 1.5, \"quantity\": 20}, {\"unit_price\": 1.5, \"quantity\": 20}, {\"unit_price\": 1.5, \"quantity\": 20}]}}"}
+{"id": "targeted-test-invoice-097-missing_prices", "raw_output": "{\"name\": null, \"arguments\": {}}"}

@@ -1,0 +1,12 @@
+{"id":"length-km","raw_output":"{\"name\":\"convert_length\",\"arguments\":{\"value\":5,\"from_unit\":\"km\",\"to_unit\":\"m\"}}"}
+{"id":"length-cm","raw_output":"{\"name\":\"convert_length\",\"arguments\":{\"value\":251,\"from_unit\":\"cm\",\"to_unit\":\"m\"}}"}
+{"id":"date-leap","raw_output":"{\"name\":\"add_days\",\"arguments\":{\"date\":\"2024-02-28\",\"days\":1}}"}
+{"id":"date-negative","raw_output":"{\"name\":\"add_days\",\"arguments\":{\"date\":\"2025-01-01\",\"days\":true}}"}
+{"id":"total-mixed","raw_output":"{\"name\":\"calculate_total\",\"arguments\":{\"items\":[{\"unit_price\":0.1,\"quantity\":3},{\"unit_price\":2.5,\"quantity\":2}]}}"}
+{"id":"total-round","raw_output":"{\"name\":\"calculate_total\",\"arguments\":{\"items\":[{\"unit_price\":1.005,\"quantity\":1}]}}"}
+{"id":"catalog-books","raw_output":"{\"name\":\"filter_catalog\",\"arguments\":{\"category\":\"books\",\"max_price\":15,\"sort_by\":\"price\"}}"}
+{"id":"catalog-empty","raw_output":"Here is the call: {\"name\":\"filter_catalog\",\"arguments\":{\"category\":\"books\",\"max_price\":0,\"sort_by\":\"price\"}}"}
+{"id":"lookup-found","raw_output":"{\"name\":\"lookup_record\",\"arguments\":{\"id\":\"alpha\"}}"}
+{"id":"lookup-missing","raw_output":"{\"name\":\"lookup_record\",\"arguments\":{\"id\":\"missing\"}}"}
+{"id":"no-call-joke","raw_output":"{\"name\":null,\"arguments\":{}}"}
+{"id":"no-call-unsupported","raw_output":"{\"name\":\"convert_length\",\"arguments\":{\"value\":1,\"from_unit\":\"m\",\"to_unit\":\"cm\"}}"}

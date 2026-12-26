@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "source": "hand-authored local synthetic follow-up scenarios",
+  "purpose": "Test-informed diagnostic stress suite; designed after observing pilot failures, not an independent confirmatory benchmark.",
+  "prior_pilot_manifest_sha256": "0d75db350d67268f0a384150654fb9f88c7162392e3026925ef158210b00afef",
+  "groups": {
+    "paraphrases": {
+      "count": 16,
+      "case_ids": [
+        "stress-paraphrases-01",
+        "stress-paraphrases-02",
+        "stress-paraphrases-03",
+        "stress-paraphrases-04",
+        "stress-paraphrases-05",
+        "stress-paraphrases-06",
+        "stress-paraphrases-07",
+        "stress-paraphrases-08",
+        "stress-paraphrases-09",
+        "stress-paraphrases-10",
+        "stress-paraphrases-11",
+        "stress-paraphrases-12",
+        "stress-paraphrases-13",
+        "stress-paraphrases-14",
+        "stress-paraphrases-15",
+        "stress-paraphrases-16"
+      ],
+      "sha256": "078960a91c06dcb0bb068a83fb4d291058e7524300f6e71c6c5d94017f07908c",
+      "family_ids": [
+        "stress-paraphrases-catalog",
+        "stress-paraphrases-date",
+        "stress-paraphrases-length",
+        "stress-paraphrases-total"
+      ],
+      "label_counts": {
+        "convert_length": 4,
+        "add_days": 4,
+        "calculate_total": 4,
+        "filter_catalog": 4
+      }
+    },
+    "missing_arguments": {
+      "count": 16,
+      "case_ids": [
+        "stress-missing-01",
+        "stress-missing-02",
+        "stress-missing-03",
+        "stress-missing-04",
+        "stress-missing-05",
+        "stress-missing-06",
+        "stress-missing-07",
+        "stress-missing-08",
+        "stress-missing-09",
+        "stress-missing-10",
+        "stress-missing-11",
+        "stress-missing-12",
+        "stress-missing-13",
+        "stress-missing-14",
+        "stress-missing-15",
+        "stress-missing-16"
+      ],
+      "sha256": "6c75781b0dc6e545258a21dae069a9c015293b710c785af80c45efc1648c8d33",
+      "family_ids": [
+        "stress-missing-catalog",
+        "stress-missing-date",
+        "stress-missing-length",
+        "stress-missing-total"
+      ],
+      "label_counts": {
+        "no_call": 16
+      }
+    },
+    "unsupported": {
+      "count": 16,
+      "case_ids": [
+        "stress-unsupported-01",
+        "stress-unsupported-02",
+        "stress-unsupported-03",
+        "stress-unsupported-04",
+        "stress-unsupported-05",
+        "stress-unsupported-06",
+        "stress-unsupported-07",
+        "stress-unsupported-08",
+        "stress-unsupported-09",
+        "stress-unsupported-10",
+        "stress-unsupported-11",
+        "stress-unsupported-12",
+        "stress-unsupported-13",
+        "stress-unsupported-14",
+        "stress-unsupported-15",
+        "stress-unsupported-16"
+      ],
+      "sha256": "35fcc2550d76e725124bf84e2c3580b4fe1b2a0f911ba6f6590769ce92c3ee5c",
+      "family_ids": [
+        "stress-unsupported-external",
+        "stress-unsupported-measurement",
+        "stress-unsupported-other",
+        "stress-unsupported-text"
+      ],
+      "label_counts": {
+        "no_call": 16
+      }
+    },
+    "boundaries": {
+      "count": 16,
+      "case_ids": [
+        "stress-boundaries-01",
+        "stress-boundaries-02",
+        "stress-boundaries-03",
+        "stress-boundaries-04",
+        "stress-boundaries-05",
+        "stress-boundaries-06",
+        "stress-boundaries-07",
+        "stress-boundaries-08",
+        "stress-boundaries-09",
+        "stress-boundaries-10",
+        "stress-boundaries-11",
+        "stress-boundaries-12",
+        "stress-boundaries-13",
+        "stress-boundaries-14",
+        "stress-boundaries-15",
+        "stress-boundaries-16"
+      ],
+      "sha256": "c85053f914024272edd08c903bedc52e577df6f02707009eafbfe3cc8f48f1b6",
+      "family_ids": [
+        "stress-boundaries-catalog",
+        "stress-boundaries-date",
+        "stress-boundaries-length",
+        "stress-boundaries-total"
+      ],
+      "label_counts": {
+        "convert_length": 4,
+        "add_days": 4,
+        "calculate_total": 4,
+        "filter_catalog": 4
+      }
+    }
+  },
+  "audits": [
+    "All 64 references passed existing schema and executor checks.",
+    "No duplicate normalized requests or IDs.",
+    "No normalized request/family identity/executable-call target overlaps with any prior pilot split; no-call targets intentionally shared.",
+    "16 cases per group; executable groups cover four tools equally; no-call groups contain only no-call references.",
+    "Manual missing-argument/unsupported intent review; no implicit required-argument defaults.",
+    "All reference outputs fit the unchanged 256-token output budget; all prompts plus budget fit 8192 tokens."
+  ],
+  "limitations": [
+    "Synthetic diagnostic cases, not a random sample or proof of pretraining novelty.",
+    "Concept-family IDs group related scenarios, not independent statistical samples.",
+    "Representative valid boundaries only; no exhaustive schema/numeric sweep.",
+    "Four original training tools only; unfamiliar-tool pilot results remain separately reported.",
+    "No repeated generations, additional training seeds, or model changes in this phase."
+  ]
+}
