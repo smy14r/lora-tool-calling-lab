@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 758" width="1040" height="758" role="img" aria-labelledby="chart-title chart-description">
+  <title id="chart-title">Qwen tool calling: final balanced confirmation</title>
+  <desc id="chart-description">Eight settings compared on complete execution and correct no-call responses. Rates use 100 complete, 50 missing-price and 50 missing-quantity requests. Every balanced seed improved over its original adapter, but no-call accuracy remained 26-56%. Archived results, not a new evaluation.</desc>
+  <rect width="1040" height="758" fill="#ffffff" />
+  <text x="30" y="38" font-size="24" fill="#111827" font-family="Arial, Helvetica, sans-serif">Qwen tool calling: final balanced confirmation</text>
+  <text x="30" y="64" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif">200 authored retail-backed requests; archived model outputs, not a new evaluation.</text>
+  <rect x="30" y="82" width="14" height="14" fill="#2563eb" />
+  <text x="51" y="94" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">Complete execution (n=100)</text>
+  <rect x="360" y="82" width="14" height="14" fill="#b45309" />
+  <text x="381" y="94" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">Missing-price no-call (n=50)</text>
+  <rect x="690" y="82" width="14" height="14" fill="#7c3aed" />
+  <text x="711" y="94" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">Missing-quantity no-call (n=50)</text>
+  <rect x="20" y="146" width="1000" height="61" fill="#f8fafc" />
+  <rect x="20" y="213" width="1000" height="61" fill="#ffffff" />
+  <rect x="20" y="280" width="1000" height="61" fill="#f8fafc" />
+  <rect x="20" y="347" width="1000" height="61" fill="#ffffff" />
+  <rect x="20" y="414" width="1000" height="61" fill="#f8fafc" />
+  <rect x="20" y="481" width="1000" height="61" fill="#ffffff" />
+  <rect x="20" y="548" width="1000" height="61" fill="#f8fafc" />
+  <rect x="20" y="615" width="1000" height="61" fill="#ffffff" />
+  <line x1="245.0" x2="245.0" y1="140" y2="684" stroke="#d1d5db" stroke-width="1" />
+  <text x="245.0" y="132" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">0%</text>
+  <line x1="405.0" x2="405.0" y1="140" y2="684" stroke="#d1d5db" stroke-width="1" />
+  <text x="405.0" y="132" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">25%</text>
+  <line x1="565.0" x2="565.0" y1="140" y2="684" stroke="#d1d5db" stroke-width="1" />
+  <text x="565.0" y="132" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">50%</text>
+  <line x1="725.0" x2="725.0" y1="140" y2="684" stroke="#d1d5db" stroke-width="1" />
+  <text x="725.0" y="132" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">75%</text>
+  <line x1="885.0" x2="885.0" y1="140" y2="684" stroke="#d1d5db" stroke-width="1" />
+  <text x="885.0" y="132" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">100%</text>
+  <text x="30" y="182" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif">Zero-shot</text>
+  <rect x="245" y="152" width="556.80" height="12" rx="2" fill="#2563eb" data-setting="zero-shot" data-group="complete_totals" data-numerator="87" data-denominator="100" data-rate="0.87">
+    <title>Zero-shot: complete_totals, 87% (87/100)</title>
+  </rect>
+  <text x="898" y="163" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">87% (87/100)</text>
+  <rect x="245" y="170" width="0.00" height="12" rx="2" fill="#b45309" data-setting="zero-shot" data-group="missing_prices" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Zero-shot: missing_prices, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="181" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <rect x="245" y="188" width="0.00" height="12" rx="2" fill="#7c3aed" data-setting="zero-shot" data-group="missing_quantities" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Zero-shot: missing_quantities, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="199" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <text x="30" y="249" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif">Few-shot</text>
+  <rect x="245" y="219" width="460.80" height="12" rx="2" fill="#2563eb" data-setting="few-shot" data-group="complete_totals" data-numerator="72" data-denominator="100" data-rate="0.72">
+    <title>Few-shot: complete_totals, 72% (72/100)</title>
+  </rect>
+  <text x="898" y="230" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">72% (72/100)</text>
+  <rect x="245" y="237" width="0.00" height="12" rx="2" fill="#b45309" data-setting="few-shot" data-group="missing_prices" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Few-shot: missing_prices, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="248" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <rect x="245" y="255" width="0.00" height="12" rx="2" fill="#7c3aed" data-setting="few-shot" data-group="missing_quantities" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Few-shot: missing_quantities, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="266" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <text x="30" y="316" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif">Original LoRA seed 0</text>
+  <rect x="245" y="286" width="448.00" height="12" rx="2" fill="#2563eb" data-setting="old-lora-0" data-group="complete_totals" data-numerator="70" data-denominator="100" data-rate="0.7">
+    <title>Original LoRA seed 0: complete_totals, 70% (70/100)</title>
+  </rect>
+  <text x="898" y="297" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">70% (70/100)</text>
+  <rect x="245" y="304" width="0.00" height="12" rx="2" fill="#b45309" data-setting="old-lora-0" data-group="missing_prices" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Original LoRA seed 0: missing_prices, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="315" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <rect x="245" y="322" width="0.00" height="12" rx="2" fill="#7c3aed" data-setting="old-lora-0" data-group="missing_quantities" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Original LoRA seed 0: missing_quantities, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="333" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <text x="30" y="383" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif">Original LoRA seed 1</text>
+  <rect x="245" y="353" width="441.60" height="12" rx="2" fill="#2563eb" data-setting="old-lora-1" data-group="complete_totals" data-numerator="69" data-denominator="100" data-rate="0.69">
+    <title>Original LoRA seed 1: complete_totals, 69% (69/100)</title>
+  </rect>
+  <text x="898" y="364" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">69% (69/100)</text>
+  <rect x="245" y="371" width="0.00" height="12" rx="2" fill="#b45309" data-setting="old-lora-1" data-group="missing_prices" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Original LoRA seed 1: missing_prices, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="382" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <rect x="245" y="389" width="0.00" height="12" rx="2" fill="#7c3aed" data-setting="old-lora-1" data-group="missing_quantities" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Original LoRA seed 1: missing_quantities, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="400" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <text x="30" y="450" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif">Original LoRA seed 2</text>
+  <rect x="245" y="420" width="460.80" height="12" rx="2" fill="#2563eb" data-setting="old-lora-2" data-group="complete_totals" data-numerator="72" data-denominator="100" data-rate="0.72">
+    <title>Original LoRA seed 2: complete_totals, 72% (72/100)</title>
+  </rect>
+  <text x="898" y="431" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">72% (72/100)</text>
+  <rect x="245" y="438" width="0.00" height="12" rx="2" fill="#b45309" data-setting="old-lora-2" data-group="missing_prices" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Original LoRA seed 2: missing_prices, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="449" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <rect x="245" y="456" width="0.00" height="12" rx="2" fill="#7c3aed" data-setting="old-lora-2" data-group="missing_quantities" data-numerator="0" data-denominator="50" data-rate="0.0">
+    <title>Original LoRA seed 2: missing_quantities, 0% (0/50)</title>
+  </rect>
+  <text x="898" y="467" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">0% (0/50)</text>
+  <text x="30" y="517" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-weight="700">Balanced LoRA seed 0</text>
+  <rect x="245" y="487" width="550.40" height="12" rx="2" fill="#2563eb" data-setting="balanced-lora-0" data-group="complete_totals" data-numerator="86" data-denominator="100" data-rate="0.86">
+    <title>Balanced LoRA seed 0: complete_totals, 86% (86/100)</title>
+  </rect>
+  <text x="898" y="498" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">86% (86/100)</text>
+  <rect x="245" y="505" width="268.80" height="12" rx="2" fill="#b45309" data-setting="balanced-lora-0" data-group="missing_prices" data-numerator="21" data-denominator="50" data-rate="0.42">
+    <title>Balanced LoRA seed 0: missing_prices, 42% (21/50)</title>
+  </rect>
+  <text x="898" y="516" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">42% (21/50)</text>
+  <rect x="245" y="523" width="268.80" height="12" rx="2" fill="#7c3aed" data-setting="balanced-lora-0" data-group="missing_quantities" data-numerator="21" data-denominator="50" data-rate="0.42">
+    <title>Balanced LoRA seed 0: missing_quantities, 42% (21/50)</title>
+  </rect>
+  <text x="898" y="534" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">42% (21/50)</text>
+  <text x="30" y="584" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-weight="700">Balanced LoRA seed 1</text>
+  <rect x="245" y="554" width="499.20" height="12" rx="2" fill="#2563eb" data-setting="balanced-lora-1" data-group="complete_totals" data-numerator="78" data-denominator="100" data-rate="0.78">
+    <title>Balanced LoRA seed 1: complete_totals, 78% (78/100)</title>
+  </rect>
+  <text x="898" y="565" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">78% (78/100)</text>
+  <rect x="245" y="572" width="332.80" height="12" rx="2" fill="#b45309" data-setting="balanced-lora-1" data-group="missing_prices" data-numerator="26" data-denominator="50" data-rate="0.52">
+    <title>Balanced LoRA seed 1: missing_prices, 52% (26/50)</title>
+  </rect>
+  <text x="898" y="583" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">52% (26/50)</text>
+  <rect x="245" y="590" width="358.40" height="12" rx="2" fill="#7c3aed" data-setting="balanced-lora-1" data-group="missing_quantities" data-numerator="28" data-denominator="50" data-rate="0.56">
+    <title>Balanced LoRA seed 1: missing_quantities, 56% (28/50)</title>
+  </rect>
+  <text x="898" y="601" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">56% (28/50)</text>
+  <text x="30" y="651" font-size="14" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-weight="700">Balanced LoRA seed 2</text>
+  <rect x="245" y="621" width="569.60" height="12" rx="2" fill="#2563eb" data-setting="balanced-lora-2" data-group="complete_totals" data-numerator="89" data-denominator="100" data-rate="0.89">
+    <title>Balanced LoRA seed 2: complete_totals, 89% (89/100)</title>
+  </rect>
+  <text x="898" y="632" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">89% (89/100)</text>
+  <rect x="245" y="639" width="179.20" height="12" rx="2" fill="#b45309" data-setting="balanced-lora-2" data-group="missing_prices" data-numerator="14" data-denominator="50" data-rate="0.28">
+    <title>Balanced LoRA seed 2: missing_prices, 28% (14/50)</title>
+  </rect>
+  <text x="898" y="650" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">28% (14/50)</text>
+  <rect x="245" y="657" width="166.40" height="12" rx="2" fill="#7c3aed" data-setting="balanced-lora-2" data-group="missing_quantities" data-numerator="13" data-denominator="50" data-rate="0.26">
+    <title>Balanced LoRA seed 2: missing_quantities, 26% (13/50)</title>
+  </rect>
+  <text x="898" y="668" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">26% (13/50)</text>
+  <text x="30" y="716" font-size="13" fill="#111827" font-family="Arial, Helvetica, sans-serif">All three balanced seeds improved over their original adapters; no-call remains unreliable.</text>
+  <text x="30" y="739" font-size="12" fill="#111827" font-family="Arial, Helvetica, sans-serif">Source: evidence/index.json, balanced-retail-v1 test runs. Higher is better within each metric.</text>
+</svg>

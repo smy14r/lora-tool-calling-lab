@@ -1,5 +1,7 @@
 # Evaluating LoRA Fine-Tuning for Tool Calling with Qwen
 
+[![Checks](https://github.com/smy14r/lora-tool-calling-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/smy14r/lora-tool-calling-lab/actions/workflows/ci.yml)
+
 A local research lab investigating whether small, low-rank weight updates can
 make a language model select tools accurately **and avoid calling them when
 required information is missing**.
@@ -38,6 +40,15 @@ Balanced retry, one fresh confirmation set at the time: 100 complete requests,
 50 missing-price requests and 50 missing-quantity requests.
 Complete columns count **correct execution**; missing-information columns count
 **correct no-call responses**. Higher is better.
+
+![Archived balanced-confirmation results for all eight settings, showing complete execution and missing-information no-call rates with their separate denominators.](reports/balanced_results.svg)
+
+The chart uses percentages to compare differently sized groups; the table retains
+the exact counts. Regenerate it from the verified archive without running a model:
+
+```bash
+python scripts/plot_balanced_results.py
+```
 
 | Setting | Complete /100 | Missing price /50 | Missing quantity /50 |
 |---|---:|---:|---:|
@@ -147,6 +158,18 @@ The base download is roughly 1 GB and runs locally without paid inference APIs.
 Base weights/cache, new runs and raw retail downloads are ignored by Git.
 Adapters are small updates, not standalone language models; see their
 [model card](adapters/README.md).
+
+## Research decisions & lessons learned
+
+- **Score execution, not just formatting.** Valid JSON can still select the wrong
+  tool, invent missing arguments or produce an incorrect result.
+- **Protect tradeoffs across seeds.** The targeted retry showed that better no-call
+  behavior can come at the expense of complete requests. Validation-first,
+  all-seed checks made the balanced retry more informative than choosing one winner.
+- **Test retention rather than assume it.** Synthetic replay retained broader tool
+  coverage, but preserved execution and no-call behavior still needed explicit checks.
+- **Keep negative evidence.** Failed recipes, capped outputs and seed variation
+  belong in the report; a passed improvement rule is not production reliability.
 
 ## Limits and lessons
 
