@@ -1,5 +1,3 @@
-> Publication edition: links remapped and local paths removed. Historical counts remain unchanged. Use the public archive verifier for the included evidence, not the original private-filesystem fingerprint checks.
-
 # Targeted missing-information training: completed experiment
 
 **1900 newly generated predictions:** 300 saved-checkpoint validation predictions and 1600 fresh-test predictions. Three new adapters were actually trained locally. The original project, original adapters and earlier UCI study remain unchanged.

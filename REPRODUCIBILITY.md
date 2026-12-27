@@ -61,8 +61,8 @@ is not a way to restore unseen test status.
 - All nine small adapter weight files are included byte-for-byte. Duplicate
   tokenizers/checkpoints and base weights were omitted.
 - Adapter/run/historical metadata was path-sanitized; historical CSV formatting
-  was retained apart from path removal. Original private-filesystem fingerprint
-  audits cannot be rerun against this new layout.
+  was retained apart from path removal. Original local-directory audits do not
+  apply to this repository layout.
 - The original 120-case training selection was reconstructed with the existing
   round-robin selector; its hash matches the original adapter metadata.
 - A new [public checksum index](evidence/index.json) binds the included files.

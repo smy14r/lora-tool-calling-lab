@@ -1,5 +1,3 @@
-> Publication edition: links remapped and local paths removed. Historical counts remain unchanged. Use the public archive verifier for the included evidence, not the original private-filesystem fingerprint checks.
-
 # Glaive external compatibility selection
 
 Source: GlaiveAI's [glaive-function-calling-v2 dataset](https://huggingface.co/datasets/glaiveai/glaive-function-calling-v2),

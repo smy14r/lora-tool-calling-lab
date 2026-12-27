@@ -1,5 +1,3 @@
-> Publication edition: links remapped and local paths removed. Historical counts remain unchanged. Use the public archive verifier for the included evidence, not the original private-filesystem fingerprint checks.
-
 # Real-transaction-backed tool-calling pilot
 
 We evaluated the existing models without retraining. These are **1000 newly generated model predictions**, not fixtures or reused old results. The original study, data, code and adapter files were verified unchanged.

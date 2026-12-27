@@ -1,5 +1,3 @@
-> Publication edition: links remapped and local paths removed. Historical counts remain unchanged. Use the public archive verifier for the included evidence, not the original private-filesystem fingerprint checks.
-
 # Balanced retail training: completed validation-first experiment
 
 Three new adapters actually trained locally; 600 new validation predictions and 1600 new confirmation predictions. All earlier experiments remain unchanged.

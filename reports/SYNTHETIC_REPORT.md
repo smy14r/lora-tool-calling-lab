@@ -1,5 +1,3 @@
-> Publication edition: links remapped and local paths removed. Historical counts remain unchanged. Use the public archive verifier for the included evidence, not the original private-filesystem fingerprint checks.
-
 # Small-Model Tool-Calling Reliability: A Controlled LoRA Study
 
 ## Summary

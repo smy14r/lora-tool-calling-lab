@@ -1,5 +1,3 @@
-> Publication edition: links remapped and local paths removed. Historical counts remain unchanged. Use the public archive verifier for the included evidence, not the original private-filesystem fingerprint checks.
-
 # UCI Online Retail attribution
 
 Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository.
